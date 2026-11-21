@@ -254,7 +254,7 @@ Marcel Turcotte
 </div>
 </div>
 
-  <p class="date">Version: nov. 16, 2026 08h40</p>
+  <p class="date">Version: nov. 16, 2026 09h15</p>
 </section>
 <section>
 <section id="préambule" class="title-slide slide level1 center">
@@ -263,7 +263,7 @@ Marcel Turcotte
 </section>
 <section id="message-du-jour" class="slide level2 scrollable">
 <h2>Message du jour</h2>
-<p></p><div id="tweet-71435"></div><script>tweet={"url":"https:\/\/x.com\/Waymo\/status\/2111042355671244871","author_name":"Waymo","author_url":"https:\/\/x.com\/Waymo","html":"\u003Cblockquote class=\"twitter-tweet\" align=\"center\"\u003E\u003Cp lang=\"en\" dir=\"ltr\"\u003EWe’re bringing the magic of Waymo to Toronto! \uD83C\uDDE8\uD83C\uDDE6 \u003Cbr\u003E\u003Cbr\u003EIn the coming days, you’ll begin seeing Waymo’s all-electric vehicles driving through Toronto’s streets as we lay the groundwork for our ride-hailing service. \u003Cbr\u003E\u003Cbr\u003EOur goal is to begin serving riders in 2028. \u003Cbr\u003E\u003Cbr\u003ESign up for future… \u003Ca href=\"https:\/\/t.co\/FQmGxwV5T9\"\u003Epic.twitter.com\/FQmGxwV5T9\u003C\/a\u003E\u003C\/p\u003E&mdash; Waymo (@Waymo) \u003Ca href=\"https:\/\/x.com\/Waymo\/status\/2111042355671244871?ref_src=twsrc%5Etfw\"\u003EOctober 16, 2026\u003C\/a\u003E\u003C\/blockquote\u003E\n\u003Cscript async src=\"https:\/\/platform.x.com\/widgets.js\" charset=\"utf-8\"\u003E\u003C\/script\u003E\n\n","width":550,"height":null,"type":"rich","cache_age":"3153600000","provider_name":"X","provider_url":"https:\/\/x.com","version":"1.0"};document.getElementById("tweet-71435").innerHTML = tweet["html"];</script><p></p>
+<p></p><div id="tweet-41011"></div><script>tweet={"url":"https:\/\/x.com\/Waymo\/status\/2111042355671244871","author_name":"Waymo","author_url":"https:\/\/x.com\/Waymo","html":"\u003Cblockquote class=\"twitter-tweet\" align=\"center\"\u003E\u003Cp lang=\"en\" dir=\"ltr\"\u003EWe’re bringing the magic of Waymo to Toronto! \uD83C\uDDE8\uD83C\uDDE6 \u003Cbr\u003E\u003Cbr\u003EIn the coming days, you’ll begin seeing Waymo’s all-electric vehicles driving through Toronto’s streets as we lay the groundwork for our ride-hailing service. \u003Cbr\u003E\u003Cbr\u003EOur goal is to begin serving riders in 2028. \u003Cbr\u003E\u003Cbr\u003ESign up for future… \u003Ca href=\"https:\/\/t.co\/FQmGxwV5T9\"\u003Epic.twitter.com\/FQmGxwV5T9\u003C\/a\u003E\u003C\/p\u003E&mdash; Waymo (@Waymo) \u003Ca href=\"https:\/\/x.com\/Waymo\/status\/2111042355671244871?ref_src=twsrc%5Etfw\"\u003EOctober 16, 2026\u003C\/a\u003E\u003C\/blockquote\u003E\n\u003Cscript async src=\"https:\/\/platform.x.com\/widgets.js\" charset=\"utf-8\"\u003E\u003C\/script\u003E\n\n","width":550,"height":null,"type":"rich","cache_age":"3153600000","provider_name":"X","provider_url":"https:\/\/x.com","version":"1.0"};document.getElementById("tweet-41011").innerHTML = tweet["html"];</script><p></p>
 </section>
 <section id="objectifs-dapprentissage" class="slide level2 smaller">
 <h2>Objectifs d’apprentissage</h2>
@@ -972,13 +972,13 @@ f(G)=g(G)+h(G)=C.
 <section id="preuve-2" class="slide level2">
 <h2>Preuve</h2>
 <p><strong>3. La borne inférieure de cette entrée de la frontière ne dépasse pas <span class="math inline">C^\star</span>.</strong></p>
-<p>Notons <span class="math inline">n</span> cette entrée et <span class="math inline">s</span> son état. Son <span class="math inline">g(n)</span> enregistré est le coût optimal du préfixe. Par admissibilité,</p>
+<p>Soit <span class="math inline">n</span> l’entrée de la frontière de l’étape 2. Son chemin est un préfixe d’une solution optimale et <span class="math inline">h^\star(n)</span> est le coût restant minimal réel à partir de son état. Par admissibilité,</p>
 <p><span class="math display">
-f(n)=g(n)+h(s)
-\le g(n)+h^\star(s)
+f(n)=g(n)+h(n)
+\le g(n)+h^\star(n)
 =C^\star.
 </span></p>
-<p>Le préfixe et la continuation restante de coût minimal forment ensemble une solution optimale.</p>
+<p>La dernière égalité découle du fait que le préfixe et le reste du chemin optimal ont ensemble un coût de <span class="math inline">C^\star</span>.</p>
 </section>
 <section id="preuve-3" class="slide level2">
 <h2>Preuve</h2>
@@ -1005,14 +1005,15 @@ f(n) \le C^\star &lt; C = f(G).
 </section>
 <section id="cohérence-consistency" class="slide level2 smaller">
 <h2>Cohérence (consistency)</h2>
-<p>Une heuristique est <strong>cohérente</strong> si chaque action de <span class="math inline">s</span> à <span class="math inline">s'</span> satisfait</p>
+<p>Soit <span class="math inline">n'</span> un enfant de <span class="math inline">n</span>, obtenu par une action de coût <span class="math inline">c</span>. Une heuristique <strong>cohérente</strong> satisfait l’<strong>inégalité triangulaire</strong> à chaque étape :</p>
 <p><span class="math display">
-h(s) \le c(s,s')+h(s'), \qquad h(G)=0.
+h(n) \le c+h(n').
 </span></p>
-<p>Son coût restant estimé ne peut pas diminuer de plus que le coût de cette action. Par conséquent, le long d’un chemin,</p>
+<p>Elle satisfait aussi <span class="math inline">h=0</span> à tout état objectif. Comme <span class="math inline">g(n')=g(n)+c</span>, on a</p>
 <p><span class="math display">
-f(n')=g(n)+c(s,s')+h(s') \ge g(n)+h(s)=f(n).
+f(n')-f(n)=c+h(n')-h(n)\ge 0.
 </span></p>
+<p>Ainsi, <span class="math inline">f</span> ne décroît jamais le long d’un chemin. Chaque action ajoute <span class="math inline">c</span> à <span class="math inline">g</span>, et <span class="math inline">h</span> peut diminuer d’au plus <span class="math inline">c</span>.</p>
 <aside class="notes">
 <p>La cohérence est une condition locale sur chaque transition. L’appliquer successivement le long d’un chemin vers un état objectif montre que l’heuristique est admissible. Dans le 8-Puzzle, un déplacement de coût unitaire peut réduire le nombre de tuiles mal placées d’au plus un et peut réduire la distance de Manhattan d’au plus un ; les deux heuristiques sont cohérentes.</p>
 <p>Avec une heuristique cohérente, la première sélection d’une entrée à jour de valeur <span class="math inline">f</span> minimale pour un état utilise déjà un chemin de coût minimal vers cet état. La réouverture après le développement est donc inutile. La même implémentation d’<code>astar</code> fonctionne toujours ; elle n’a simplement pas besoin de développer à nouveau un état à un meilleur coût.</p>
