@@ -26,7 +26,7 @@
   </url>
   <url>
     <loc>https://turcotte.xyz/teaching/csi-4506/course-schedule.html</loc>
-    <lastmod>2026-10-31T17:18:38.902Z</lastmod>
+    <lastmod>2026-11-24T16:38:03.533Z</lastmod>
   </url>
   <url>
     <loc>https://turcotte.xyz/teaching/csi-4506/course-faq.html</loc>
@@ -42,11 +42,11 @@
   </url>
   <url>
     <loc>https://turcotte.xyz/teaching/csi-4506/lectures/22/index.html</loc>
-    <lastmod>2026-08-09T18:14:48.616Z</lastmod>
+    <lastmod>2026-11-28T18:22:55.255Z</lastmod>
   </url>
   <url>
     <loc>https://turcotte.xyz/teaching/csi-4506/lectures/20/index.html</loc>
-    <lastmod>2026-08-09T18:12:59.094Z</lastmod>
+    <lastmod>2026-11-24T16:38:03.381Z</lastmod>
   </url>
   <url>
     <loc>https://turcotte.xyz/teaching/csi-4506/lectures/18/index.html</loc>
@@ -94,11 +94,11 @@
   </url>
   <url>
     <loc>https://turcotte.xyz/teaching/csi-4506/lectures/22/slides.html</loc>
-    <lastmod>2026-08-09T16:46:00.517Z</lastmod>
+    <lastmod>2026-11-28T18:50:01.622Z</lastmod>
   </url>
   <url>
     <loc>https://turcotte.xyz/teaching/csi-4506/lectures/20/slides.html</loc>
-    <lastmod>2026-08-09T16:46:00.521Z</lastmod>
+    <lastmod>2026-11-24T19:41:49.740Z</lastmod>
   </url>
   <url>
     <loc>https://turcotte.xyz/teaching/csi-4506/lectures/18/slides.html</loc>
@@ -106,7 +106,7 @@
   </url>
   <url>
     <loc>https://turcotte.xyz/teaching/csi-4506/lectures/16/slides.html</loc>
-    <lastmod>2026-11-03T23:48:05.357Z</lastmod>
+    <lastmod>2026-11-22T18:11:55.844Z</lastmod>
   </url>
   <url>
     <loc>https://turcotte.xyz/teaching/csi-4506/lectures/14/slides.html</loc>
@@ -210,11 +210,11 @@
   </url>
   <url>
     <loc>https://turcotte.xyz/teaching/csi-4506/lectures/21/slides.html</loc>
-    <lastmod>2026-08-09T16:46:00.521Z</lastmod>
+    <lastmod>2026-11-28T18:29:19.756Z</lastmod>
   </url>
   <url>
     <loc>https://turcotte.xyz/teaching/csi-4506/lectures/23/slides.html</loc>
-    <lastmod>2026-08-09T15:52:14.065Z</lastmod>
+    <lastmod>2026-11-22T18:11:55.843Z</lastmod>
   </url>
   <url>
     <loc>https://turcotte.xyz/teaching/csi-4506/lectures/25/slides.html</loc>
@@ -262,11 +262,11 @@
   </url>
   <url>
     <loc>https://turcotte.xyz/teaching/csi-4506/lectures/21/index.html</loc>
-    <lastmod>2026-08-09T18:14:57.498Z</lastmod>
+    <lastmod>2026-11-24T16:38:03.382Z</lastmod>
   </url>
   <url>
     <loc>https://turcotte.xyz/teaching/csi-4506/lectures/23/index.html</loc>
-    <lastmod>2026-08-09T15:52:14.065Z</lastmod>
+    <lastmod>2026-11-22T18:11:55.843Z</lastmod>
   </url>
   <url>
     <loc>https://turcotte.xyz/teaching/csi-4506/lectures/25/index.html</loc>
@@ -306,7 +306,7 @@
   </url>
   <url>
     <loc>https://turcotte.xyz/teaching/csi-4506/lectures/20/knapsack.html</loc>
-    <lastmod>2024-11-21T13:45:48.000Z</lastmod>
+    <lastmod>2026-11-24T16:42:39.857Z</lastmod>
   </url>
   <url>
     <loc>https://turcotte.xyz/teaching/csi-4506/lectures/15/tang_cnn_tutorial.html</loc>
@@ -346,6 +346,14 @@
   </url>
   <url>
     <loc>https://turcotte.xyz/teaching/csi-4506/lectures/16/chess-search.html</loc>
-    <lastmod>2026-11-03T19:21:00.672Z</lastmod>
+    <lastmod>2026-11-22T18:11:55.844Z</lastmod>
+  </url>
+  <url>
+    <loc>https://turcotte.xyz/teaching/csi-4506/lectures/20/ga_cnn_sequence_design.html</loc>
+    <lastmod>2026-11-24T16:42:39.860Z</lastmod>
+  </url>
+  <url>
+    <loc>https://turcotte.xyz/teaching/csi-4506/lectures/22/chess-tournament.html</loc>
+    <lastmod>2026-11-28T18:30:26.638Z</lastmod>
   </url>
 </urlset>

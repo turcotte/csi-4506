@@ -483,6 +483,6 @@ Pièces blanches attaquées et défendues : aucune.
 ### Prolongements pour les présentations suivantes
 
 - **Présentation 17 — Recherche informée :** Comment l’algorithme changerait-il si les coups avaient des coûts différents ? Quelles informations sur l’échiquier pourraient fournir une heuristique utile pour la recherche gloutonne (*greedy best-first search*) ou A\* ?
-- **Présentation 21 — Recherche adversariale :** Comment le problème changerait-il si les Noirs pouvaient choisir une réponse ?
+- **Présentation 22 — Recherche adversariale :** Comment le problème changerait-il si les Noirs pouvaient choisir une réponse ?
 
 La dernière question fait le lien entre la recherche à un seul agent et la recherche adversariale : dès que les Noirs choisissent aussi leurs coups, les modèles suivants sont naturellement minimax et l’élagage alpha-bêta plutôt que BFS dans un environnement passif.

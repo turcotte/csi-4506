@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>Raisonnement formel – CSI 4506 - Automne 2026</title>
+<title>Recherche arborescente de Monte-Carlo – CSI 4506 - Automne 2026</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -26,7 +26,26 @@ ul.task-list li input[type="checkbox"] {
   margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
   vertical-align: middle;
 }
-</style>
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
 
 
 <script src="../../site_libs/quarto-nav/quarto-nav.js"></script>
@@ -78,7 +97,7 @@ ul.task-list li input[type="checkbox"] {
 }</script>
 
 
-<meta property="og:title" content="Raisonnement formel – CSI 4506 - Automne 2026">
+<meta property="og:title" content="Recherche arborescente de Monte-Carlo – CSI 4506 - Automne 2026">
 <meta property="og:description" content="CSI4506 Introduction à l’intelligence artificielle">
 <meta property="og:site_name" content="CSI 4506 - Automne 2026">
 </head>
@@ -413,7 +432,7 @@ ul.task-list li input[type="checkbox"] {
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title">Raisonnement formel</h1>
+<h1 class="title">Recherche arborescente de Monte-Carlo</h1>
 <p class="subtitle lead">CSI4506 Introduction à l’intelligence artificielle</p>
 </div>
 
@@ -441,19 +460,31 @@ Important
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>Contenu en préparation</p>
+<p>Pour des informations détaillées concernant <strong>l’évaluation du cours CSI 4106</strong>, veuillez consulter la page <a href="../../course-eval">évaluation de cours</a>. La période d’évaluation pour le trimestre d’automne est prévue du <strong>23 novembre au 4 décembre 2026</strong>.</p>
+<p><strong>Échéance</strong> : Le devoir 4 doit être soumis au plus tard le 9 décembre 2026 à 23 heures. Veuillez consulter l’énoncé du devoir disponible sur Brightspace.</p>
 </div>
 </div>
 <section id="préparer" class="level2">
 <h2 class="anchored" data-anchor-id="préparer">Préparer</h2>
+<ul>
+<li><span class="citation" data-cites="Russell:2020aa">Russell et Norvig (<a href="#ref-Russell:2020aa" role="doc-biblioref">2020</a>)</span>, pages 161-164</li>
+</ul>
 </section>
 <section id="participer" class="level2">
 <h2 class="anchored" data-anchor-id="participer">Participer</h2>
+<ul>
+<li><a href="slides.html">présentation</a> (<a href="slides.pdf">PDF</a>, <a href="slides.ipynb" download="csi4506_lecture-23.ipynb">Jupyter Notebook</a>)</li>
+</ul>
+
 
 
 </section>
 
-</main> <!-- /main -->
+<div id="quarto-appendix" class="default"><section class="quarto-appendix-contents" role="doc-bibliography" id="quarto-bibliography"><h2 class="anchored quarto-appendix-heading">Les références</h2><div id="refs" class="references csl-bib-body hanging-indent" role="list">
+<div id="ref-Russell:2020aa" class="csl-entry" role="listitem">
+Russell, Stuart, et Peter Norvig. 2020. <em>Artificial Intelligence: <span>A</span> Modern Approach</em>. 4ᵉ éd. Pearson. <a href="http://aima.cs.berkeley.edu/">http://aima.cs.berkeley.edu/</a>.
+</div>
+</div></section></div></main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     // Ensure there is a toggle, if there isn't float one in the top right

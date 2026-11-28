@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>Recherche adversariale – CSI 4506 - Automne 2026</title>
+<title>Algorithmes génétiques : représentations et expériences – CSI 4506 - Automne 2026</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -68,6 +68,8 @@ div.csl-indent {
 <link href="../../site_libs/bootstrap/bootstrap-98c7db931a85d9ab1fb3feaac0faa502.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
 <link href="../../site_libs/bootstrap/bootstrap-dark-0455937d2cbe398515a871030189d4b5.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
 <link href="../../site_libs/bootstrap/bootstrap-98c7db931a85d9ab1fb3feaac0faa502.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../../site_libs/quarto-contrib/fontawesome6-1.2.0/all.min.css" rel="stylesheet">
+<link href="../../site_libs/quarto-contrib/fontawesome6-1.2.0/latex-fontsize.css" rel="stylesheet">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -97,8 +99,8 @@ div.csl-indent {
 }</script>
 
 
-<meta property="og:title" content="Recherche adversariale – CSI 4506 - Automne 2026">
-<meta property="og:description" content="CSI4506 Introduction à l’intelligence artificielle">
+<meta property="og:title" content="Algorithmes génétiques : représentations et expériences – CSI 4506 - Automne 2026">
+<meta property="og:description" content="CSI 4506 Introduction à l’intelligence artificielle">
 <meta property="og:site_name" content="CSI 4506 - Automne 2026">
 </head>
 
@@ -421,8 +423,10 @@ div.csl-indent {
     <h2 id="toc-title">Sur cette page</h2>
    
   <ul>
-  <li><a href="#préparer" id="toc-préparer" class="nav-link active" data-scroll-target="#préparer">Préparer</a></li>
+  <li><a href="#se-préparer" id="toc-se-préparer" class="nav-link active" data-scroll-target="#se-préparer">Se préparer</a></li>
   <li><a href="#participer" id="toc-participer" class="nav-link" data-scroll-target="#participer">Participer</a></li>
+  <li><a href="#sexercer" id="toc-sexercer" class="nav-link" data-scroll-target="#sexercer">S’exercer</a></li>
+  <li><a href="#présentation-suivante" id="toc-présentation-suivante" class="nav-link" data-scroll-target="#présentation-suivante">Présentation suivante</a></li>
   </ul>
 </nav>
     </div>
@@ -432,8 +436,8 @@ div.csl-indent {
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title">Recherche adversariale</h1>
-<p class="subtitle lead">CSI4506 Introduction à l’intelligence artificielle</p>
+<h1 class="title">Algorithmes génétiques : représentations et expériences</h1>
+<p class="subtitle lead">CSI 4506 Introduction à l’intelligence artificielle</p>
 </div>
 
 
@@ -460,21 +464,37 @@ Important
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>Pour des informations détaillées concernant <strong>l’évaluation du cours CSI 4106</strong>, veuillez consulter la page <a href="../../course-eval">évaluation de cours</a>. La période d’évaluation pour le trimestre d’automne est prévue du <strong>23 novembre au 4 décembre 2026</strong>.</p>
-<p><strong>Échéance</strong> : Le devoir 4 doit être soumis au plus tard le 9 décembre 2026 à 23 heures. Veuillez consulter l’énoncé du devoir disponible sur Brightspace.</p>
+<p><strong>Échéance :</strong> Le devoir 4 doit être remis individuellement au plus tard le 9 décembre 2026 à 23 h. Consultez l’énoncé et les consignes d’accès sur Brightspace.</p>
+<p>Cette présentation traite des opérateurs sur les permutations et des comparaisons contrôlées utilisés dans le devoir.</p>
 </div>
 </div>
-<section id="préparer" class="level2">
-<h2 class="anchored" data-anchor-id="préparer">Préparer</h2>
+<section id="se-préparer" class="level2">
+<h2 class="anchored" data-anchor-id="se-préparer">Se préparer</h2>
 <ul>
-<li><span class="citation" data-cites="Russell:2020aa">Russell et Norvig (<a href="#ref-Russell:2020aa" role="doc-biblioref">2020</a>)</span>, pages 146-156</li>
+<li><span class="citation" data-cites="Russell:2020aa">Russell et Norvig (<a href="#ref-Russell:2020aa" role="doc-biblioref">2020</a>)</span>, pages 115–119.</li>
+<li>Révisez la <a href="../../lectures/20/index.html">présentation 20</a>, en particulier la représentation, la valeur d’adaptation, la sélection, le croisement, la mutation et l’élitisme.</li>
+<li>Rappelez-vous les mouvements d’échange et d’inversion pour les tournées du voyageur de commerce de la <a href="../../lectures/19/index.html">présentation 19</a>.</li>
 </ul>
 </section>
 <section id="participer" class="level2">
 <h2 class="anchored" data-anchor-id="participer">Participer</h2>
 <ul>
-<li><a href="slides.html">présentation</a> (<a href="slides.pdf">PDF</a>, <a href="slides.ipynb" download="csi4506_lecture-21.ipynb">Jupyter Notebook</a>)</li>
+<li><a href="slides.html">présentation</a> (<a href="slides.pdf">PDF</a>, <a href="slides.ipynb" download="csi4506_slides-21.ipynb">Carnet Jupyter</a>)</li>
 </ul>
+</section>
+<section id="sexercer" class="level2">
+<h2 class="anchored" data-anchor-id="sexercer">S’exercer</h2>
+<ul>
+<li><a href="../20/knapsack.html">Algorithmes gloutons et génétiques pour le problème du sac à dos 0/1 <i class="fa-brands fa-python" aria-label="python"></i></a> (<a href="../20/knapsack.pdf">PDF</a>, <a href="../20/knapsack.ipynb" download="csi4506_knapsack.ipynb">Carnet Jupyter</a>) — Réutilisez le document complémentaire autonome de la présentation 20.</li>
+<li><a href="../../lectures/20/ga_cnn_sequence_design.html">Conception de séquences avec un algorithme génétique et une fonction d’adaptation fondée sur un CNN <i class="fa-brands fa-python" aria-label="python"></i></a> (<a href="../20/ga_cnn_sequence_design.pdf">PDF</a>, <a href="../20/ga_cnn_sequence_design.ipynb" download="csi4506_ga_cnn_sequence_design.ipynb">Carnet Jupyter</a>) — Explorez les séquences à valeurs catégorielles, le croisement uniforme et une fonction d’adaptation apprise.</li>
+<li>Retracez à la main le croisement OX1 à remplissage circulaire et expliquez comment il préserve une tournée valide.</li>
+<li>Expliquez la différence entre une mutation par gène et une mutation par descendant.</li>
+<li>Comparez des tailles de population sous un budget fixe d’évaluations de la fonction d’adaptation. Lorsque le budget lui-même est le facteur étudié, gardez les autres paramètres fixes.</li>
+</ul>
+</section>
+<section id="présentation-suivante" class="level2">
+<h2 class="anchored" data-anchor-id="présentation-suivante">Présentation suivante</h2>
+<p>La <a href="../../lectures/22/index.html">présentation 22</a> introduit la recherche adversariale avec minimax et l’élagage alpha–bêta.</p>
 
 
 

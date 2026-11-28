@@ -2,13 +2,13 @@
 
 Date de publication
 
-31 octobre 2026
+24 novembre 2026
 
 Cette page présente un calendrier des sujets, des contenus et des devoirs pour le trimestre.
 
-Veuillez noter que cette page sera mis à jour au fur et à mesure que le trimestre avance, avec toutes les modifications documentées ici.
+Cette page sera mise à jour au fil du trimestre ; toutes les modifications y seront indiquées.
 
-| Date | Sujet | Lecture | Devoir | Examen |
+| Date | Sujet | Présentation | Devoir | Examen |
 |----|----|:--:|:--:|:---|
 | 9 sept. | [Définir l’IA](lectures/01/index.llms.md) | [](lectures/01/slides.llms.md) [](lectures/01/slides.pdf) | \- | \- |
 | 14 sept. | [Introduction à l’apprentissage automatique](lectures/02/index.llms.md) | [](lectures/02/slides.llms.md) [](lectures/02/slides.pdf) | \- | \- |
@@ -37,8 +37,8 @@ Veuillez noter que cette page sera mis à jour au fur et à mesure que le trimes
 | 18 nov. | \- | \- | \- | Quiz |
 | 23 nov. | [Recherche locale](lectures/19/index.llms.md) | [](lectures/19/slides.llms.md) [](lectures/19/slides.pdf) | \- | \- |
 | 25 nov. | [Métaheuristiques à population](lectures/20/index.llms.md) | [](lectures/20/slides.llms.md) [](lectures/20/slides.pdf) | \- | \- |
-| 30 nov. | [Métaheuristiques à population (suite](lectures/20/index.llms.md)) | [](lectures/20/slides.llms.md) [](lectures/20/slides.pdf) | \- | \- |
-| 2 dec. | [Recherche adversariale](lectures/21/index.llms.md) | [](lectures/21/slides.llms.md) [](lectures/21/slides.pdf) | \- | \- |
-| 7 dec. | [Recherche Arborescente de Monte-Carlo](lectures/22/index.llms.md) | [](lectures/22/slides.llms.md) [](lectures/22/slides.pdf) | \- | \- |
-| 9 dec. | [Recherche Arborescente de Monte-Carlo (suite](lectures/22/index.llms.md)) | [](lectures/22/slides.llms.md) [](lectures/22/slides.pdf) | \- | \- |
+| 30 nov. | [Algorithmes génétiques : représentations et expériences](lectures/21/index.llms.md) | [](lectures/21/slides.llms.md) [](lectures/21/slides.pdf) | \- | \- |
+| 2 dec. | [Recherche adversariale](lectures/22/index.llms.md) | [](lectures/22/slides.llms.md) [](lectures/22/slides.pdf) | \- | \- |
+| 7 dec. | [Recherche Arborescente de Monte-Carlo](lectures/23/index.llms.md) | [](lectures/23/slides.llms.md) [](lectures/23/slides.pdf) | \- | \- |
+| 9 dec. | [Recherche Arborescente de Monte-Carlo (suite)](lectures/23/index.llms.md) | [](lectures/23/slides.llms.md) [](lectures/23/slides.pdf) | \- | \- |
 | 9 dec. | \- | \- | D4: Recherche | \- |

@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>Recherche arborescente de Monte-Carlo – CSI 4506 - Automne 2026</title>
+<title>Recherche adversariale – CSI 4506 - Automne 2026</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -68,6 +68,8 @@ div.csl-indent {
 <link href="../../site_libs/bootstrap/bootstrap-98c7db931a85d9ab1fb3feaac0faa502.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
 <link href="../../site_libs/bootstrap/bootstrap-dark-0455937d2cbe398515a871030189d4b5.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
 <link href="../../site_libs/bootstrap/bootstrap-98c7db931a85d9ab1fb3feaac0faa502.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../../site_libs/quarto-contrib/fontawesome6-1.2.0/all.min.css" rel="stylesheet">
+<link href="../../site_libs/quarto-contrib/fontawesome6-1.2.0/latex-fontsize.css" rel="stylesheet">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -97,8 +99,8 @@ div.csl-indent {
 }</script>
 
 
-<meta property="og:title" content="Recherche arborescente de Monte-Carlo – CSI 4506 - Automne 2026">
-<meta property="og:description" content="CSI4506 Introduction à l’intelligence artificielle">
+<meta property="og:title" content="Recherche adversariale – CSI 4506 - Automne 2026">
+<meta property="og:description" content="CSI 4506 Introduction à l’intelligence artificielle">
 <meta property="og:site_name" content="CSI 4506 - Automne 2026">
 </head>
 
@@ -423,6 +425,8 @@ div.csl-indent {
   <ul>
   <li><a href="#préparer" id="toc-préparer" class="nav-link active" data-scroll-target="#préparer">Préparer</a></li>
   <li><a href="#participer" id="toc-participer" class="nav-link" data-scroll-target="#participer">Participer</a></li>
+  <li><a href="#pratiquer" id="toc-pratiquer" class="nav-link" data-scroll-target="#pratiquer">Pratiquer</a></li>
+  <li><a href="#prochaine-présentation" id="toc-prochaine-présentation" class="nav-link" data-scroll-target="#prochaine-présentation">Prochaine présentation</a></li>
   </ul>
 </nav>
     </div>
@@ -432,8 +436,8 @@ div.csl-indent {
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title">Recherche arborescente de Monte-Carlo</h1>
-<p class="subtitle lead">CSI4506 Introduction à l’intelligence artificielle</p>
+<h1 class="title">Recherche adversariale</h1>
+<p class="subtitle lead">CSI 4506 Introduction à l’intelligence artificielle</p>
 </div>
 
 
@@ -460,21 +464,36 @@ Important
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>Pour des informations détaillées concernant <strong>l’évaluation du cours CSI 4106</strong>, veuillez consulter la page <a href="../../course-eval">évaluation de cours</a>. La période d’évaluation pour le trimestre d’automne est prévue du <strong>23 novembre au 4 décembre 2026</strong>.</p>
-<p><strong>Échéance</strong> : Le devoir 4 doit être soumis au plus tard le 9 décembre 2026 à 23 heures. Veuillez consulter l’énoncé du devoir disponible sur Brightspace.</p>
+<p>Pour des renseignements détaillés sur <strong>l’évaluation du cours CSI 4506</strong>, veuillez consulter la page <a href="../../course-eval">évaluation du cours</a>. La période d’évaluation du trimestre d’automne se déroule du <strong>23 novembre au 4 décembre 2026</strong>.</p>
+<p><strong>Échéance :</strong> le devoir 4 doit être remis individuellement au plus tard le 9 décembre 2026 à 23 h. Consultez l’énoncé du devoir et les consignes d’accès sur Brightspace.</p>
 </div>
 </div>
 <section id="préparer" class="level2">
 <h2 class="anchored" data-anchor-id="préparer">Préparer</h2>
 <ul>
-<li><span class="citation" data-cites="Russell:2020aa">Russell et Norvig (<a href="#ref-Russell:2020aa" role="doc-biblioref">2020</a>)</span>, pages 161-164</li>
+<li><span class="citation" data-cites="Russell:2020aa">Russell et Norvig (<a href="#ref-Russell:2020aa" role="doc-biblioref">2020</a>)</span>, pages 146-156</li>
 </ul>
 </section>
 <section id="participer" class="level2">
 <h2 class="anchored" data-anchor-id="participer">Participer</h2>
 <ul>
-<li><a href="slides.html">présentation</a> (<a href="slides.pdf">PDF</a>, <a href="slides.ipynb" download="csi4506_lecture-22.ipynb">Jupyter Notebook</a>)</li>
+<li><a href="slides.html">présentation</a> (<a href="slides.pdf">PDF</a>, <a href="slides.ipynb" download="csi4506_slides-22.ipynb">Jupyter Notebook</a>)</li>
 </ul>
+<p>Les définitions du cadre de jeu restent disponibles pour l’étude. L’<a href="slides.html#/framework-example">exemple de partie</a> montre comment les règles du jeu, les solveurs et le gestionnaire de partie s’articulent.</p>
+</section>
+<section id="pratiquer" class="level2">
+<h2 class="anchored" data-anchor-id="pratiquer">Pratiquer</h2>
+<ul>
+<li><a href="../../lectures/22/chess-tournament.html">Échecs : jeu aléatoire et recherche alpha–bêta <i class="fa-brands fa-python" aria-label="python"></i></a> — Document d’accompagnement facultatif pour l’étude autonome : jeu aléatoire contre recherche alpha–bêta, comparaisons contrôlées de l’ordre des coups, profondeur de recherche, expérience facultative avec un budget de temps et limites de l’évaluation pondérée du matériel.</li>
+<li>Prédisez les résultats de minimax contre un joueur aléatoire dans les deux rôles, puis de deux joueurs optimaux. Distinguez une garantie d’un taux de victoire empirique.</li>
+<li>Dans l’exemple alpha–bêta, expliquez quelle solution de rechange d’un ancêtre rend chaque branche élaguée sans incidence sur sa décision.</li>
+<li>Comparez les appels récursifs à partir du même plateau, avec le même joueur au trait et le même ordre des coups. Expliquez pourquoi une partie entre deux joueurs n’isole pas l’efficacité de l’élagage.</li>
+<li>Consultez l’annexe pour la mise en cache, les symétries, les vidéos et les détails d’implémentation.</li>
+</ul>
+</section>
+<section id="prochaine-présentation" class="level2">
+<h2 class="anchored" data-anchor-id="prochaine-présentation">Prochaine présentation</h2>
+<p>La <a href="../../lectures/23/index.html">présentation 23</a> introduit la recherche arborescente Monte-Carlo.</p>
 
 
 
