@@ -2,7 +2,7 @@
 
 Date de publication
 
-24 novembre 2026
+29 novembre 2026
 
 Cette page présente un calendrier des sujets, des contenus et des devoirs pour le trimestre.
 
@@ -39,6 +39,6 @@ Cette page sera mise à jour au fil du trimestre ; toutes les modifications y se
 | 25 nov. | [Métaheuristiques à population](lectures/20/index.llms.md) | [](lectures/20/slides.llms.md) [](lectures/20/slides.pdf) | \- | \- |
 | 30 nov. | [Algorithmes génétiques : représentations et expériences](lectures/21/index.llms.md) | [](lectures/21/slides.llms.md) [](lectures/21/slides.pdf) | \- | \- |
 | 2 dec. | [Recherche adversariale](lectures/22/index.llms.md) | [](lectures/22/slides.llms.md) [](lectures/22/slides.pdf) | \- | \- |
-| 7 dec. | [Recherche Arborescente de Monte-Carlo](lectures/23/index.llms.md) | [](lectures/23/slides.llms.md) [](lectures/23/slides.pdf) | \- | \- |
-| 9 dec. | [Recherche Arborescente de Monte-Carlo (suite)](lectures/23/index.llms.md) | [](lectures/23/slides.llms.md) [](lectures/23/slides.pdf) | \- | \- |
+| 7 déc. | [Recherche arborescente de Monte-Carlo : échantillonnage et exploration guidée](lectures/23/index.llms.md) | [](lectures/23/slides.llms.md) [](lectures/23/slides.pdf) | \- | \- |
+| 9 déc. | [Recherche arborescente de Monte-Carlo : implémentation et expériences](lectures/24/index.llms.md) | [](lectures/24/slides.llms.md) [](lectures/24/slides.pdf) | \- | \- |
 | 9 dec. | \- | \- | D4: Recherche | \- |

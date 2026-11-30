@@ -1,0 +1,2260 @@
+<!DOCTYPE html>
+<html lang="fr"><head>
+<script src="../../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../../site_libs/quarto-html/tabby.min.js"></script>
+<script src="../../site_libs/quarto-html/popper.min.js"></script>
+<script src="../../site_libs/quarto-html/tippy.umd.min.js"></script>
+<link href="../../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../../site_libs/quarto-html/light-border.css" rel="stylesheet">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../../site_libs/quarto-contrib/glightbox/glightbox.min.js"></script>
+<link href="../../site_libs/quarto-contrib/glightbox/glightbox.min.css" rel="stylesheet">
+<link href="../../site_libs/quarto-contrib/glightbox/lightbox.css" rel="stylesheet"><meta charset="utf-8">
+  <meta name="generator" content="quarto-1.10.18">
+
+  <meta name="author" content="Marcel Turcotte">
+  <title>CSI 4506 - Automne 2026 – Recherche arborescente de Monte-Carlo : échantillonnage et exploration guidée</title>
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, minimal-ui">
+  <link rel="stylesheet" href="../../site_libs/revealjs/dist/reset.css">
+  <link rel="stylesheet" href="../../site_libs/revealjs/dist/reveal.css">
+  <style>
+    /* Default styles provided by pandoc.
+    ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+    */
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: 1.5em;}
+    div.column{flex: auto;}
+    @media screen {
+    div.columns{gap: min(4vw, 1.5em);}
+    div.column{overflow-x: auto;}
+    }
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    ul.task-list{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+      vertical-align: middle;
+    }
+    /* CSS for syntax highlighting */
+    html { -webkit-text-size-adjust: 100%; }
+    pre > code.sourceCode { white-space: pre; position: relative; }
+    pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+    pre > code.sourceCode > span:empty { height: 1.2em; }
+    .sourceCode { overflow: visible; }
+    code.sourceCode > span { color: inherit; text-decoration: inherit; }
+    div.sourceCode { margin: 1em 0; }
+    pre.sourceCode { margin: 0; }
+    @media screen {
+    div.sourceCode { overflow: auto; }
+    }
+    @media print {
+    pre > code.sourceCode { white-space: pre-wrap; }
+    pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+    }
+    pre.numberSource code
+      { counter-reset: source-line 0; }
+    pre.numberSource code > span
+      { position: relative; left: -4em; counter-increment: source-line; }
+    pre.numberSource code > span > a:first-child::before
+      { content: counter(source-line);
+        position: relative; left: -1em; text-align: right; vertical-align: baseline;
+        border: none; display: inline-block;
+        -webkit-touch-callout: none; -webkit-user-select: none;
+        -khtml-user-select: none; -moz-user-select: none;
+        -ms-user-select: none; user-select: none;
+        padding: 0 4px; width: 4em;
+        color: #aaaaaa;
+      }
+    pre.numberSource { margin-left: 3em; border-left: 1px solid #aaaaaa;  padding-left: 4px; }
+    div.sourceCode
+      { color: #003b4f; background-color: #f1f3f5; }
+    @media screen {
+    pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+    }
+    code span { color: #003b4f; } /* Normal */
+    code span.al { color: #ad0000; } /* Alert */
+    code span.an { color: #5e5e5e; } /* Annotation */
+    code span.at { color: #657422; } /* Attribute */
+    code span.bn { color: #ad0000; } /* BaseN */
+    code span.bu { } /* BuiltIn */
+    code span.cf { color: #003b4f; font-weight: bold; } /* ControlFlow */
+    code span.ch { color: #20794d; } /* Char */
+    code span.cn { color: #8f5902; } /* Constant */
+    code span.co { color: #5e5e5e; } /* Comment */
+    code span.cv { color: #5e5e5e; font-style: italic; } /* CommentVar */
+    code span.do { color: #5e5e5e; font-style: italic; } /* Documentation */
+    code span.dt { color: #ad0000; } /* DataType */
+    code span.dv { color: #ad0000; } /* DecVal */
+    code span.er { color: #ad0000; } /* Error */
+    code span.ex { } /* Extension */
+    code span.fl { color: #ad0000; } /* Float */
+    code span.fu { color: #4758ab; } /* Function */
+    code span.im { color: #00769e; } /* Import */
+    code span.in { color: #5e5e5e; } /* Information */
+    code span.kw { color: #003b4f; font-weight: bold; } /* Keyword */
+    code span.op { color: #5e5e5e; } /* Operator */
+    code span.ot { color: #003b4f; } /* Other */
+    code span.pp { color: #ad0000; } /* Preprocessor */
+    code span.sc { color: #5e5e5e; } /* SpecialChar */
+    code span.ss { color: #20794d; } /* SpecialString */
+    code span.st { color: #20794d; } /* String */
+    code span.va { color: #111111; } /* Variable */
+    code span.vs { color: #20794d; } /* VerbatimString */
+    code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
+    /* CSS for citations */
+    div.csl-bib-body { }
+    div.csl-entry {
+      clear: both;
+    }
+    .hanging-indent div.csl-entry {
+      margin-left:2em;
+      text-indent:-2em;
+    }
+    div.csl-left-margin {
+      min-width:2em;
+      float:left;
+    }
+    div.csl-right-inline {
+      margin-left:2em;
+      padding-left:1em;
+    }
+    div.csl-indent {
+      margin-left: 2em;
+    }  </style>
+  <link rel="stylesheet" href="../../site_libs/revealjs/dist/theme/quarto-2740581606dc327e82f18f789b69d8a0.css">
+  <link rel="stylesheet" href="../../assets/css/reveal-common.css">
+  <script>window.backupDefine = window.define; window.define = undefined;</script><script src="https://cdn.jsdelivr.net/npm/katex@latest/dist/katex.min.js"></script>
+  <script>document.addEventListener("DOMContentLoaded", function () {
+ var mathElements = document.getElementsByClassName("math");
+ var macros = [];
+ for (var i = 0; i < mathElements.length; i++) {
+  var texText = mathElements[i].firstChild;
+  if (mathElements[i].tagName == "SPAN") {
+   katex.render(texText.data, mathElements[i], {
+    displayMode: mathElements[i].classList.contains('display'),
+    throwOnError: false,
+    macros: macros,
+    fleqn: false
+   });
+}}});
+  </script>
+  <script>window.define = window.backupDefine; window.backupDefine = undefined;</script><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@latest/dist/katex.min.css">
+  <link href="../../site_libs/revealjs/plugin/quarto-line-highlight/line-highlight.css" rel="stylesheet">
+  <link href="../../site_libs/revealjs/plugin/reveal-menu/menu.css" rel="stylesheet">
+  <link href="../../site_libs/revealjs/plugin/reveal-menu/quarto-menu.css" rel="stylesheet">
+  <link href="../../site_libs/revealjs/plugin/reveal-chalkboard/font-awesome/css/all.css" rel="stylesheet">
+  <link href="../../site_libs/revealjs/plugin/reveal-chalkboard/style.css" rel="stylesheet">
+  <link href="../../site_libs/revealjs/plugin/quarto-support/footer.css" rel="stylesheet">
+  <style type="text/css">
+    .reveal div.sourceCode {
+      margin: 0;
+      overflow: auto;
+    }
+    .reveal div.hanging-indent {
+      margin-left: 1em;
+      text-indent: -1em;
+    }
+    .reveal .slide:not(.center) {
+      height: 100%;
+    }
+    .reveal .slide.scrollable {
+      overflow-y: auto;
+    }
+    .reveal .footnotes {
+      height: 100%;
+      overflow-y: auto;
+    }
+    .reveal .slide .absolute {
+      position: absolute;
+      display: block;
+    }
+    .reveal .footnotes ol {
+      counter-reset: ol;
+      list-style-type: none; 
+      margin-left: 0;
+    }
+    .reveal .footnotes ol li:before {
+      counter-increment: ol;
+      content: counter(ol) ". "; 
+    }
+    .reveal .footnotes ol li > p:first-child {
+      display: inline-block;
+    }
+    .reveal .slide ul,
+    .reveal .slide ol {
+      margin-bottom: 0.5em;
+    }
+    .reveal .slide ul li,
+    .reveal .slide ol li {
+      margin-top: 0.4em;
+      margin-bottom: 0.2em;
+    }
+    .reveal .slide ul[role="tablist"] li {
+      margin-bottom: 0;
+    }
+    .reveal .slide ul li > *:first-child,
+    .reveal .slide ol li > *:first-child {
+      margin-block-start: 0;
+    }
+    .reveal .slide ul li > *:last-child,
+    .reveal .slide ol li > *:last-child {
+      margin-block-end: 0;
+    }
+    .reveal .slide .columns:nth-child(3) {
+      margin-block-start: 0.8em;
+    }
+    .reveal blockquote {
+      box-shadow: none;
+    }
+    .reveal .tippy-content>* {
+      margin-top: 0.2em;
+      margin-bottom: 0.7em;
+    }
+    .reveal .tippy-content>*:last-child {
+      margin-bottom: 0.2em;
+    }
+    .reveal .slide > img.stretch.quarto-figure-center,
+    .reveal .slide > img.r-stretch.quarto-figure-center {
+      display: block;
+      margin-left: auto;
+      margin-right: auto; 
+    }
+    .reveal .slide > img.stretch.quarto-figure-left,
+    .reveal .slide > img.r-stretch.quarto-figure-left  {
+      display: block;
+      margin-left: 0;
+      margin-right: auto; 
+    }
+    .reveal .slide > img.stretch.quarto-figure-right,
+    .reveal .slide > img.r-stretch.quarto-figure-right  {
+      display: block;
+      margin-left: auto;
+      margin-right: 0; 
+    }
+  </style>
+<meta property="og:title" content="Recherche arborescente de Monte-Carlo : échantillonnage et exploration guidée – CSI 4506 - Automne 2026">
+<meta property="og:description" content="CSI 4506 Introduction à l’intelligence artificielle">
+<meta property="og:site_name" content="CSI 4506 - Automne 2026">
+</head>
+<body class="quarto-light">
+  <div class="reveal">
+    <div class="slides">
+
+<section id="title-slide" class="quarto-title-block center">
+  <h1 class="title">Recherche arborescente de Monte-Carlo : échantillonnage et exploration guidée</h1>
+  <p class="subtitle">CSI 4506 Introduction à l’intelligence artificielle</p>
+
+<div class="quarto-title-authors">
+<div class="quarto-title-author">
+<div class="quarto-title-author-name">
+Marcel Turcotte
+</div>
+</div>
+</div>
+
+  <p class="date">Version: nov. 29, 2026 21:10</p>
+</section>
+<section>
+<section id="préambule" class="title-slide slide level1 center">
+<h1>Préambule</h1>
+
+</section>
+<section id="message-du-jour" class="slide level2">
+<h2>Message du jour</h2>
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><a href="../../assets/images/asterisk_cotra_lee_2026-04.png" class="lightbox" data-gallery="quarto-lightbox-gallery-1"><img data-src="../../assets/images/asterisk_cotra_lee_2026-04.png" class="quarto-figure quarto-figure-center" height="475"></a></p>
+</figure>
+</div>
+
+<aside><div>
+<p><a href="https://asteriskmag.com/issues/14/how-long-until-ai-doesn-t-need-humans" class="external" data-icon="true">Combien de temps avant que l’IA n’ait plus besoin des humains?</a>, Asterisk Magazine, 2026-06-10.</p>
+</div></aside></section>
+<section id="objectifs-dapprentissage" class="slide level2">
+<h2>Objectifs d’apprentissage</h2>
+<ul>
+<li><strong>Suivre</strong> les quatre étapes de la recherche arborescente de Monte-Carlo (MCTS).</li>
+<li><strong>Interpréter</strong> les nombres de visites, les retours cumulés et les retours moyens.</li>
+<li><strong>Prédire</strong> une sélection selon UCT et expliquer sa prime d’exploration.</li>
+<li><strong>Distinguer</strong> la sélection d’un chemin de simulation du choix du coup final.</li>
+<li><strong>Expliquer</strong> ce qu’une recherche à budget limité permet ou non d’établir.</li>
+</ul>
+<aside class="notes">
+<p>La recherche arborescente de Monte-Carlo est abordée dans deux présentations. Celle-ci développe les idées générales et suit l’algorithme à l’aide d’un exemple détaillé. La <a href="../../lectures/24/index.html">présentation 24</a> fournit une implémentation en Python et utilise des expériences pour étudier son comportement.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="motivation" class="slide level2 smaller">
+<h2>Motivation</h2>
+<p>En apprentissage supervisé, nous apprenons à partir d’exemples étiquetés. L’<strong>apprentissage par renforcement</strong> adopte une autre approche : apprendre quelles actions fonctionnent bien à partir des récompenses qu’elles produisent. La <strong>recherche arborescente de Monte-Carlo</strong> nous offre une introduction progressive à cette idée. Avec un simulateur des règles, nous pouvons essayer des suites de coups possibles et utiliser leurs issues pour choisir un coup. Nous nous appuierons sur la recherche arborescente et l’échantillonnage aléatoire déjà familiers, sans développer tout l’appareil de l’apprentissage par renforcement.</p>
+</section></section>
+<section>
+<section id="introduction" class="title-slide slide level1 center">
+<h1>Introduction</h1>
+
+</section>
+<section id="recherche-arborescente-de-monte-carlo-mcts" class="slide level2">
+<h2>Recherche arborescente de Monte-Carlo (MCTS)</h2>
+<p>La présentation 16 a introduit <strong>AlphaGo</strong> comme exemple de recherche dans le raisonnement. La présentation 22 a montré pourquoi l’exploration complète de l’arbre de jeu devient impraticable.</p>
+<p><strong>Pourrions-nous estimer la valeur d’une position en jouant quelques suites de coups possibles?</strong></p>
+<aside class="notes">
+<p>Minimax raisonne sur la meilleure réponse à chaque tour. Avec un grand arbre, même la recherche alpha–bêta doit limiter son travail et évaluer des positions non terminales. La recherche arborescente de Monte-Carlo utilise des suites de coups échantillonnées pour guider la répartition de ce travail. Elle fait croître un arbre de recherche mémorisé et met ses statistiques à jour de façon répétée.</p>
+<p>Les retours de quelques suites de coups aléatoires sont des estimations dépendant des choix échantillonnés, et non des valeurs minimax exactes. MCTS utilise l’arbre en croissance pour faire des choix de plus en plus éclairés dans les limites de son budget de calcul. La présentation 24 relie ces idées à une implémentation et à des expériences contrôlées.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="repères-historiques" class="slide level2">
+<h2>Repères historiques</h2>
+<ul>
+<li><strong>2006 :</strong> travaux fondateurs sur la recherche arborescente de Monte-Carlo et UCT.</li>
+<li><strong>2016 :</strong> des réseaux de politique et de valeur sont combinés à MCTS dans <strong>AlphaGo</strong> <span class="citation" data-cites="Silver:2016aa">(<a href="#/références" role="doc-biblioref" onclick="">Silver et al. 2016</a>)</span>.</li>
+</ul>
+
+<aside class="notes">
+<p>MCTS désigne une famille de méthodes; UCT applique dans l’arbre une règle de sélection fondée sur une borne supérieure de confiance. Les synthèses de Browne et ses collègues <span class="citation" data-cites="Browne:2012aa">(<a href="#/références" role="doc-biblioref" onclick="">Browne et al. 2012</a>)</span> et de Świechowski et ses collègues <span class="citation" data-cites="Swiechowski:2023aa">(<a href="#/références" role="doc-biblioref" onclick="">Świechowski et al. 2023</a>)</span> fournissent un contexte plus large.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+<aside><div>
+<p>Le <a href="https://www.remi-coulom.fr/CG2006/CG2006.pdf" class="external" data-icon="true">cadre de recherche arborescente de Coulom</a> et l’<a href="https://aima.cs.berkeley.edu/~russell/classes/cs294/s11/readings/Kocsis%2BSzepesvari%3A2006.pdf" class="external" data-icon="true">article sur UCT de Kocsis et Szepesvári</a> précèdent la synthèse ultérieure de <span class="citation" data-cites="Chaslot:2008aa">Chaslot et al. (<a href="#/références" role="doc-biblioref" onclick="">2008</a>)</span>.</p>
+</div></aside></section>
+<section id="mcts-applications" class="slide level2">
+<h2>Applications</h2>
+<ul>
+<li><strong>Conception de médicaments</strong> de novo</li>
+<li>Routage de <strong>circuits</strong> électroniques</li>
+<li>Surveillance de la charge dans les <strong>réseaux électriques intelligents</strong></li>
+<li><strong>Maintien dans la voie</strong> et dépassement</li>
+<li>Planification des mouvements en <strong>conduite autonome</strong></li>
+<li>Même la résolution du <strong>problème du voyageur de commerce</strong></li>
+</ul>
+
+<aside class="notes">
+<p>L’article de Kemmerling et ses collègues <span class="citation" data-cites="Kemmerling:2024aa">(<a href="#/références" role="doc-biblioref" onclick="">Kemmerling et al. 2024</a>)</span> illustre la grande diversité des applications de MCTS lorsqu’elle est combinée à des réseaux de neurones profonds.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+<aside><div>
+<p><strong>Voir</strong> : <span class="citation" data-cites="Kemmerling:2024aa">Kemmerling et al. (<a href="#/références" role="doc-biblioref" onclick="">2024</a>)</span></p>
+</div></aside></section>
+<section id="applications-suite" class="slide level2">
+<h2>Applications (suite)</h2>
+<ul>
+<li><strong>Échecs :</strong> l’ajout de 400 simulations MCTS fait passer le classement Elo en tournoi de 1777 (politique seule) et 1992 (valeur seule) à <strong>2470</strong> pour <strong>AlphaZero</strong>, et de 2292 (politique seule) et 2418 (valeur seule) à <strong>2858</strong> pour <strong>Leela Chess Zero</strong>. <span class="citation" data-cites="Ruoss:2024aa">Ruoss et al. (<a href="#/références" role="doc-biblioref" onclick="">2024</a>)</span></li>
+<li>Dans les <strong>modèles de raisonnement</strong>, la recherche arborescente de Monte-Carlo guide l’exploration à l’inférence et l’apprentissage par renforcement sur des trajectoires de raisonnement à plusieurs étapes. <span class="citation" data-cites="Besta:2025aa">(<a href="#/références" role="doc-biblioref" onclick="">Besta et al. 2025</a>)</span></li>
+</ul>
+</section>
+<section id="échantillonnage-de-monte-carlo" class="slide level2">
+<h2>Échantillonnage de Monte-Carlo</h2>
+<p>Une <strong>méthode de Monte-Carlo</strong> utilise des échantillons aléatoires pour estimer une quantité numérique.</p>
+<blockquote>
+<p><strong>Comment pourrions-nous estimer la qualité d’un coup sans examiner toutes les suites de coups possibles?</strong></p>
+</blockquote>
+
+<aside class="notes">
+<p>L’échantillonnage produit une estimation qui présente une variabilité. Augmenter le nombre d’échantillons fournit généralement plus d’information, mais une estimation donnée ne s’améliore pas nécessairement après chaque échantillon supplémentaire.</p>
+<p>Pour des échantillons uniformes indépendants <span class="math inline">X_i\sim\mathrm{Uniform}(a,b)</span>, une estimation de Monte-Carlo est</p>
+<p><span class="math display">
+\int_a^b f(x)\,dx \approx (b-a)\frac{1}{n}\sum_{i=1}^n f(X_i).
+</span></p>
+<p>Dans un jeu, la quantité échantillonnée peut plutôt être un retour terminal obtenu en poursuivant la partie à partir de la position actuelle. La qualité de cette estimation dépend de la manière dont ces suites de coups sont échantillonnées.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+<aside><div>
+<p>Un exemple consiste à estimer une intégrale en calculant la moyenne de valeurs échantillonnées d’une fonction. L’<a href="#/sec-numerical-integration">annexe</a> fournit un exemple visuel et du code exécutable.</p>
+</div></aside></section>
+<section id="quatre-étapes" class="slide level2">
+<h2>Quatre étapes</h2>
+<p>Pour chaque <strong>simulation</strong> terminée :</p>
+<ol type="1">
+<li><strong>Sélection :</strong> suivre un chemin dans l’arbre mémorisé.</li>
+<li><strong>Expansion :</strong> ajouter un prolongement non essayé lorsque c’est approprié.</li>
+<li><strong>Simulation</strong> (<em>rollout</em>) <strong>:</strong> simuler d’autres coups jusqu’à un état terminal.</li>
+<li><strong>Rétropropagation :</strong> mettre à jour les statistiques le long du chemin sélectionné.</li>
+</ol>
+
+<aside class="notes">
+<p>La rétropropagation signifie ici la remontée du retour d’une simulation dans l’arbre de recherche. Elle ne calcule pas de dérivées et n’entraîne pas les poids d’un réseau de neurones.</p>
+<p>MCTS admet différentes règles d’expansion, de simulation et de remontée des retours. Notre exemple visuel développe les enfants d’une feuille après sa première simulation. L’implémentation de la présentation 24 ajoute plutôt un enfant non essayé par simulation. Les deux illustrent les mêmes quatre étapes; le moment de l’expansion est un choix de conception. Les états terminaux sont évalués directement.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+<aside><div>
+<p>Laquelle de ces étapes choisit où consacrer les calculs? Laquelle fournit une nouvelle observation?</p>
+</div></aside></section>
+<section id="définition-politiques-et-valeurs" class="slide level2 smaller">
+<h2>Définition : politiques et valeurs</h2>
+<p>Une <strong>politique</strong> (<em>policy</em>) est une règle pour choisir une action.</p>
+<table class="caption-top">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Terme</th>
+<th>Rôle dans notre MCTS</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Politique d’arbre</strong> (<em>tree policy</em>)</td>
+<td>Guide le parcours de l’arbre mémorisé et détermine où l’expansion a lieu.</td>
+</tr>
+<tr class="even">
+<td><strong>Politique de simulation</strong> (<em>rollout policy</em>, ou <em>default policy</em>)</td>
+<td>Choisit les actions pendant la continuation temporaire au-delà de l’arbre mémorisé, aléatoirement ici.</td>
+</tr>
+<tr class="odd">
+<td><strong>Fonction de valeur</strong> (<em>value function</em>)</td>
+<td>Estime le retour espéré d’une position du point de vue d’un joueur précisé.</td>
+</tr>
+</tbody>
+</table>
+
+<aside class="notes">
+<p>Une politique peut choisir une action de façon déterministe ou aléatoire. Notre politique d’arbre utilise UCT pour choisir parmi les possibilités existantes. Dans l’implémentation de la présentation 24, les actions légales non essayées sont développées avant de comparer des scores UCT finis. Ensemble, ces choix déterminent comment une simulation parcourt et étend l’arbre mémorisé.</p>
+<p>La politique de simulation prend le relais pendant la continuation temporaire au-delà de cet arbre. Notre implémentation de base choisit uniformément au hasard parmi les coups légaux jusqu’à atteindre un état terminal. Les états intermédiaires de cette simulation ne sont pas tous conservés comme nœuds de l’arbre.</p>
+<p>Dans nos exemples de jeux, le retour (<em>return</em>) est le résultat numérique d’une simulation terminée. La moyenne des retours échantillonnés fournit une estimation du retour espéré d’une position. Une fonction de valeur fournit une telle estimation; elle ne précise pas quelle action entreprendre. La présentation 24 introduit ensuite un réseau de valeur qui peut estimer directement la valeur d’une position, sans nécessiter une simulation aléatoire complète <span class="citation" data-cites="Browne:2012aa">(<a href="#/références" role="doc-biblioref" onclick="">Browne et al. 2012</a>)</span>.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+<aside><div>
+<p><strong>Les politiques choisissent les actions; les valeurs évaluent les positions.</strong></p>
+</div></aside></section>
+<section id="algorithme" class="slide level2">
+<h2>Algorithme</h2>
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><a href="../../assets/images/mcts_rn-5_11.png" class="lightbox" data-gallery="quarto-lightbox-gallery-2"><img data-src="../../assets/images/mcts_rn-5_11.png" class="quarto-figure quarto-figure-center"></a></p>
+</figure>
+</div>
+
+<aside class="notes">
+<p>Le pseudocode résume le déroulement du programme. Une simulation suit l’arbre mémorisé, l’étend lorsque c’est possible, obtient un retour et met le chemin à jour. La politique d’arbre sélectionne les actions dans l’arbre mémorisé; la politique par défaut, ou de simulation, choisit les actions pendant la continuation échantillonnée au-delà de celui-ci.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+<aside><div>
+<p><span class="citation" data-cites="Russell:2020aa">Russell et Norvig (<a href="#/références" role="doc-biblioref" onclick="">2020</a>)</span>, figure 5.11. Reliez le pseudocode aux quatre étapes.</p>
+</div></aside></section>
+<section id="algorithme-interruptible" class="slide level2">
+<h2>Algorithme interruptible</h2>
+<p><strong>MCTS</strong> est un exemple classique d’<em>algorithme interruptible</em> (<em>anytime algorithm</em>) :</p>
+<ul>
+<li>Il peut être interrompu et fournir sa recommandation actuelle.</li>
+<li><strong>Plus de temps</strong> ⇒ <strong>plus de simulations</strong> ⇒ <strong>plus d’observations pour estimer les actions</strong>.</li>
+<li>Il renvoie <em>le coup qu’il recommande actuellement</em> à partir des simulations terminées jusqu’ici.</li>
+</ul>
+
+<aside><div>
+<p>Avec un budget de temps, la recherche se poursuit jusqu’à l’expiration du budget, puis l’agent agit.</p>
+</div></aside></section>
+<section id="discussion" class="slide level2">
+<h2>Discussion</h2>
+<p>Comme <strong>BFS</strong>, <strong>DFS</strong> et <span class="math inline">A^\star</span>, <strong>MCTS</strong> explore progressivement un espace de recherche.</p>
+<ul>
+<li>BFS, DFS et <span class="math inline">A^\star</span> sélectionnent un nœud dans une <strong>frontière</strong>.</li>
+<li>MCTS suit un <strong>chemin dans son arbre mémorisé</strong> pour déterminer où effectuer la prochaine expansion.</li>
+</ul>
+
+<aside class="notes">
+<p>BFS sélectionne l’entrée la plus ancienne de la frontière, DFS la plus récente, et A* une entrée de valeur <span class="math inline">g+h</span> minimale. Leur frontière contient des nœuds générés en attente d’expansion.</p>
+<p>MCTS n’a pas nécessairement besoin d’une structure distincte pour la frontière. Dans l’implémentation de la présentation 24, la sélection descend dans l’arbre mémorisé jusqu’à atteindre une position terminale ou un nœud avec une action non essayée. Un tel nœud peut déjà avoir des enfants : l’expansion n’est pas limitée aux feuilles mémorisées. Un nœud non terminal avec une action non essayée peut acquérir un enfant supplémentaire.</p>
+<p>Le lien utile est la limite entre les suites explorées et inexplorées. Les algorithmes diffèrent dans leur manière de choisir où étendre la recherche.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+<aside><div>
+<p>Qu’est-ce qui détermine où chaque algorithme poursuit sa recherche?</p>
+</div></aside></section>
+<section id="discussion-1" class="slide level2">
+<h2>Discussion</h2>
+<p><span class="math inline">A^\star</span> et <strong>MCTS</strong> utilisent tous deux des critères d’évaluation pour guider la recherche :</p>
+<ul>
+<li><span class="math inline">A^\star</span> combine le <strong>coût du chemin</strong> et une <strong>estimation du coût restant</strong>.</li>
+<li>MCTS combine des <strong>estimations des retours de simulations</strong> et une <strong>prime d’exploration</strong>.</li>
+</ul>
+<p>Une <strong>heuristique</strong> fournit une estimation; une <strong>politique</strong> précise comment choisir une action.</p>
+<aside class="notes">
+<p>Dans nos exemples de A*, l’heuristique <span class="math inline">h</span> donne la même estimation pour un état et un objectif donnés tout au long de la recherche. Le meilleur coût de chemin connu <span class="math inline">g</span> peut s’améliorer lorsqu’un chemin moins coûteux est découvert, ce qui modifie la priorité <span class="math inline">g+h</span> correspondante.</p>
+<p>Dans MCTS avec UCT, la politique d’arbre choisit les actions successives à partir des estimations actuelles des retours et des nombres de visites. La formule de sélection peut rester fixe tandis que ses entrées changent à mesure que les simulations s’accumulent. C’est en ce sens que l’évaluation est dynamique.</p>
+<p>La politique d’arbre intervient dans l’arbre mémorisé. La politique de simulation choisit les actions pendant la continuation au-delà de cet arbre; elle est aléatoire dans notre implémentation de base. Une politique n’est donc pas un autre nom pour une valeur heuristique <span class="citation" data-cites="Browne:2012aa">(<a href="#/références" role="doc-biblioref" onclick="">Browne et al. 2012</a>)</span>.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="discussion-2" class="slide level2">
+<h2>Discussion</h2>
+<p>Comme le <strong>recuit simulé</strong> et les <strong>algorithmes génétiques</strong>, <strong>MCTS</strong> incorpore un mécanisme pour équilibrer <strong>exploration</strong> et <strong>exploitation</strong>.</p>
+
+<aside class="notes">
+<p>En recuit simulé, les déplacements qui améliorent l’objectif sont acceptés, tandis que la température contrôle la probabilité d’accepter ceux qui le dégradent. Une température plus élevée permet davantage de tels déplacements.</p>
+<p>Dans un algorithme génétique, la sélection favorise les individus ayant une meilleure adaptation, tandis que le croisement et la mutation génèrent de la variation. Le croisement peut à la fois préserver des parties utiles des solutions existantes et produire de nouvelles combinaisons.</p>
+<p>Dans MCTS avec UCT, le retour moyen favorise les actions qui semblent actuellement prometteuses, tandis que la prime d’exploration encourage l’étude des possibilités moins échantillonnées. Contrairement à une température de recuit dont l’évolution est explicitement définie, la prime change avec les nombres de visites même lorsque la constante d’exploration reste fixe. La comparaison est approfondie dans l’<a href="#/exploration-scale">annexe</a>.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+<aside><div>
+<p>Où chaque méthode encourage-t-elle l’exploration, et où favorise-t-elle ce qui semble déjà prometteur?</p>
+</div></aside></section>
+<section id="discussion-3" class="slide level2">
+<h2>Discussion</h2>
+<ul>
+<li><strong>MCTS</strong> revisite son arbre mémorisé de façon répétée et <strong>met à jour les estimations des retours</strong> à l’aide de nouvelles simulations.</li>
+<li><span class="math inline">A^\star</span> conserve les <strong>meilleurs coûts de chemin connus</strong> et les met à jour lorsqu’un chemin moins coûteux est découvert; son heuristique reste fixe dans nos exemples.</li>
+</ul>
+
+<aside class="notes">
+<p>Les deux méthodes conservent de l’information issue de la recherche antérieure. Notre implémentation de A* enregistre les meilleurs coûts de chemin connus et conserve les chemins dans les entrées de la frontière. Sa prochaine expansion est sélectionnée dans la frontière, mais ce choix dépend de l’information accumulée lors des expansions précédentes.</p>
+<p>MCTS conserve les nombres de visites et les retours cumulés. Dans notre implémentation, chaque simulation terminée met à jour le chemin sélectionné dans l’arbre mémorisé, et non tous les nœuds mémorisés. Le retour terminal résume la continuation échantillonnée; ses états intermédiaires ne sont pas tous conservés comme nœuds de l’arbre.</p>
+<p>Davantage de simulations fournissent des observations supplémentaires et aident généralement à identifier les actions prometteuses, mais une estimation ou une recommandation particulière ne s’améliore pas nécessairement après chaque simulation. Un nombre fini de simulations ne prouve pas que le coup recommandé est optimal.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+<aside><div>
+<p>Quelle information change lorsqu’une autre simulation se termine? Lorsque <span class="math inline">A^\star</span> trouve un chemin moins coûteux?</p>
+</div></aside></section>
+<section id="discussion-4" class="slide level2">
+<h2>Discussion</h2>
+<p><strong>MCTS</strong> ne mémorise qu’une partie de l’arbre de jeu possible :</p>
+<ul>
+<li>Un <strong>arbre explicite</strong> enregistre les positions, les liens parent–enfant, les nombres de visites et les retours cumulés.</li>
+<li>Les <strong>simulations</strong> explorent des suites au-delà de cet arbre sans conserver ces états comme nœuds de l’arbre.</li>
+</ul>
+<aside class="notes">
+<p>Les règles du jeu définissent un espace de recherche implicite : les successeurs peuvent être générés au besoin, sans énumérer à l’avance l’arbre de jeu entier. MCTS mémorise un arbre partiel dans cet espace. L’expansion ajoute des nœuds explicites; la simulation génère des suites temporaires au-delà de l’arbre mémorisé.</p>
+<p>BFS, DFS et A* peuvent aussi utiliser des objets nœuds explicites et des liens vers les parents. Nos implémentations précédentes mémorisent les entrées de la frontière, les chemins et l’information sur les états atteints. L’utilisation de structures de données explicites n’est donc pas propre à MCTS.</p>
+<p>Ce qui distingue notre arbre MCTS, ce sont les statistiques de recherche conservées dans ses nœuds. Elles résument les issues des simulations et guident les visites répétées <span class="citation" data-cites="Browne:2012aa">(<a href="#/références" role="doc-biblioref" onclick="">Browne et al. 2012</a>)</span>.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section></section>
+<section>
+<section id="exemple-détaillé-en-quatre-itérations" class="title-slide slide level1 center">
+<h1>Exemple détaillé en quatre itérations</h1>
+
+</section>
+<section id="de-quel-score-calculons-nous-la-moyenne" class="slide level2 smaller">
+<h2>De quel score calculons-nous la moyenne?</h2>
+<p>L’exemple utilise des retours numériques pour <strong>un seul décideur</strong>, avec <span class="math inline">C=2</span>.</p>
+<p>Au tic-tac-toe, <code>game.evaluate(state)</code> renvoie toujours l’utilité de X :</p>
+<table class="caption-top">
+<thead>
+<tr class="header">
+<th>Issue terminale</th>
+<th style="text-align: right;">Utilité de X</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>X gagne</td>
+<td style="text-align: right;"><span class="math inline">+1</span></td>
+</tr>
+<tr class="even">
+<td>Partie nulle</td>
+<td style="text-align: right;"><span class="math inline">0</span></td>
+</tr>
+<tr class="odd">
+<td>O gagne</td>
+<td style="text-align: right;"><span class="math inline">-1</span></td>
+</tr>
+</tbody>
+</table>
+<aside class="notes">
+<p>L’exemple générique porte sur les nombres de visites et les décisions d’échantillonnage; ses retours tels que 20 et 10 ne sont pas des utilités du tic-tac-toe. Ses couleurs distinguent des parties de l’illustration, et non une alternance entre les joueurs MAX et MIN. L’échelle des récompenses et le sens du retour doivent être précisés avant d’appliquer une formule de sélection.</p>
+<p>L’implémentation adversariale de la présentation 24 convertit l’utilité terminale de X au point de vue du joueur dont c’est le tour à chaque nœud. Une simulation gagnante pour X contribue <span class="math inline">+1</span> à un nœud où X doit jouer et <span class="math inline">-1</span> à un nœud où O doit jouer. Lorsqu’un parent compare la moyenne d’un enfant, il en change le signe, car le joueur dont c’est le tour change. Chaque choix reste ainsi conforme aux intérêts du joueur courant.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="choisir-quel-enfant-échantillonner" class="slide level2">
+<h2>Choisir quel enfant échantillonner</h2>
+<p>Pour un enfant visité <span class="math inline">i</span>, UCT utilise</p>
+<p><span class="math display">
+\operatorname{UCT}(i)=\overline V_i+C\sqrt{\frac{\ln N}{n_i}}.
+</span></p>
+<ul>
+<li><span class="math inline">\overline V_i</span> : retour moyen <strong>du point de vue du parent</strong>;</li>
+<li><span class="math inline">N</span> : visites du parent; <span class="math inline">n_i</span> : visites de l’enfant;</li>
+<li><span class="math inline">C</span> : échelle d’exploration.</li>
+</ul>
+
+<aside class="notes">
+<p>UCT adapte à la recherche arborescente l’idée UCB1 issue du problème du bandit à plusieurs bras. La moyenne exploite les observations actuelles; la prime donne une nouvelle occasion aux actions moins échantillonnées. Cette prime est une priorité de recherche, et non une estimation de la probabilité de gagner; le score total peut dépasser l’intervalle des récompenses.</p>
+<p>L’exemple utilise l’étiquette « UCB1 » pour le score; cet indice y sert de règle de sélection dans l’arbre, UCT. Des scores égaux nécessitent une règle de départage. L’illustration choisit un enfant admissible; l’implémentation utilise un choix aléatoire avec un germe pour les coups non essayés.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+<aside><div>
+<p>Un enfant non visité est essayé avant d’appliquer la formule avec <span class="math inline">n_i&gt;0</span>.</p>
+</div></aside></section>
+<section id="exemple-détaillé" class="slide level2">
+<h2>Exemple détaillé</h2>
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><a href="../../assets/images/mtcs-00.png" class="lightbox" data-gallery="quarto-lightbox-gallery-3"><img data-src="../../assets/images/mtcs-00.png" class="quarto-figure quarto-figure-center" height="450"></a></p>
+</figure>
+</div>
+
+<aside class="notes">
+<p>Le premier diagramme donne un aperçu de l’arbre après quatre itérations. Les images suivantes reconstituent ces itérations. Chaque nœud mémorisé enregistre son nombre de visites <span class="math inline">n</span> et son retour total <span class="math inline">t</span>; sa moyenne est <span class="math inline">t/n</span> lorsque <span class="math inline">n&gt;0</span>. Les arêtes indiquent les actions et les lignes ondulées représentent des simulations temporaires.</p>
+<p>Avant chaque révélation, utilisez les nombres de visites et les moyennes actuels pour prédire l’enfant sélectionné ou les statistiques qui changeront. Chaque simulation terminée ne met à jour que les nœuds de son chemin sélectionné.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+<aside><div>
+<p>Adapté de : <a href="https://youtu.be/UXW2yZndl7U">Monte Carlo Tree Search</a> de John Levine, publié sur YouTube le 2017-03-06.</p>
+</div></aside></section>
+<section id="exemple-détaillé-1" class="slide level2">
+<h2>Exemple détaillé</h2>
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><a href="../../assets/images/mtcs-01.png" class="lightbox" data-gallery="quarto-lightbox-gallery-4"><img data-src="../../assets/images/mtcs-01.png" class="quarto-figure quarto-figure-center" height="450"></a></p>
+</figure>
+</div>
+
+<aside><div>
+<p>Chaque nœud conserve le nombre de visites (<span class="math inline">n</span>) et un score total (<span class="math inline">t</span>).</p>
+<p><span class="math inline">S_0</span> est l’état initial.</p>
+</div></aside></section>
+<section id="exemple-détaillé-2" class="slide level2">
+<h2>Exemple détaillé</h2>
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><a href="../../assets/images/mtcs-01b.png" class="lightbox" data-gallery="quarto-lightbox-gallery-5"><img data-src="../../assets/images/mtcs-01b.png" class="quarto-figure quarto-figure-center" height="450"></a></p>
+</figure>
+</div>
+
+<aside><div>
+<p>Ajout des actions disponibles, <span class="math inline">a_1</span> et <span class="math inline">a_2</span>, ainsi que des états correspondants, <span class="math inline">S_1</span> et <span class="math inline">S_2</span>.</p>
+</div></aside></section>
+<section id="exemple-détaillé-1.1" class="slide level2">
+<h2>Exemple détaillé (1.1)</h2>
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><a href="../../assets/images/mtcs-01b.png" class="lightbox" data-gallery="quarto-lightbox-gallery-6"><img data-src="../../assets/images/mtcs-01b.png" class="quarto-figure quarto-figure-center" height="450"></a></p>
+</figure>
+</div>
+
+<aside><div>
+<p>1.1 Début de la première itération : étape de <strong>sélection</strong>.</p>
+</div></aside></section>
+<section id="exemple-détaillé-1.1-1" class="slide level2">
+<h2>Exemple détaillé (1.1)</h2>
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><a href="../../assets/images/mtcs-01b.png" class="lightbox" data-gallery="quarto-lightbox-gallery-7"><img data-src="../../assets/images/mtcs-01b.png" class="quarto-figure quarto-figure-center" height="450"></a></p>
+</figure>
+</div>
+
+<aside><div>
+<p>1.1 Les scores UCB1 de <span class="math inline">S_1</span> et de <span class="math inline">S_2</span> valent tous deux <span class="math inline">\infty</span>, car <span class="math inline">n_1 = n_2 = 0</span>.</p>
+<p>L’un ou l’autre de ces nœuds non visités peut être sélectionné. Lequel essaieriez-vous?</p>
+</div></aside></section>
+<section id="exemple-détaillé-1.1-2" class="slide level2">
+<h2>Exemple détaillé (1.1)</h2>
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><a href="../../assets/images/mtcs-01b.png" class="lightbox" data-gallery="quarto-lightbox-gallery-8"><img data-src="../../assets/images/mtcs-01b.png" class="quarto-figure quarto-figure-center" height="450"></a></p>
+</figure>
+</div>
+
+<aside><div>
+<p>1.1 Nous avons atteint un nœud feuille, <span class="math inline">S_1</span>.</p>
+</div></aside></section>
+<section id="exemple-détaillé-1.2" class="slide level2">
+<h2>Exemple détaillé (1.2)</h2>
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><a href="../../assets/images/mtcs-01b.png" class="lightbox" data-gallery="quarto-lightbox-gallery-9"><img data-src="../../assets/images/mtcs-01b.png" class="quarto-figure quarto-figure-center" height="450"></a></p>
+</figure>
+</div>
+
+<aside class="notes">
+<p>Le statut non visité du nœud est indiqué par <span class="math inline">n=0</span>. Cette illustration échantillonne une feuille une fois avant de développer ses enfants. L’implémentation de la présentation 24 utilise plutôt la convention d’un enfant non essayé par simulation; aucune de ces règles de chronologie n’est imposée à toutes les variantes de MCTS.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+<aside><div>
+<p>1.2 <strong>Expansion</strong>. Selon la convention de cette illustration, cette feuille non visitée est échantillonnée avant l’ajout de ses enfants.</p>
+</div></aside></section>
+<section id="exemple-détaillé-1.3" class="slide level2">
+<h2>Exemple détaillé (1.3)</h2>
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><a href="../../assets/images/mtcs-02.png" class="lightbox" data-gallery="quarto-lightbox-gallery-10"><img data-src="../../assets/images/mtcs-02.png" class="quarto-figure quarto-figure-center" height="450"></a></p>
+</figure>
+</div>
+
+<aside class="notes">
+<p>Pendant une simulation, l’algorithme sélectionne les actions suivantes de manière itérative jusqu’à atteindre un nœud terminal. L’utilité de l’état obtenu est alors évaluée (<code>game.evaluate(state)</code>). La trajectoire du nœud sélectionné à l’état terminal n’est pas conservée, comme l’indique la ligne ondulée du diagramme.</p>
+<p>Les simulations partent du nœud sélectionné et se poursuivent jusqu’à un état terminal ou une limite de profondeur prédéfinie. Dans ce dernier cas, une heuristique ou une fonction de valeur est utilisée pour évaluer l’état.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+<aside><div>
+<p>1.3 Une <strong>simulation</strong> (<em>rollout</em>) consiste simplement à sélectionner des actions au hasard jusqu’à atteindre un nœud terminal. Qu’est-ce qu’un nœud terminal?</p>
+</div></aside></section>
+<section id="exemple-détaillé-1.4" class="slide level2">
+<h2>Exemple détaillé (1.4)</h2>
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><a href="../../assets/images/mtcs-03.png" class="lightbox" data-gallery="quarto-lightbox-gallery-11"><img data-src="../../assets/images/mtcs-03.png" class="quarto-figure quarto-figure-center" height="450"></a></p>
+</figure>
+</div>
+
+<aside><div>
+<p>1.4 <strong>Rétropropagation</strong>.</p>
+</div></aside></section>
+<section id="exemple-détaillé-1.fin" class="slide level2">
+<h2>Exemple détaillé (1.Fin)</h2>
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><a href="../../assets/images/mtcs-04.png" class="lightbox" data-gallery="quarto-lightbox-gallery-12"><img data-src="../../assets/images/mtcs-04.png" class="quarto-figure quarto-figure-center" height="450"></a></p>
+</figure>
+</div>
+
+<aside><div>
+<p><strong>Fin</strong> de l’itération 1.</p>
+</div></aside></section>
+<section id="exemple-détaillé-2.1" class="slide level2">
+<h2>Exemple détaillé (2.1)</h2>
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><a href="../../assets/images/mtcs-04.png" class="lightbox" data-gallery="quarto-lightbox-gallery-13"><img data-src="../../assets/images/mtcs-04.png" class="quarto-figure quarto-figure-center" height="450"></a></p>
+</figure>
+</div>
+
+<aside class="notes">
+<p>L’enfant non visité reçoit la priorité. Échantillonner chaque action disponible une fois fournit une observation initiale, et non son utilité exacte. Les sélections UCT ultérieures peuvent revisiter les actions à mesure que les observations changent.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+<aside><div>
+<p>2.1 <strong>Sélection</strong>. Calcul de la valeur UCB1 de <span class="math inline">S_1 = 20 + 2 \sqrt{\frac{\ln(1)}{1}}</span> et de <span class="math inline">S_2  = \infty</span>.</p>
+<p>Nous sélectionnons <span class="math inline">S_2</span>.</p>
+</div></aside></section>
+<section id="exemple-détaillé-2.2" class="slide level2">
+<h2>Exemple détaillé (2.2)</h2>
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><a href="../../assets/images/mtcs-04.png" class="lightbox" data-gallery="quarto-lightbox-gallery-14"><img data-src="../../assets/images/mtcs-04.png" class="quarto-figure quarto-figure-center" height="450"></a></p>
+</figure>
+</div>
+
+<aside><div>
+<p>2.2 <strong>Expansion</strong>. Cette feuille non visitée est échantillonnée avant l’ajout de ses enfants.</p>
+</div></aside></section>
+<section id="exemple-détaillé-2.3" class="slide level2">
+<h2>Exemple détaillé (2.3)</h2>
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><a href="../../assets/images/mtcs-06.png" class="lightbox" data-gallery="quarto-lightbox-gallery-15"><img data-src="../../assets/images/mtcs-06.png" class="quarto-figure quarto-figure-center" height="450"></a></p>
+</figure>
+</div>
+
+<aside><div>
+<p>2.3 <strong>Simulation</strong>.</p>
+</div></aside></section>
+<section id="exemple-détaillé-2.4" class="slide level2">
+<h2>Exemple détaillé (2.4)</h2>
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><a href="../../assets/images/mtcs-06b.png" class="lightbox" data-gallery="quarto-lightbox-gallery-16"><img data-src="../../assets/images/mtcs-06b.png" class="quarto-figure quarto-figure-center" height="450"></a></p>
+</figure>
+</div>
+
+<aside><div>
+<p>2.4 <strong>Rétropropagation</strong>.</p>
+</div></aside></section>
+<section id="exemple-détaillé-2.fin" class="slide level2">
+<h2>Exemple détaillé (2.Fin)</h2>
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><a href="../../assets/images/mtcs-07.png" class="lightbox" data-gallery="quarto-lightbox-gallery-17"><img data-src="../../assets/images/mtcs-07.png" class="quarto-figure quarto-figure-center" height="450"></a></p>
+</figure>
+</div>
+
+<aside><div>
+<p><strong>Fin</strong> de l’itération 2.</p>
+</div></aside></section>
+<section id="exemple-détaillé-3.1" class="slide level2">
+<h2>Exemple détaillé (3.1)</h2>
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><a href="../../assets/images/mtcs-07.png" class="lightbox" data-gallery="quarto-lightbox-gallery-18"><img data-src="../../assets/images/mtcs-07.png" class="quarto-figure quarto-figure-center" height="450"></a></p>
+</figure>
+</div>
+
+<aside><div>
+<p>3.1 <strong>Sélection</strong>. Calcul des valeurs UCB1.</p>
+</div></aside></section>
+<section id="exemple-détaillé-3.1-1" class="slide level2">
+<h2>Exemple détaillé (3.1)</h2>
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><a href="../../assets/images/mtcs-07.png" class="lightbox" data-gallery="quarto-lightbox-gallery-19"><img data-src="../../assets/images/mtcs-07.png" class="quarto-figure quarto-figure-center" height="450"></a></p>
+</figure>
+</div>
+
+<aside><div>
+<p>3.1 <strong>Sélection</strong>.</p>
+<p>Calcul de la valeur UCB1 de <span class="math inline">S_1 = 20 + 2 \sqrt{\frac{\ln(2)}{1}} = 21.67</span> et de <span class="math inline">S_2  = 10 + 2 \sqrt{\frac{\ln(2)}{1}} = 11.67</span>.</p>
+<p>Sélection de <span class="math inline">S_1</span></p>
+</div></aside></section>
+<section id="exemple-détaillé-3.2" class="slide level2">
+<h2>Exemple détaillé (3.2)</h2>
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><a href="../../assets/images/mtcs-07.png" class="lightbox" data-gallery="quarto-lightbox-gallery-20"><img data-src="../../assets/images/mtcs-07.png" class="quarto-figure quarto-figure-center" height="450"></a></p>
+</figure>
+</div>
+
+<aside><div>
+<p>3.2 <strong>Expansion</strong> du nœud.</p>
+</div></aside></section>
+<section id="exemple-détaillé-3.2-1" class="slide level2">
+<h2>Exemple détaillé (3.2)</h2>
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><a href="../../assets/images/mtcs-08.png" class="lightbox" data-gallery="quarto-lightbox-gallery-21"><img data-src="../../assets/images/mtcs-08.png" class="quarto-figure quarto-figure-center" height="450"></a></p>
+</figure>
+</div>
+
+<aside><div>
+<p>3.2 <strong>Expansion</strong> du nœud. Selon la convention de cette illustration, la feuille déjà visitée est maintenant développée.</p>
+</div></aside></section>
+<section id="exemple-détaillé-3.3" class="slide level2">
+<h2>Exemple détaillé (3.3)</h2>
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><a href="../../assets/images/mtcs-09.png" class="lightbox" data-gallery="quarto-lightbox-gallery-22"><img data-src="../../assets/images/mtcs-09.png" class="quarto-figure quarto-figure-center" height="450"></a></p>
+</figure>
+</div>
+
+<aside><div>
+<p>3.3 <strong>Simulation</strong>.</p>
+</div></aside></section>
+<section id="exemple-détaillé-3.4" class="slide level2">
+<h2>Exemple détaillé (3.4)</h2>
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><a href="../../assets/images/mtcs-10.png" class="lightbox" data-gallery="quarto-lightbox-gallery-23"><img data-src="../../assets/images/mtcs-10.png" class="quarto-figure quarto-figure-center" height="450"></a></p>
+</figure>
+</div>
+
+<aside><div>
+<p>3.4 <strong>Rétropropagation</strong>.</p>
+</div></aside></section>
+<section id="exemple-détaillé-3.fin" class="slide level2">
+<h2>Exemple détaillé (3.Fin)</h2>
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><a href="../../assets/images/mtcs-11.png" class="lightbox" data-gallery="quarto-lightbox-gallery-24"><img data-src="../../assets/images/mtcs-11.png" class="quarto-figure quarto-figure-center" height="450"></a></p>
+</figure>
+</div>
+
+<aside><div>
+<p><strong>Fin</strong> de l’itération 3.</p>
+</div></aside></section>
+<section id="exemple-détaillé-4.1" class="slide level2">
+<h2>Exemple détaillé (4.1)</h2>
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><a href="../../assets/images/mtcs-11.png" class="lightbox" data-gallery="quarto-lightbox-gallery-25"><img data-src="../../assets/images/mtcs-11.png" class="quarto-figure quarto-figure-center" height="450"></a></p>
+</figure>
+</div>
+
+<aside><div>
+<p>4.1 <strong>Sélection</strong>. Calcul des valeurs UCB1.</p>
+</div></aside></section>
+<section id="exemple-détaillé-4.1-1" class="slide level2">
+<h2>Exemple détaillé (4.1)</h2>
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><a href="../../assets/images/mtcs-11.png" class="lightbox" data-gallery="quarto-lightbox-gallery-26"><img data-src="../../assets/images/mtcs-11.png" class="quarto-figure quarto-figure-center" height="450"></a></p>
+</figure>
+</div>
+
+<aside><div>
+<p>Calcul de la valeur UCB1 de <span class="math inline">S_1 = \frac{20}{2} + 2 \sqrt{\frac{\ln(3)}{2}} = 10 + 2 \sqrt{\frac{\ln(3)}{2}} = 11.48</span> et de <span class="math inline">S_2 = 10 + 2 \sqrt{\frac{\ln(3)}{1}} = 12.10</span>.</p>
+<p>Sélection de <span class="math inline">S_2</span></p>
+</div></aside></section>
+<section id="exemple-détaillé-4.2" class="slide level2">
+<h2>Exemple détaillé (4.2)</h2>
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><a href="../../assets/images/mtcs-12.png" class="lightbox" data-gallery="quarto-lightbox-gallery-27"><img data-src="../../assets/images/mtcs-12.png" class="quarto-figure quarto-figure-center" height="450"></a></p>
+</figure>
+</div>
+
+<aside><div>
+<p>4.2 <strong>Expansion</strong>.</p>
+</div></aside></section>
+<section id="exemple-détaillé-4.2-1" class="slide level2">
+<h2>Exemple détaillé (4.2)</h2>
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><a href="../../assets/images/mtcs-12.png" class="lightbox" data-gallery="quarto-lightbox-gallery-28"><img data-src="../../assets/images/mtcs-12.png" class="quarto-figure quarto-figure-center" height="450"></a></p>
+</figure>
+</div>
+
+<aside><div>
+<p>4.2 <strong>Expansion</strong>. Les deux nœuds non visités ont la même priorité UCT, <span class="math inline">\infty</span>.</p>
+<p>Sélection de <span class="math inline">S_5</span>.</p>
+</div></aside></section>
+<section id="exemple-détaillé-4.3" class="slide level2">
+<h2>Exemple détaillé (4.3)</h2>
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><a href="../../assets/images/mtcs-13.png" class="lightbox" data-gallery="quarto-lightbox-gallery-29"><img data-src="../../assets/images/mtcs-13.png" class="quarto-figure quarto-figure-center" height="450"></a></p>
+</figure>
+</div>
+
+<aside><div>
+<p>4.3 <strong>Simulation</strong>.</p>
+</div></aside></section>
+<section id="exemple-détaillé-4.4" class="slide level2">
+<h2>Exemple détaillé (4.4)</h2>
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><a href="../../assets/images/mtcs-14.png" class="lightbox" data-gallery="quarto-lightbox-gallery-30"><img data-src="../../assets/images/mtcs-14.png" class="quarto-figure quarto-figure-center" height="450"></a></p>
+</figure>
+</div>
+
+<aside><div>
+<p>4.4 <strong>Rétropropagation</strong>.</p>
+</div></aside></section>
+<section id="exemple-détaillé-4.fin" class="slide level2">
+<h2>Exemple détaillé (4.Fin)</h2>
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><a href="../../assets/images/mtcs-15.png" class="lightbox" data-gallery="quarto-lightbox-gallery-31"><img data-src="../../assets/images/mtcs-15.png" class="quarto-figure quarto-figure-center" height="450"></a></p>
+</figure>
+</div>
+
+<aside><div>
+<p><strong>Fin</strong> de l’itération 4.</p>
+</div></aside></section>
+<section id="exemple-détaillé-3" class="slide level2">
+<h2>Exemple détaillé</h2>
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><a href="../../assets/images/mtcs-15.png" class="lightbox" data-gallery="quarto-lightbox-gallery-32"><img data-src="../../assets/images/mtcs-15.png" class="quarto-figure quarto-figure-center" height="450"></a></p>
+</figure>
+</div>
+
+<aside class="notes">
+<p>Notre règle de choix du coup final sélectionne l’enfant de la racine le plus visité, puis utilise son retour moyen du point de vue du joueur à la racine pour départager une égalité de visites. Une égalité exacte restante conserve le premier enfant dans l’ordre existant. Les deux enfants de la racine ont ici le même nombre de visites; le départage par la moyenne choisit donc <span class="math inline">a_2</span>.</p>
+<p>Seules les actions disponibles à la racine actuelle sont candidates pour le prochain coup réel. Toutes les simulations de cette décision commencent leur parcours de l’arbre à cette racine. Les choix plus profonds comptent aussi, car ils déterminent les suites simulées, dont les retours remontent le long du chemin mémorisé pour éclairer la recommandation à la racine.</p>
+<p>Il s’agit de la recommandation actuelle après quatre simulations, et non d’une preuve que <span class="math inline">a_2</span> est optimal. Sélectionner un chemin pour la prochaine simulation et sélectionner une action à jouer sont des décisions différentes. La première utilise une prime d’exploration; la seconde utilise l’information accumulée par la recherche sans cette prime.</p>
+<p>Le budget de simulations et le nombre de nœuds explicites sont aussi des quantités différentes. L’implémentation de la présentation 24 ajoute au plus un nouveau nœud par simulation; revisiter un nœud terminal n’en ajoute aucun. La profondeur croît de manière inégale. Aucun nombre universel de simulations n’est utilisé par tous les systèmes de jeu.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+<aside><div>
+<p>Les deux enfants de la racine ont <strong>deux visites</strong>. Leurs moyennes sont <span class="math inline">20/2=10</span> et <span class="math inline">24/2=12</span>.</p>
+<p><strong>Nous explorons de nombreux futurs possibles pour choisir un seul coup maintenant.</strong></p>
+<p><strong>Quelle action choisirions-nous si les visites sont prioritaires et que la moyenne départage une égalité?</strong></p>
+</div></aside></section></section>
+<section>
+<section id="interpréter-la-recherche" class="title-slide slide level1 center">
+<h1>Interpréter la recherche</h1>
+
+</section>
+<section id="résumé-construction-de-larbre" class="slide level2">
+<h2>Résumé : construction de l’arbre</h2>
+<p>Initialement, l’arbre mémorisé possède un seul nœud, la racine <span class="math inline">S_0</span>.</p>
+<p>Dans l’exemple détaillé, nous ajoutons ses enfants avant la première sélection.</p>
+<p>MCTS <strong>fait progressivement croître cet arbre partiel</strong>, en revisitant les nœuds existants et en ajoutant des descendants pendant la recherche.</p>
+<aside class="notes">
+<p>Les règles du jeu définissent les suites possibles sans exiger de mémoriser l’arbre de jeu entier. MCTS conserve un arbre partiel dont les statistiques guident les simulations suivantes. L’arbre est réutilisé entre les simulations d’une même décision.</p>
+<p>L’exemple ajoute les enfants de la racine avant la première itération et développe une feuille après sa première simulation. L’implémentation de la présentation 24 commence plutôt avec la racine seule et ajoute un enfant non essayé pendant une simulation. Les deux construisent l’arbre progressivement; aucune ne construit l’arbre de jeu entier à l’avance.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="résumé-quatre-étapes" class="slide level2">
+<h2>Résumé : quatre étapes</h2>
+<ol type="1">
+<li><strong>Sélection :</strong> descendre dans l’arbre mémorisé à l’aide de UCT.</li>
+<li><strong>Expansion :</strong> ajouter un prolongement légal non essayé lorsque c’est possible.</li>
+<li><strong>Simulation :</strong> échantillonner une suite de coups ou évaluer directement un état terminal.</li>
+<li><strong>Rétropropagation :</strong> mettre à jour les nombres de visites et les retours du chemin visité.</li>
+</ol>
+
+<aside class="notes">
+<p>Le chemin de sélection appartient à l’arbre explicite; la simulation peut se prolonger au-delà. L’implémentation de base enregistre le retour le long du chemin mémorisé, et non un nœud distinct pour chaque état de la simulation. La convention d’expansion de l’exemple diffère de celle de l’implémentation par son moment d’exécution, comme précisé avant le déroulement détaillé.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+<aside><div>
+<p>Qu’est-ce qui change après une simulation : le chemin sélectionné, tous les nœuds de l’arbre ou tous les états de la simulation?</p>
+</div></aside></section>
+<section id="résumé-nœuds" class="slide level2">
+<h2>Résumé : nœuds</h2>
+<p>Chaque nœud mémorisé enregistre son <strong>retour total</strong> et son <strong>nombre de visites</strong>.</p>
+<p>Leur rapport donne le <strong>retour moyen</strong>, utilisé dans le score de sélection.</p>
+<p>Les nombres de visites déterminent aussi la <strong>prime d’exploration</strong>.</p>
+
+<aside class="notes">
+<p>L’exemple note le retour cumulé <span class="math inline">t</span> et le nombre de visites <span class="math inline">n</span>, ce qui donne la moyenne <span class="math inline">t/n</span> pour un nœud visité. Le code de la présentation 24 utilise les noms W et N pour ces quantités mémorisées. Le score de sélection combine la moyenne et une prime d’exploration; la moyenne seule ne détermine pas où ira la prochaine simulation.</p>
+<p>Un nœud non visité n’a pas encore de moyenne échantillonnée. Notre implémentation essaie les actions non essayées avant de comparer des scores UCT finis, ce qui évite la division par zéro. En recherche adversariale, le point de vue du joueur associé au retour doit aussi être précisé : le solveur classique de la présentation 24 change le signe de la moyenne mémorisée d’un enfant pour la comparer du point de vue du parent.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+<aside><div>
+<p>Le retour moyen d’un nœud est-il identique à son score de sélection?</p>
+</div></aside></section>
+<section id="lexploration-peut-revenir-à-un-enfant-délaissé" class="slide level2 smaller">
+<h2>L’exploration peut revenir à un enfant délaissé</h2>
+<p><span class="math display">
+\operatorname{UCT}(i)=\overline V_i+C\sqrt{\frac{\ln N}{n_i}}.
+</span></p>
+<ul>
+<li>Fixons <span class="math inline">N</span> : davantage de visites à l’enfant <span class="math inline">i</span> réduisent sa prime.</li>
+<li>Fixons <span class="math inline">n_i</span> : davantage de visites au parent augmentent la prime de cet enfant.</li>
+<li>La prime peut compenser une différence entre les moyennes actuelles.</li>
+</ul>
+
+<aside class="notes">
+<p>L’exploration n’est limitée ni aux moyennes égales ni à une phase initiale. Pour un enfant déjà échantillonné qui n’est pas revisité alors que son parent l’est, <span class="math inline">\ln N</span> croît et sa prime augmente. Pour un enfant échantillonné régulièrement, la croissance du dénominateur réduit souvent la prime. Les deux nombres changent ensemble pendant une recherche réelle; aucune règle universelle n’impose que la prime de chaque enfant diminue à chaque itération.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+<aside><div>
+<p>Si nous continuons à choisir d’autres enfants, qu’arrive-t-il à la priorité d’un enfant délaissé?</p>
+</div></aside></section>
+<section id="prédire-où-devrait-aller-la-prochaine-simulation" class="slide level2 smaller">
+<h2>Prédire : où devrait aller la prochaine simulation?</h2>
+<p>Soit <span class="math inline">N=100</span> et <span class="math inline">C=\sqrt2</span>. Les moyennes sont du point de vue du parent.</p>
+<table class="caption-top">
+<thead>
+<tr class="header">
+<th>Enfant</th>
+<th style="text-align: right;">Visites <span class="math inline">n_i</span></th>
+<th style="text-align: right;">Moyenne <span class="math inline">\overline V_i</span></th>
+<th style="text-align: right;">Score UCT</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>A</td>
+<td style="text-align: right;">90</td>
+<td style="text-align: right;">0.7</td>
+<td style="text-align: right;">?</td>
+</tr>
+<tr class="even">
+<td>B</td>
+<td style="text-align: right;">10</td>
+<td style="text-align: right;">0.5</td>
+<td style="text-align: right;">?</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Quel enfant reçoit la prochaine simulation? Quelle action la règle finale donnant priorité aux visites jouerait-elle?</strong></p>
+<div class="fragment">
+<p>Les scores UCT sont d’environ <strong>1.020</strong> pour A et <strong>1.460</strong> pour B. La prochaine simulation va vers <strong>B</strong>; la règle du choix final choisit <strong>A</strong>.</p>
+<aside class="notes">
+<p>La moyenne estimée plus faible n’empêche pas la sélection de B pour approfondir son étude : sa prime d’exploration est plus grande. Le score n’est pas une probabilité et peut dépasser 1. Choisir le coup réel selon les visites pose une autre question que choisir où recueillir plus d’observations.</p>
+<p>Le départage par la moyenne n’intervient que lorsque les nombres de visites sont égaux. Il ne modifie pas le choix final de A dans cet exemple.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</div>
+</section>
+<section id="c-dépend-de-léchelle-des-récompenses" class="slide level2">
+<h2>C dépend de l’échelle des récompenses</h2>
+<ul>
+<li>Un <span class="math inline">C</span> plus grand donne plus d’influence à la prime d’exploration.</li>
+<li>Un <span class="math inline">C</span> plus petit donne plus de poids aux retours moyens actuels.</li>
+<li>Interprétez <span class="math inline">C</span> relativement à l’échelle de ces retours.</li>
+</ul>
+
+<aside class="notes">
+<p>L’indice UCB1 classique est établi pour des récompenses bornées dans <span class="math inline">[0,1]</span>; son coefficient ne doit pas être considéré comme un choix universellement optimal pour toutes les échelles de récompenses de MCTS. Voir <a href="https://homes.di.unimi.it/~cesabian/Pubblicazioni/ml-02.pdf" class="external" data-icon="true">Auer, Cesa-Bianchi et Fischer (2002)</a>. Nous utilisons <span class="math inline">C</span> comme paramètre expérimental explicite.</p>
+<p>Multiplier tous les retours par un facteur positif et multiplier <span class="math inline">C</span> par le même facteur préserve l’ordre des scores de sélection. Cela rappelle la relation entre la température du recuit simulé et l’échelle de l’objectif. Par exemple, une température initiale peut être liée à une cible telle que l’acceptation de 60 à 80 % des déplacements qui dégradent l’objectif. L’<a href="#/exploration-scale">annexe</a> fournit un exemple détaillé de calibration et développe la comparaison avec <span class="math inline">C</span>.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+<aside><div>
+<p>L’exemple utilise des retours tels que 20 avec <span class="math inline">C=2</span>. L’implémentation du tic-tac-toe utilise des retours dans <span class="math inline">[-1,1]</span>.</p>
+</div></aside></section>
+<section id="choisir-c-avec-un-budget-fixe" class="slide level2 smaller">
+<h2>Choisir C avec un budget fixe</h2>
+<table class="caption-top">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Un <span class="math inline">C</span> plus petit peut aider lorsque…</th>
+<th>Un <span class="math inline">C</span> plus grand peut aider lorsque…</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Les estimations actuelles sont relativement fiables.</td>
+<td>Les premiers retours sont bruités.</td>
+</tr>
+<tr class="even">
+<td>Les actions prometteuses sont faciles à distinguer.</td>
+<td>Les autres possibilités nécessitent plus d’étude.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Une valeur intermédiaire pourrait-elle mieux utiliser les simulations disponibles?</strong></p>
+
+<aside class="notes">
+<p>Une constante d’exploration plus petite peut concentrer un budget limité sur les branches prometteuses lorsque les retours échantillonnés les distinguent déjà de façon fiable. Cela peut être utile avec des simulations peu bruitées ou une bonne action facile à reconnaître. Avec très peu d’échantillons, les différences apparentes peuvent toutefois être peu fiables; un petit budget ne justifie donc pas à lui seul de réduire l’exploration.</p>
+<p>Une constante plus grande donne davantage d’occasions aux possibilités moins échantillonnées et peut éviter d’écarter une bonne action après des premiers retours malchanceux. Avec un budget fixe, cela laisse aussi moins de simulations pour affiner l’étude des branches actuellement les plus prometteuses.</p>
+<p>Les deux extrêmes peuvent donc être inefficaces dans une situation donnée : trop peu d’exploration peut engager tôt la recherche dans un mauvais choix, tandis qu’un excès peut trop disperser le budget. Une valeur intermédiaire peut donner un meilleur niveau de jeu. Son emplacement dépend de la position, de l’échelle des récompenses, du bruit des simulations, de l’adversaire et du budget de simulations; aucune forme particulière de courbe ni valeur universellement optimale n’est supposée.</p>
+<p>Gardez ces conditions fixes lors de la comparaison des constantes, répétez avec différents germes et examinez la répartition des visites ainsi que les issues. Un échantillonnage plus équilibré et un meilleur niveau de jeu sont des observations différentes.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+<aside><div>
+<p>Comparez les visites à la racine, la forme de l’arbre et les issues des parties. Les arbres de la <a href="../../lectures/24/index.html">présentation 24</a> illustrent le compromis; l’<a href="#/small-and-large-c">annexe</a> développe les conseils pratiques.</p>
+</div></aside></section>
+<section id="une-recommandation-disponible-à-tout-moment" class="slide level2">
+<h2>Une recommandation disponible à tout moment</h2>
+<p>Après une simulation terminée, MCTS peut fournir sa recommandation actuelle.</p>
+<ul>
+<li>Davantage de simulations fournissent des observations supplémentaires.</li>
+<li>Une estimation ou un coup particulier ne s’améliore pas nécessairement après chaque simulation.</li>
+<li>Un budget fini ne permet pas d’établir un jeu optimal.</li>
+</ul>
+
+<aside class="notes">
+<p>Une méthode interruptible maintient un résultat utilisable à mesure que le calcul progresse. Ici, la fin d’une simulation est le moment naturel de mise à jour. Une implémentation avec une limite de temps réel doit décider quoi faire d’une simulation encore en cours à l’expiration du délai; nos exemples utilisent un nombre fixe de simulations.</p>
+<p>L’exemple d’approfondissement itératif de la présentation 22 conservait la dernière profondeur entièrement terminée. MCTS conserve plutôt les statistiques de ses simulations terminées. Ce sont deux façons d’organiser une décision avec un calcul limité.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+<aside><div>
+<p>Comment cela se compare-t-il au fait de conserver la dernière profondeur entièrement terminée dans l’<a href="../../lectures/22/chess-tournament.html">expérience à budget de temps</a> de la présentation 22?</p>
+</div></aside></section></section>
+<section>
+<section id="épilogue" class="title-slide slide level1 center">
+<h1>Épilogue</h1>
+
+</section>
+<section id="résumé" class="slide level2 smaller">
+<h2>Résumé</h2>
+<ul>
+<li>MCTS fait croître un arbre mémorisé et échantillonne des suites de coups.</li>
+<li>Les nombres de visites et les retours cumulés guident la suite de la recherche.</li>
+<li>UCT équilibre les moyennes actuelles avec une prime d’exploration.</li>
+<li>Le point de vue du score et l’échelle des récompenses doivent être explicites.</li>
+<li>La sélection de l’action finale diffère de celle du chemin de simulation.</li>
+<li>Davantage d’observations étayent une recommandation; elles ne prouvent pas l’optimalité avec un budget fini.</li>
+</ul>
+</section>
+<section id="prochaine-présentation" class="slide level2">
+<h2>Prochaine présentation</h2>
+<p>La <a href="../../lectures/24/index.html">présentation 24</a> relie les quatre étapes au code et étudie les budgets de simulations, l’exploration et la recherche persistante.</p>
+
+<aside class="notes">
+<p>La prochaine présentation utilise la même interface de jeu que la présentation 22. Elle compare une nouvelle recherche à des statistiques de recherche persistantes, tout en distinguant la réutilisation d’information de recherche de l’entraînement d’un réseau de neurones. Les réseaux de politique et de valeur offrent un bref lien final avec la partie du cours consacrée aux réseaux de neurones.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+<aside><div>
+<p>Pouvons-nous conserver de l’information de recherche utile après un coup ou entre les parties?</p>
+</div></aside></section>
+<section id="références" class="slide level2 smaller scrollable">
+<h2>Références</h2>
+<div id="refs" class="references csl-bib-body hanging-indent" role="list">
+<div id="ref-Besta:2025aa" class="csl-entry" role="listitem">
+Besta, Maciej, Julia Barth, Eric Schreiber, et al. 2025. <em>Reasoning Language Models: A Blueprint</em>. <a href="https://arxiv.org/abs/2501.11223">https://arxiv.org/abs/2501.11223</a>.
+</div>
+<div id="ref-Browne:2012aa" class="csl-entry" role="listitem">
+Browne, Cameron B., Edward Powley, Daniel Whitehouse, et al. 2012. <span>«&nbsp;A Survey of Monte Carlo Tree Search Methods&nbsp;»</span>. <em>IEEE Transactions on Computational Intelligence and AI in Games</em> 4 (1): 1‑43. <a href="https://doi.org/10.1109/TCIAIG.2012.2186810">https://doi.org/10.1109/TCIAIG.2012.2186810</a>.
+</div>
+<div id="ref-Chaslot:2008aa" class="csl-entry" role="listitem">
+Chaslot, Guillaume, Sander Bakkes, Istvan Szita, et Pieter Spronck. 2008. <span>«&nbsp;<span>Monte-Carlo Tree Search: a new framework for game AI</span>&nbsp;»</span>. <em>Proceedings of the Fourth AAAI Conference on Artificial Intelligence and Interactive Digital Entertainment</em> (Stanford, California), AIIDE’08, 216‑17.
+</div>
+<div id="ref-Kemmerling:2024aa" class="csl-entry" role="listitem">
+Kemmerling, Marco, Daniel Lütticke, et Robert H. Schmitt. 2024. <span>«&nbsp;Beyond games: a systematic review of neural Monte Carlo tree search applications&nbsp;»</span>. <em>Applied Intelligence</em> 54 (1): 1020‑46. <a href="https://doi.org/10.1007/s10489-023-05240-w">https://doi.org/10.1007/s10489-023-05240-w</a>.
+</div>
+<div id="ref-Ruoss:2024aa" class="csl-entry" role="listitem">
+Ruoss, Anian, Grégoire Delétang, Sourabh Medapati, et al. 2024. <span>«&nbsp;Amortized planning with large-scale transformers: a case study on chess&nbsp;»</span>. <em>Proceedings of the 38th International Conference on Neural Information Processing Systems</em> (Red Hook, NY, USA), NIPS ’24.
+</div>
+<div id="ref-Russell:2020aa" class="csl-entry" role="listitem">
+Russell, Stuart, et Peter Norvig. 2020. <em>Artificial Intelligence: <span>A</span> Modern Approach</em>. 4ᵉ éd. Pearson. <a href="http://aima.cs.berkeley.edu/">http://aima.cs.berkeley.edu/</a>.
+</div>
+<div id="ref-Silver:2016aa" class="csl-entry" role="listitem">
+Silver, David, Aja Huang, Chris J. Maddison, et al. 2016. <span>«&nbsp;<span>Mastering the game of Go with deep neural networks and tree search</span>&nbsp;»</span>. <em>Nature</em> 529 (7587): 484‑89. <a href="https://doi.org/10.1038/nature16961">https://doi.org/10.1038/nature16961</a>.
+</div>
+<div id="ref-Swiechowski:2023aa" class="csl-entry" role="listitem">
+Świechowski, Maciej, Konrad Godlewski, Bartosz Sawicki, et Jacek Mańdziuk. 2023. <span>«&nbsp;<span>Monte Carlo Tree Search: a review of recent modifications and applications</span>&nbsp;»</span>. <em>Artificial Intelligence Review</em> 56 (3): 2497‑562. <a href="https://doi.org/10.1007/s10462-022-10228-y">https://doi.org/10.1007/s10462-022-10228-y</a>.
+</div>
+</div>
+</section></section>
+<section>
+<section id="annexe" class="title-slide slide level1 center">
+<h1>Annexe</h1>
+
+</section>
+<section id="ucb1-et-uct" class="slide level2">
+<h2>UCB1 et UCT</h2>
+<p>Le problème du bandit à plusieurs bras consiste à choisir de manière répétée parmi des actions aux retours incertains.</p>
+<ul>
+<li><strong>Exploiter :</strong> utiliser la meilleure moyenne actuelle.</li>
+<li><strong>Explorer :</strong> échantillonner une action dont la valeur est moins certaine.</li>
+<li><strong>UCT :</strong> appliquer une règle de borne supérieure de confiance aux nœuds successifs de l’arbre.</li>
+</ul>
+<aside class="notes">
+<p>L’algorithme UCB1 combine une moyenne échantillonnée avec une prime liée à l’incertitude. Son analyse initiale suppose des tirages indépendants dans des distributions de récompenses stationnaires bornées dans <span class="math inline">[0,1]</span>. Voir <a href="https://homes.di.unimi.it/~cesabian/Pubblicazioni/ml-02.pdf" class="external" data-icon="true">Auer, Cesa-Bianchi et Fischer (2002)</a>.</p>
+<p>Dans un arbre de recherche en croissance, la politique sous un nœud change aussi à mesure que de l’information est recueillie. UCT adapte l’idée du bandit à ce contexte; l’<a href="https://aima.cs.berkeley.edu/~russell/classes/cs294/s11/readings/Kocsis%2BSzepesvari%3A2006.pdf" class="external" data-icon="true">article original de Kocsis et Szepesvári (2006)</a> développe l’analyse. Nous utilisons la formule de sélection sans exiger les preuves de convergence ou de regret.</p>
+<p>Si deux enfants ont la même moyenne, leurs primes décident de la comparaison et favorisent le moins visité pour <span class="math inline">C&gt;0</span>. Des moyennes égales constituent un cas particulier utile, et non une condition de l’exploration. Une prime suffisamment grande peut aussi compenser une moyenne actuelle plus faible.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="exploration-scale" class="slide level2">
+<h2>Recuit simulé et échelle des récompenses</h2>
+<p>Pour un problème de minimisation, soit <span class="math inline">\Delta E=E_{\text{new}}-E_{\text{old}}</span>.</p>
+<ul>
+<li>Si <span class="math inline">\Delta E\leq0</span>, accepter le candidat.</li>
+<li>Si <span class="math inline">\Delta E&gt;0</span>, accepter avec la probabilité</li>
+</ul>
+<p><span class="math display">
+p=\exp(-\Delta E/T).
+</span></p>
+<aside class="notes">
+<p>La température doit être interprétée relativement à la taille des différences d’objectif. Une température élevée par rapport aux dégradations typiques permet assez souvent des déplacements qui dégradent même substantiellement l’objectif. Une température plus petite les rend moins probables. Pour une température positive, la règle d’acceptation rend les grandes dégradations peu probables, plutôt que d’imposer un seuil strict.</p>
+<p><strong>Un exemple concret de calibration.</strong> Une cible initiale illustrative est l’acceptation de 60 à 80 % des propositions qui dégradent l’objectif. Pour une augmentation représentative du coût et une probabilité cible <span class="math inline">p_0</span>, réarranger la règle d’acceptation donne</p>
+<p><span class="math display">
+T_0=-\frac{\Delta E}{\ln p_0}.
+</span></p>
+<p>Pour <span class="math inline">\Delta E=10</span> et <span class="math inline">p_0=0.80</span>, cela donne <span class="math inline">T_0\approx44.8</span> dans les unités de l’objectif. Doubler l’augmentation du coût exige de doubler la température pour préserver cette probabilité d’acceptation. La cible exprime une quantité souhaitée d’exploration initiale; le pourcentage n’est pas une recommandation universelle.</p>
+<p><strong>Calibrer un échantillon.</strong> Donner à un déplacement représentatif une probabilité d’acceptation de 80 % diffère du fait de fixer à 80 % la probabilité moyenne sur un ensemble de propositions qui dégradent l’objectif. Le devoir 4 utilise cette seconde approche avec un échantillon pilote d’augmentations du coût; suivez sa procédure publiée. Cette cible ne concerne que les déplacements qui dégradent l’objectif. Ceux qui améliorent l’objectif ou préservent le coût sont toujours acceptés.</p>
+<p>Le <span class="math inline">C</span> de UCT a lui aussi un sens relatif à l’échelle des récompenses : il détermine dans quelle mesure une prime peut compenser une différence entre les moyennes actuelles. La ressemblance concerne l’échelle et l’exploration, et non une équivalence entre les algorithmes.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="deux-mécanismes-dexploration-différents" class="slide level2 smaller">
+<h2>Deux mécanismes d’exploration différents</h2>
+<table class="caption-top">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Recuit simulé</th>
+<th>MCTS avec UCT</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Une seule trajectoire de recherche courante</td>
+<td>Une structure de recherche mémorisée et ramifiée</td>
+</tr>
+<tr class="even">
+<td>L’évolution de la température est explicitement définie</td>
+<td><span class="math inline">C</span> peut rester fixe</td>
+</tr>
+<tr class="odd">
+<td>Des dégradations peuvent être acceptées</td>
+<td>Les actions moins échantillonnées reçoivent une prime de sélection</td>
+</tr>
+</tbody>
+</table>
+<aside class="notes">
+<p>Même avec <span class="math inline">C</span> fixe, la prime d’un enfant change avec ses propres visites et celles de son parent. Pour un enfant visité régulièrement, elle diminue souvent. Pour un enfant délaissé, elle augmente à mesure que le parent continue d’être visité. Ce mécanisme n’est pas un calendrier de refroidissement fixe.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="quand-lexploration-peut-elle-lemporter-sur-la-moyenne-la-plus-élevée" class="slide level2 smaller">
+<h2>Quand l’exploration peut-elle l’emporter sur la moyenne la plus élevée?</h2>
+<p>L’enfant 2 est sélectionné plutôt que l’enfant 1 lorsque</p>
+<p><span class="math display">
+\overline V_2+C\sqrt{\frac{\ln N}{n_2}}&gt;
+\overline V_1+C\sqrt{\frac{\ln N}{n_1}}.
+</span></p>
+<p>De manière équivalente,</p>
+<p><span class="math display">
+\overline V_2-\overline V_1&gt;
+C\left(\sqrt{\frac{\ln N}{n_1}}-
+\sqrt{\frac{\ln N}{n_2}}\right).
+</span></p>
+<aside class="notes">
+<p>Pour un enfant 2 moins visité, le membre de droite est négatif. Sa moyenne actuelle peut donc être inférieure à celle de l’enfant 1 tout en satisfaisant l’inégalité. Augmenter <span class="math inline">C</span> augmente l’influence de la différence de primes. Multiplier les retours et <span class="math inline">C</span> par le même facteur positif préserve ces comparaisons.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="small-and-large-c" class="slide level2">
+<h2>Petites et grandes valeurs de C</h2>
+<ul>
+<li><strong><span class="math inline">C=0</span> :</strong> après l’expansion initiale des coups non essayés, la sélection est gloutonne selon les moyennes actuelles.</li>
+<li><strong>Grand <span class="math inline">C</span> :</strong> le déséquilibre des visites a plus d’influence par rapport aux moyennes actuelles.</li>
+<li><strong>Valeurs intermédiaires :</strong> étudier le compromis avec un budget précisé.</li>
+</ul>
+<aside class="notes">
+<p><strong>Petit <span class="math inline">C</span>.</strong> Des simulations initiales chanceuses ou malchanceuses peuvent avoir une influence durable, car la sélection revisite les branches actuellement favorisées. Lorsque les estimations des simulations sont relativement peu bruitées et que les bonnes actions sont faciles à distinguer, une constante plus petite peut concentrer un budget limité sur ces actions. Si les estimations initiales sont peu fiables, le même engagement précoce peut laisser une action réellement forte insuffisamment étudiée.</p>
+<p><strong>Grand <span class="math inline">C</span>.</strong> La recherche tend à répartir davantage de simulations entre les possibilités. Cela peut recueillir de l’information utile lorsque les simulations sont bruitées, tout en consacrant davantage d’un budget limité à des actions dont les moyennes semblent actuellement faibles. La forme de l’arbre et le niveau de jeu dépendent toujours de la position et du budget.</p>
+<p><strong>Expansion initiale.</strong> L’implémentation de la présentation 24 essaie chaque action légale non essayée avant de choisir parmi les enfants avec UCT. Même <span class="math inline">C=0</span> ne supprime pas cette expansion initiale. Un petit budget de simulations peut être consacré presque entièrement aux premières visites.</p>
+<p><strong>Un compromis intermédiaire.</strong> Si un engagement précoce manque de bonnes possibilités tandis qu’un échantillonnage très large laisse les branches prometteuses insuffisamment étudiées, une valeur intermédiaire peut donner un taux de victoire supérieur à ceux des deux extrêmes. Ce sommet éventuel est une question empirique, et non une courbe garantie. Une bonne valeur peut changer avec le bruit des simulations et le budget de calcul.</p>
+<p><strong>Quoi observer.</strong> Gardez fixes la position, l’échelle des récompenses, l’adversaire et le budget de simulations. Comparez les nombres de visites à la racine, la largeur et la profondeur de l’arbre, ainsi que les victoires, parties nulles et défaites avec différents germes. Ces observations montrent à la fois où le calcul est consacré et si cette répartition améliore le jeu. Les constantes numériques sont des réglages à étudier, et non des recommandations universelles.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="une-autre-convention-de-comptage-des-victoires" class="slide level2 smaller">
+<h2>Une autre convention de comptage des victoires</h2>
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><a href="../../assets/images/mcts_rn-5_10.png" class="lightbox" data-gallery="quarto-lightbox-gallery-33"><img data-src="../../assets/images/mcts_rn-5_10.png" class="quarto-figure quarto-figure-center" height="400"></a></p>
+</figure>
+</div>
+
+<aside class="notes">
+<p>Cette figure du manuel utilise une convention de comptage des victoires qui alterne avec les joueurs. Sur le chemin illustré, 27/35 devient 28/36 et 60/79 devient 61/80; 16/53 devient 16/54 et 37/100 devient 37/101. Chaque nœud visité reçoit une visite supplémentaire, tandis que seuls les nœuds comptant les victoires du joueur gagnant reçoivent une victoire supplémentaire.</p>
+<p>Les fractions ne sont donc pas toutes des taux de victoire d’un même joueur noir. Leur interprétation doit suivre la convention des joueurs de la figure. L’implémentation de la présentation 24 mémorise plutôt des retours signés du point de vue du joueur dont c’est le tour. Les deux exigent un traitement explicite du point de vue; leurs étiquettes numériques ne doivent pas être mélangées sans conversion.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+<aside><div>
+<p><span class="citation" data-cites="Russell:2020aa">Russell et Norvig (<a href="#/références" role="doc-biblioref" onclick="">2020</a>)</span>, figure 5.10. Pour la victoire des noirs illustrée, quels numérateurs changent? Quels dénominateurs changent?</p>
+</div></aside></section>
+<section id="fonctions-de-tracé" class="slide level2">
+<h2>Fonctions de tracé</h2>
+<div id="plotting-imports" class="cell" data-execution_count="2">
+<details class="code-fold">
+<summary>Code</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode numberSource python number-lines code-with-copy"><code class="sourceCode python"><span id="cb1-1"><a aria-label="1"></a><span class="im">import</span> math</span>
+<span id="cb1-2"><a aria-label="2"></a><span class="im">import</span> random</span>
+<span id="cb1-3"><a aria-label="3"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
+<span id="cb1-4"><a aria-label="4"></a><span class="im">import</span> matplotlib.pyplot <span class="im">as</span> plt</span></code></pre></div><button title="Copier vers le presse-papier" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+</div>
+</section>
+<section id="croissance-logarithmique" class="slide level2 hide-code-toggle">
+<h2>Croissance logarithmique</h2>
+<div id="cell-logarithm-growth" class="cell" data-execution_count="3">
+<details class="code-fold">
+<summary>Code</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb2"><pre class="sourceCode numberSource python number-lines code-with-copy"><code class="sourceCode python"><span id="cb2-1"><a aria-label="1"></a>n_values <span class="op">=</span> np.arange(<span class="dv">1</span>, <span class="dv">10_001</span>)</span>
+<span id="cb2-2"><a aria-label="2"></a>plt.figure(figsize<span class="op">=</span>(<span class="dv">8</span>, <span class="dv">4</span>))</span>
+<span id="cb2-3"><a aria-label="3"></a>plt.plot(n_values, np.log(n_values), label<span class="op">=</span><span class="vs">r"</span><span class="dv">$</span><span class="er">\</span><span class="vs">ln N</span><span class="dv">$</span><span class="vs">"</span>)</span>
+<span id="cb2-4"><a aria-label="4"></a>plt.xlabel(<span class="st">"N"</span>)</span>
+<span id="cb2-5"><a aria-label="5"></a>plt.ylabel(<span class="vs">r"</span><span class="dv">$</span><span class="er">\</span><span class="vs">ln N</span><span class="dv">$</span><span class="vs">"</span>)</span>
+<span id="cb2-6"><a aria-label="6"></a>plt.title(<span class="st">"Le numérateur croît lentement; il ne diminue pas"</span>)</span>
+<span id="cb2-7"><a aria-label="7"></a>plt.grid(<span class="va">True</span>)</span>
+<span id="cb2-8"><a aria-label="8"></a>plt.legend()</span>
+<span id="cb2-9"><a aria-label="9"></a>plt.tight_layout()</span>
+<span id="cb2-10"><a aria-label="10"></a>plt.show()</span>
+<span id="cb2-11"><a aria-label="11"></a>plt.close()</span>
+<span id="cb2-12"><a aria-label="12"></a><span class="bu">print</span>(<span class="st">"ln(100), ln(1000), ln(10000):"</span>, np.log([<span class="dv">100</span>, <span class="dv">1000</span>, <span class="dv">10000</span>]))</span></code></pre></div><button title="Copier vers le presse-papier" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+<div class="cell-output cell-output-display">
+<div>
+<figure>
+<p><a href="slides_files/figure-revealjs/logarithm-growth-output-1.png" class="lightbox" data-gallery="quarto-lightbox-gallery-34"><img data-src="slides_files/figure-revealjs/logarithm-growth-output-1.png" id="logarithm-growth" width="758" height="374"></a></p>
+</figure>
+</div>
+</div>
+<div class="cell-output cell-output-stdout">
+<pre><code>ln(100), ln(1000), ln(10000): [4.60517019 6.90775528 9.21034037]</code></pre>
+</div>
+</div>
+<aside class="notes">
+<p>Le logarithme croît lentement, mais il croît. Garder fixe le nombre de visites d’un enfant tout en augmentant celui du parent augmente sa prime d’exploration. Ce graphique isole le numérateur; une recherche réelle modifie aussi les visites des enfants.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="prime-dexploration-pour-des-nombres-de-visites-réalisables" class="slide level2 hide-code-toggle">
+<h2>Prime d’exploration pour des nombres de visites réalisables</h2>
+<div id="cell-exploration-bonus-small" class="cell" data-execution_count="4">
+<details class="code-fold">
+<summary>Code</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb4"><pre class="sourceCode numberSource python number-lines code-with-copy"><code class="sourceCode python"><span id="cb4-1"><a aria-label="1"></a><span class="kw">def</span> plot_exploration_bonus(max_visits):</span>
+<span id="cb4-2"><a aria-label="2"></a>    <span class="co">"""Tracer la prime lorsque les visites de l’enfant ne dépassent pas celles du parent."""</span></span>
+<span id="cb4-3"><a aria-label="3"></a>    visits <span class="op">=</span> np.arange(<span class="dv">1</span>, max_visits <span class="op">+</span> <span class="dv">1</span>)</span>
+<span id="cb4-4"><a aria-label="4"></a>    parent_visits, child_visits <span class="op">=</span> np.meshgrid(visits, visits)</span>
+<span id="cb4-5"><a aria-label="5"></a>    bonus <span class="op">=</span> math.sqrt(<span class="dv">2</span>) <span class="op">*</span> np.sqrt(</span>
+<span id="cb4-6"><a aria-label="6"></a>        np.log(parent_visits) <span class="op">/</span> child_visits</span>
+<span id="cb4-7"><a aria-label="7"></a>    )</span>
+<span id="cb4-8"><a aria-label="8"></a>    bonus <span class="op">=</span> np.ma.masked_where(child_visits <span class="op">&gt;</span> parent_visits, bonus)</span>
+<span id="cb4-9"><a aria-label="9"></a>    fig, ax <span class="op">=</span> plt.subplots(figsize<span class="op">=</span>(<span class="dv">7</span>, <span class="dv">4</span>))</span>
+<span id="cb4-10"><a aria-label="10"></a>    contour <span class="op">=</span> ax.contourf(</span>
+<span id="cb4-11"><a aria-label="11"></a>        parent_visits, child_visits, bonus, levels<span class="op">=</span><span class="dv">15</span>, cmap<span class="op">=</span><span class="st">"viridis"</span></span>
+<span id="cb4-12"><a aria-label="12"></a>    )</span>
+<span id="cb4-13"><a aria-label="13"></a>    fig.colorbar(contour, ax<span class="op">=</span>ax, label<span class="op">=</span><span class="st">"Prime d’exploration"</span>)</span>
+<span id="cb4-14"><a aria-label="14"></a>    ax.set_xlabel(<span class="st">"Visites du parent N"</span>)</span>
+<span id="cb4-15"><a aria-label="15"></a>    ax.set_ylabel(<span class="st">"Visites de l’enfant n"</span>)</span>
+<span id="cb4-16"><a aria-label="16"></a>    ax.set_title(<span class="ss">f"Prime pour 1 ≤ n ≤ N ≤ </span><span class="sc">{</span>max_visits<span class="sc">}</span><span class="ss">"</span>)</span>
+<span id="cb4-17"><a aria-label="17"></a>    fig.tight_layout()</span>
+<span id="cb4-18"><a aria-label="18"></a>    plt.show()</span>
+<span id="cb4-19"><a aria-label="19"></a>    plt.close(fig)</span>
+<span id="cb4-20"><a aria-label="20"></a></span>
+<span id="cb4-21"><a aria-label="21"></a></span>
+<span id="cb4-22"><a aria-label="22"></a>plot_exploration_bonus(<span class="dv">10</span>)</span></code></pre></div><button title="Copier vers le presse-papier" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+<div class="cell-output cell-output-display">
+<div>
+<figure>
+<p><a href="slides_files/figure-revealjs/exploration-bonus-small-output-1.png" class="lightbox" data-gallery="quarto-lightbox-gallery-35"><img data-src="slides_files/figure-revealjs/exploration-bonus-small-output-1.png" id="exploration-bonus-small" width="638" height="374"></a></p>
+</figure>
+</div>
+</div>
+</div>
+</section>
+<section id="prime-dexploration-à-une-plus-grande-échelle" class="slide level2 hide-code-toggle">
+<h2>Prime d’exploration à une plus grande échelle</h2>
+<div id="cell-exploration-bonus-large" class="cell" data-execution_count="5">
+<details class="code-fold">
+<summary>Code</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb5"><pre class="sourceCode numberSource python number-lines code-with-copy"><code class="sourceCode python"><span id="cb5-1"><a aria-label="1"></a>plot_exploration_bonus(<span class="dv">100</span>)</span></code></pre></div><button title="Copier vers le presse-papier" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+<div class="cell-output cell-output-display">
+<div>
+<figure>
+<p><a href="slides_files/figure-revealjs/exploration-bonus-large-output-1.png" class="lightbox" data-gallery="quarto-lightbox-gallery-36"><img data-src="slides_files/figure-revealjs/exploration-bonus-large-output-1.png" id="exploration-bonus-large" width="639" height="374"></a></p>
+</figure>
+</div>
+</div>
+</div>
+<aside class="notes">
+<p>La région vide correspond à <span class="math inline">n&gt;N</span>, ce qui n’est pas une relation possible entre les nombres de visites enfant/parent dans l’arbre simple. Comparez une coupe verticale, où <span class="math inline">N</span> est fixe, à une coupe horizontale, où <span class="math inline">n</span> est fixe. Les variations correspondantes de la prime sont de sens opposés.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="sec-numerical-integration" class="slide level2 hide-code-toggle">
+<h2>Intégration numérique</h2>
+<p>Estimez <span class="math inline">\int_0^\pi\sin(x)\,dx=2</span> en calculant la moyenne de valeurs échantillonnées de la fonction.</p>
+<div id="cell-monte-carlo-integration-visual" class="cell" data-execution_count="6">
+<details class="code-fold">
+<summary>Code</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb6"><pre class="sourceCode numberSource python number-lines code-with-copy"><code class="sourceCode python"><span id="cb6-1"><a aria-label="1"></a><span class="kw">def</span> monte_carlo_integrate_visual_with_sticks(</span>
+<span id="cb6-2"><a aria-label="2"></a>    f, a, b, n_samples, seed<span class="op">=</span><span class="va">None</span>, true_value<span class="op">=</span><span class="va">None</span></span>
+<span id="cb6-3"><a aria-label="3"></a>):</span>
+<span id="cb6-4"><a aria-label="4"></a>    <span class="co">"""Afficher les échantillons uniformes et les estimations successives de Monte-Carlo."""</span></span>
+<span id="cb6-5"><a aria-label="5"></a>    rng <span class="op">=</span> np.random.default_rng(seed)</span>
+<span id="cb6-6"><a aria-label="6"></a>    xs <span class="op">=</span> rng.uniform(a, b, size<span class="op">=</span>n_samples)</span>
+<span id="cb6-7"><a aria-label="7"></a>    ys <span class="op">=</span> f(xs)</span>
+<span id="cb6-8"><a aria-label="8"></a>    cumulative_avg <span class="op">=</span> np.cumsum(ys) <span class="op">/</span> np.arange(<span class="dv">1</span>, n_samples <span class="op">+</span> <span class="dv">1</span>)</span>
+<span id="cb6-9"><a aria-label="9"></a>    estimates <span class="op">=</span> (b <span class="op">-</span> a) <span class="op">*</span> cumulative_avg</span>
+<span id="cb6-10"><a aria-label="10"></a></span>
+<span id="cb6-11"><a aria-label="11"></a>    fig, axes <span class="op">=</span> plt.subplots(<span class="dv">1</span>, <span class="dv">2</span>, figsize<span class="op">=</span>(<span class="dv">11</span>, <span class="dv">4</span>))</span>
+<span id="cb6-12"><a aria-label="12"></a>    grid <span class="op">=</span> np.linspace(a, b, <span class="dv">400</span>)</span>
+<span id="cb6-13"><a aria-label="13"></a>    axes[<span class="dv">0</span>].plot(grid, f(grid), color<span class="op">=</span><span class="st">"black"</span>, label<span class="op">=</span><span class="st">"f(x)"</span>)</span>
+<span id="cb6-14"><a aria-label="14"></a>    axes[<span class="dv">0</span>].vlines(xs, <span class="dv">0</span>, ys, color<span class="op">=</span><span class="st">"gray"</span>, alpha<span class="op">=</span><span class="fl">0.3</span>, linewidth<span class="op">=</span><span class="dv">1</span>)</span>
+<span id="cb6-15"><a aria-label="15"></a>    axes[<span class="dv">0</span>].scatter(xs, ys, s<span class="op">=</span><span class="dv">12</span>, color<span class="op">=</span><span class="st">"blue"</span>, label<span class="op">=</span><span class="st">"Échantillons"</span>)</span>
+<span id="cb6-16"><a aria-label="16"></a>    axes[<span class="dv">0</span>].set_title(<span class="st">"Échantillons de Monte-Carlo"</span>)</span>
+<span id="cb6-17"><a aria-label="17"></a>    axes[<span class="dv">0</span>].set_xlabel(<span class="st">"x"</span>)</span>
+<span id="cb6-18"><a aria-label="18"></a>    axes[<span class="dv">0</span>].set_ylabel(<span class="st">"f(x)"</span>)</span>
+<span id="cb6-19"><a aria-label="19"></a></span>
+<span id="cb6-20"><a aria-label="20"></a>    axes[<span class="dv">1</span>].plot(estimates, label<span class="op">=</span><span class="st">"Estimation de Monte-Carlo"</span>)</span>
+<span id="cb6-21"><a aria-label="21"></a>    <span class="cf">if</span> true_value <span class="kw">is</span> <span class="kw">not</span> <span class="va">None</span>:</span>
+<span id="cb6-22"><a aria-label="22"></a>        axes[<span class="dv">1</span>].axhline(</span>
+<span id="cb6-23"><a aria-label="23"></a>            true_value, linestyle<span class="op">=</span><span class="st">"--"</span>, color<span class="op">=</span><span class="st">"red"</span>, label<span class="op">=</span><span class="st">"Valeur exacte"</span></span>
+<span id="cb6-24"><a aria-label="24"></a>        )</span>
+<span id="cb6-25"><a aria-label="25"></a>    axes[<span class="dv">1</span>].set_title(<span class="st">"Estimations successives de l’intégrale"</span>)</span>
+<span id="cb6-26"><a aria-label="26"></a>    axes[<span class="dv">1</span>].set_xlabel(<span class="st">"Nombre d’échantillons"</span>)</span>
+<span id="cb6-27"><a aria-label="27"></a>    axes[<span class="dv">1</span>].set_ylabel(<span class="st">"Estimation"</span>)</span>
+<span id="cb6-28"><a aria-label="28"></a>    <span class="cf">for</span> ax <span class="kw">in</span> axes:</span>
+<span id="cb6-29"><a aria-label="29"></a>        ax.grid(<span class="va">True</span>)</span>
+<span id="cb6-30"><a aria-label="30"></a>        ax.legend()</span>
+<span id="cb6-31"><a aria-label="31"></a>    fig.tight_layout()</span>
+<span id="cb6-32"><a aria-label="32"></a>    plt.show()</span>
+<span id="cb6-33"><a aria-label="33"></a>    plt.close(fig)</span>
+<span id="cb6-34"><a aria-label="34"></a>    <span class="cf">return</span> estimates[<span class="op">-</span><span class="dv">1</span>]</span>
+<span id="cb6-35"><a aria-label="35"></a></span>
+<span id="cb6-36"><a aria-label="36"></a></span>
+<span id="cb6-37"><a aria-label="37"></a>estimate <span class="op">=</span> monte_carlo_integrate_visual_with_sticks(</span>
+<span id="cb6-38"><a aria-label="38"></a>    np.sin, <span class="fl">0.0</span>, math.pi, <span class="dv">500</span>, seed<span class="op">=</span><span class="dv">123</span>, true_value<span class="op">=</span><span class="fl">2.0</span></span>
+<span id="cb6-39"><a aria-label="39"></a>)</span>
+<span id="cb6-40"><a aria-label="40"></a><span class="bu">print</span>(<span class="ss">f"Estimation finale : </span><span class="sc">{</span>estimate<span class="sc">:.6f}</span><span class="ss">; valeur exacte : 2.0"</span>)</span></code></pre></div><button title="Copier vers le presse-papier" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+<div class="cell-output cell-output-display">
+<div>
+<figure>
+<p><a href="slides_files/figure-revealjs/monte-carlo-integration-visual-output-1.png" class="lightbox" data-gallery="quarto-lightbox-gallery-37"><img data-src="slides_files/figure-revealjs/monte-carlo-integration-visual-output-1.png" id="monte-carlo-integration-visual" width="1047" height="374"></a></p>
+</figure>
+</div>
+</div>
+<div class="cell-output cell-output-stdout">
+<pre><code>Estimation finale : 1.994396; valeur exacte : 2.0</code></pre>
+</div>
+</div>
+<aside class="notes">
+<p>Chaque nouvel échantillon met la moyenne à jour. La trajectoire fluctue; un échantillon supplémentaire ne rapproche pas nécessairement l’estimation de l’intégrale exacte. Des échantillons indépendants en font une estimation de Monte-Carlo simple. Les simulations de recherche diffèrent, car les choix dans l’arbre évoluent à mesure que les statistiques changent.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="intégration-numérique-avec-davantage-déchantillons" class="slide level2">
+<h2>Intégration numérique avec davantage d’échantillons</h2>
+<div id="monte-carlo-integration-counts" class="cell" data-execution_count="7">
+<details class="code-fold">
+<summary>Code</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb8"><pre class="sourceCode numberSource python number-lines code-with-copy"><code class="sourceCode python"><span id="cb8-1"><a aria-label="1"></a><span class="kw">def</span> monte_carlo_integrate(f, a, b, n_samples, seed<span class="op">=</span><span class="va">None</span>):</span>
+<span id="cb8-2"><a aria-label="2"></a>    <span class="co">"""Estimer une intégrale à l’aide d’échantillons uniformes indépendants."""</span></span>
+<span id="cb8-3"><a aria-label="3"></a>    rng <span class="op">=</span> random.Random(seed)</span>
+<span id="cb8-4"><a aria-label="4"></a>    total <span class="op">=</span> <span class="fl">0.0</span></span>
+<span id="cb8-5"><a aria-label="5"></a>    <span class="cf">for</span> _ <span class="kw">in</span> <span class="bu">range</span>(n_samples):</span>
+<span id="cb8-6"><a aria-label="6"></a>        total <span class="op">+=</span> f(rng.uniform(a, b))</span>
+<span id="cb8-7"><a aria-label="7"></a>    <span class="cf">return</span> (b <span class="op">-</span> a) <span class="op">*</span> total <span class="op">/</span> n_samples</span>
+<span id="cb8-8"><a aria-label="8"></a></span>
+<span id="cb8-9"><a aria-label="9"></a></span>
+<span id="cb8-10"><a aria-label="10"></a><span class="cf">for</span> n <span class="kw">in</span> (<span class="dv">100</span>, <span class="dv">1_000</span>, <span class="dv">10_000</span>, <span class="dv">100_000</span>):</span>
+<span id="cb8-11"><a aria-label="11"></a>    estimate <span class="op">=</span> monte_carlo_integrate(math.sin, <span class="fl">0.0</span>, math.pi, n, seed<span class="op">=</span><span class="dv">0</span>)</span>
+<span id="cb8-12"><a aria-label="12"></a>    <span class="bu">print</span>(</span>
+<span id="cb8-13"><a aria-label="13"></a>        <span class="ss">f"n = </span><span class="sc">{</span>n<span class="sc">:6d}</span><span class="ss">; estimation = </span><span class="sc">{</span>estimate<span class="sc">:.6f}</span><span class="ss">; "</span></span>
+<span id="cb8-14"><a aria-label="14"></a>        <span class="ss">f"erreur absolue = </span><span class="sc">{</span><span class="bu">abs</span>(<span class="fl">2.0</span> <span class="op">-</span> estimate)<span class="sc">:.6f}</span><span class="ss">"</span></span>
+<span id="cb8-15"><a aria-label="15"></a>    )</span></code></pre></div><button title="Copier vers le presse-papier" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+<div class="cell-output cell-output-stdout">
+<pre><code>n =    100; estimation = 2.080957; erreur absolue = 0.080957
+n =   1000; estimation = 1.992136; erreur absolue = 0.007864
+n =  10000; estimation = 2.007041; erreur absolue = 0.007041
+n = 100000; estimation = 1.996149; erreur absolue = 0.003851</code></pre>
+</div>
+</div>
+<aside class="notes">
+<p>Il s’agit d’estimations pour plusieurs nombres d’échantillons avec des échantillons reproductibles. L’erreur absolue ne diminue pas nécessairement à chaque nombre affiché. Davantage d’observations et l’amélioration monotone d’une estimation observée sont des affirmations différentes.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section class="slide level2">
+
+<p>Marcel <strong>Turcotte</strong></p>
+<p><a href="mailto:Marcel.Turcotte@uOttawa.ca">Marcel.Turcotte@uOttawa.ca</a></p>
+<p>École de génie électrique et d’<strong>informatique</strong> (ÉGÉ<strong>I</strong>)</p>
+<p>Université d’Ottawa</p>
+
+
+</section></section>
+    </div>
+  <div class="quarto-auto-generated-content" style="display: none;">
+<p><img src="../../assets/images/uottawa_hor_black.png" class="slide-logo"></p>
+<div class="footer footer-default">
+<p><a href="https://turcotte.xyz/teaching/csi-4506">turcotte.xyz/teaching/csi-4506</a></p>
+</div>
+</div></div>
+
+  <script>window.backupDefine = window.define; window.define = undefined;</script>
+  <script src="../../site_libs/revealjs/dist/reveal.js"></script>
+  <!-- reveal.js plugins -->
+  <script src="../../site_libs/revealjs/plugin/quarto-line-highlight/line-highlight.js"></script>
+  <script src="../../site_libs/revealjs/plugin/pdf-export/pdfexport.js"></script>
+  <script src="../../site_libs/revealjs/plugin/reveal-menu/menu.js"></script>
+  <script src="../../site_libs/revealjs/plugin/reveal-menu/quarto-menu.js"></script>
+  <script src="../../site_libs/revealjs/plugin/reveal-chalkboard/plugin.js"></script>
+  <script src="../../site_libs/revealjs/plugin/multiplex/socket.io.js"></script>
+  <script src="../../site_libs/revealjs/plugin/multiplex/multiplex.js"></script>
+  <script src="../../site_libs/revealjs/plugin/quarto-support/support.js"></script>
+  
+
+  <script src="../../site_libs/revealjs/plugin/notes/notes.js"></script>
+  <script src="../../site_libs/revealjs/plugin/search/search.js"></script>
+  <script src="../../site_libs/revealjs/plugin/zoom/zoom.js"></script>
+  <script>window.define = window.backupDefine; window.backupDefine = undefined;</script>
+
+  <script>
+
+      // Full list of configuration options available at:
+      // https://revealjs.com/config/
+      Reveal.initialize({
+'controlsAuto': true,
+'previewLinksAuto': true,
+'pdfSeparateFragments': false,
+'autoAnimateEasing': "ease",
+'autoAnimateDuration': 1,
+'autoAnimateUnmatched': true,
+'jumpToSlide': true,
+'menu': {"side":"left","useTextContentForMissingTitles":true,"markers":false,"loadIcons":false,"custom":[{"title":"Tools","icon":"<i class=\"fas fa-gear\"></i>","content":"<ul class=\"slide-menu-items\">\n<li class=\"slide-tool-item active\" data-item=\"0\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.fullscreen(event)\"><kbd>f</kbd> Fullscreen</a></li>\n<li class=\"slide-tool-item\" data-item=\"1\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.speakerMode(event)\"><kbd>s</kbd> Speaker View</a></li>\n<li class=\"slide-tool-item\" data-item=\"2\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.overview(event)\"><kbd>o</kbd> Slide Overview</a></li>\n<li class=\"slide-tool-item\" data-item=\"3\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.togglePdfExport(event)\"><kbd>e</kbd> PDF Export Mode</a></li>\n<li class=\"slide-tool-item\" data-item=\"4\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.toggleScrollView(event)\"><kbd>r</kbd> Scroll View Mode</a></li>\n<li class=\"slide-tool-item\" data-item=\"5\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.toggleChalkboard(event)\"><kbd>b</kbd> Toggle Chalkboard</a></li>\n<li class=\"slide-tool-item\" data-item=\"6\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.toggleNotesCanvas(event)\"><kbd>c</kbd> Toggle Notes Canvas</a></li>\n<li class=\"slide-tool-item\" data-item=\"7\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.downloadDrawings(event)\"><kbd>d</kbd> Download Drawings</a></li>\n<li class=\"slide-tool-item\" data-item=\"8\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.keyboardHelp(event)\"><kbd>?</kbd> Keyboard Help</a></li>\n</ul>"}],"openButton":true},
+'chalkboard': {"buttons":true},
+'multiplex': {"secret":"c65ddfb73f7081ac86ead4938cdd9049","id":"0ad5ee21ff5e8e85b28fff3ec8036781145502e61c2da824b7a89491bdb9ce9d","url":"https://multiplex.up.railway.app/"},
+'smaller': false,
+ 
+        // Display controls in the bottom right corner
+        controls: false,
+
+        // Help the user learn the controls by providing hints, for example by
+        // bouncing the down arrow when they first encounter a vertical slide
+        controlsTutorial: false,
+
+        // Determines where controls appear, "edges" or "bottom-right"
+        controlsLayout: 'edges',
+
+        // Visibility rule for backwards navigation arrows; "faded", "hidden"
+        // or "visible"
+        controlsBackArrows: 'faded',
+
+        // Display a presentation progress bar
+        progress: true,
+
+        // Display the page number of the current slide
+        slideNumber: 'c/t',
+
+        // 'all', 'print', or 'speaker'
+        showSlideNumber: 'all',
+
+        // Add the current slide number to the URL hash so that reloading the
+        // page/copying the URL will return you to the same slide
+        hash: true,
+
+        // Start with 1 for the hash rather than 0
+        hashOneBasedIndex: false,
+
+        // Flags if we should monitor the hash and change slides accordingly
+        respondToHashChanges: true,
+
+        // Push each slide change to the browser history
+        history: true,
+
+        // Enable keyboard shortcuts for navigation
+        keyboard: true,
+
+        // Enable the slide overview mode
+        overview: true,
+
+        // Disables the default reveal.js slide layout (scaling and centering)
+        // so that you can use custom CSS layout
+        disableLayout: false,
+
+        // Vertical centering of slides
+        center: false,
+
+        // Enables touch navigation on devices with touch input
+        touch: true,
+
+        // Loop the presentation
+        loop: false,
+
+        // Change the presentation direction to be RTL
+        rtl: false,
+
+        // see https://revealjs.com/vertical-slides/#navigation-mode
+        navigationMode: 'linear',
+
+        // Randomizes the order of slides each time the presentation loads
+        shuffle: false,
+
+        // Turns fragments on and off globally
+        fragments: true,
+
+        // Flags whether to include the current fragment in the URL,
+        // so that reloading brings you to the same fragment position
+        fragmentInURL: false,
+
+        // Flags if the presentation is running in an embedded mode,
+        // i.e. contained within a limited portion of the screen
+        embedded: false,
+
+        // Flags if we should show a help overlay when the questionmark
+        // key is pressed
+        help: true,
+
+        // Flags if it should be possible to pause the presentation (blackout)
+        pause: true,
+
+        // Flags if speaker notes should be visible to all viewers
+        showNotes: false,
+
+        // Global override for autoplaying embedded media (null/true/false)
+        autoPlayMedia: null,
+
+        // Global override for preloading lazy-loaded iframes (null/true/false)
+        preloadIframes: null,
+
+        // Number of milliseconds between automatically proceeding to the
+        // next slide, disabled when set to 0, this value can be overwritten
+        // by using a data-autoslide attribute on your slides
+        autoSlide: 0,
+
+        // Stop auto-sliding after user input
+        autoSlideStoppable: true,
+
+        // Use this method for navigation when auto-sliding
+        autoSlideMethod: null,
+
+        // Specify the average time in seconds that you think you will spend
+        // presenting each slide. This is used to show a pacing timer in the
+        // speaker view
+        defaultTiming: null,
+
+        // Enable slide navigation via mouse wheel
+        mouseWheel: false,
+
+        // The display mode that will be used to show slides
+        display: 'block',
+
+        // Hide cursor if inactive
+        hideInactiveCursor: true,
+
+        // Time before the cursor is hidden (in ms)
+        hideCursorTime: 5000,
+
+        // Opens links in an iframe preview overlay
+        previewLinks: false,
+
+        // Transition style (none/fade/slide/convex/concave/zoom)
+        transition: 'fade',
+
+        // Transition speed (default/fast/slow)
+        transitionSpeed: 'default',
+
+        // Transition style for full page slide backgrounds
+        // (none/fade/slide/convex/concave/zoom)
+        backgroundTransition: 'none',
+
+        // Number of slides away from the current that are visible
+        viewDistance: 3,
+
+        // Number of slides away from the current that are visible on mobile
+        // devices. It is advisable to set this to a lower number than
+        // viewDistance in order to save resources.
+        mobileViewDistance: 2,
+
+        // The "normal" size of the presentation, aspect ratio will be preserved
+        // when the presentation is scaled to fit different resolutions. Can be
+        // specified using percentage units.
+        width: 1050,
+
+        height: 700,
+
+        // Factor of the display size that should remain empty around the content
+        margin: 0.1,
+
+        // reveal.js plugins
+        plugins: [QuartoLineHighlight, PdfExport, RevealMenu, RevealChalkboard, QuartoSupport,
+
+          RevealNotes,
+          RevealSearch,
+          RevealZoom
+        ]
+      });
+    </script>
+    <script id="quarto-html-after-body" type="application/javascript">
+      window.document.addEventListener("DOMContentLoaded", function (event) {
+        const tabsets =  window.document.querySelectorAll(".panel-tabset-tabby")
+        tabsets.forEach(function(tabset) {
+          const tabby = new Tabby('#' + tabset.id);
+        });
+        const isCodeAnnotation = (el) => {
+          for (const clz of el.classList) {
+            if (clz.startsWith('code-annotation-')) {                     
+              return true;
+            }
+          }
+          return false;
+        }
+        const onCopySuccess = function(e) {
+          // button target
+          const button = e.trigger;
+          // don't keep focus
+          button.blur();
+          // flash "checked"
+          button.classList.add('code-copy-button-checked');
+          var currentTitle = button.getAttribute("title");
+          button.setAttribute("title", "Copié");
+          let tooltip;
+          if (window.bootstrap) {
+            button.setAttribute("data-bs-toggle", "tooltip");
+            button.setAttribute("data-bs-placement", "left");
+            button.setAttribute("data-bs-title", "Copié");
+            tooltip = new bootstrap.Tooltip(button, 
+              { trigger: "manual", 
+                customClass: "code-copy-button-tooltip",
+                offset: [0, -8]});
+            tooltip.show();    
+          }
+          setTimeout(function() {
+            if (tooltip) {
+              tooltip.hide();
+              button.removeAttribute("data-bs-title");
+              button.removeAttribute("data-bs-toggle");
+              button.removeAttribute("data-bs-placement");
+            }
+            button.setAttribute("title", currentTitle);
+            button.classList.remove('code-copy-button-checked');
+          }, 1000);
+          // clear code selection
+          e.clearSelection();
+        }
+        const getTextToCopy = function(trigger) {
+          const outerScaffold = trigger.parentElement.cloneNode(true);
+          const codeEl = outerScaffold.querySelector('code');
+          for (const childEl of codeEl.children) {
+            if (isCodeAnnotation(childEl)) {
+              childEl.remove();
+            }
+          }
+          return codeEl.innerText;
+        }
+        const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+          text: getTextToCopy
+        });
+        clipboard.on('success', onCopySuccess);
+        if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+          const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+            text: getTextToCopy,
+            container: window.document.getElementById('quarto-embedded-source-code-modal')
+          });
+          clipboardModal.on('success', onCopySuccess);
+        }
+          var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+          var mailtoRegex = new RegExp(/^mailto:/);
+            var filterRegex = new RegExp("https:\/\/turcotte\.xyz\/teaching\/csi-4506");
+          var isInternal = (href) => {
+              return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+          }
+          // Inspect non-navigation links and adorn them if external
+         var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+          for (var i=0; i<links.length; i++) {
+            const link = links[i];
+            if (!isInternal(link.href)) {
+              // undo the damage that might have been done by quarto-nav.js in the case of
+              // links that we want to consider external
+              if (link.dataset.originalHref !== undefined) {
+                link.href = link.dataset.originalHref;
+              }
+            }
+          }
+        function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+          const config = {
+            allowHTML: true,
+            maxWidth: 500,
+            delay: 100,
+            arrow: false,
+            appendTo: function(el) {
+                return el.closest('section.slide') || el.parentElement;
+            },
+            interactive: true,
+            interactiveBorder: 10,
+            theme: 'light-border',
+            placement: 'bottom-start',
+          };
+          if (contentFn) {
+            config.content = contentFn;
+          }
+          if (onTriggerFn) {
+            config.onTrigger = onTriggerFn;
+          }
+          if (onUntriggerFn) {
+            config.onUntrigger = onUntriggerFn;
+          }
+            config['offset'] = [0,0];
+            config['maxWidth'] = 700;
+          window.tippy(el, config); 
+        }
+        const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+        for (var i=0; i<noterefs.length; i++) {
+          const ref = noterefs[i];
+          tippyHover(ref, function() {
+            // use id or data attribute instead here
+            let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+            try { href = new URL(href).hash; } catch {}
+            const id = href.replace(/^#\/?/, "");
+            const note = window.document.getElementById(id);
+            if (note) {
+              return note.innerHTML;
+            } else {
+              return "";
+            }
+          });
+        }
+        const findCites = (el) => {
+          const parentEl = el.parentElement;
+          if (parentEl) {
+            const cites = parentEl.dataset.cites;
+            if (cites) {
+              return {
+                el,
+                cites: cites.split(' ')
+              };
+            } else {
+              return findCites(el.parentElement)
+            }
+          } else {
+            return undefined;
+          }
+        };
+        var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+        for (var i=0; i<bibliorefs.length; i++) {
+          const ref = bibliorefs[i];
+          const citeInfo = findCites(ref);
+          if (citeInfo) {
+            tippyHover(citeInfo.el, function() {
+              var popup = window.document.createElement('div');
+              citeInfo.cites.forEach(function(cite) {
+                var citeDiv = window.document.createElement('div');
+                citeDiv.classList.add('hanging-indent');
+                citeDiv.classList.add('csl-entry');
+                var biblioDiv = window.document.getElementById('ref-' + cite);
+                if (biblioDiv) {
+                  citeDiv.innerHTML = biblioDiv.innerHTML;
+                }
+                popup.appendChild(citeDiv);
+              });
+              return popup.innerHTML;
+            });
+          }
+        }
+      });
+      </script>
+    <script>var lightboxQuarto = GLightbox({"closeEffect":"zoom","descPosition":"bottom","loop":false,"openEffect":"zoom","selector":".lightbox"});
+    (function() {
+      let previousOnload = window.onload;
+      window.onload = () => {
+        if (previousOnload) {
+          previousOnload();
+        }
+        lightboxQuarto.on('slide_before_load', (data) => {
+          const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+          const href = trigger.getAttribute('href');
+          if (href !== null) {
+            const imgEl = window.document.querySelector(`a[href="${href}"] img`);
+            if (imgEl !== null) {
+              const srcAttr = imgEl.getAttribute("src");
+              if (srcAttr && srcAttr.startsWith("data:")) {
+                slideConfig.href = srcAttr;
+              }
+            }
+          } 
+        });
+      
+        lightboxQuarto.on('slide_after_load', (data) => {
+          const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(slideNode);
+          }
+        });
+      
+      };
+      
+    })();
+              </script>
+    
+
+</body></html>

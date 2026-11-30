@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>Neuro-symbolique – CSI 4506 - Automne 2026</title>
+<title>Recherche arborescente de Monte-Carlo : implémentation et expériences – CSI 4506 - Automne 2026</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -26,7 +26,26 @@ ul.task-list li input[type="checkbox"] {
   margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
   vertical-align: middle;
 }
-</style>
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
 
 
 <script src="../../site_libs/quarto-nav/quarto-nav.js"></script>
@@ -78,8 +97,8 @@ ul.task-list li input[type="checkbox"] {
 }</script>
 
 
-<meta property="og:title" content="Neuro-symbolique – CSI 4506 - Automne 2026">
-<meta property="og:description" content="CSI4506 Introduction à l’intelligence artificielle">
+<meta property="og:title" content="Recherche arborescente de Monte-Carlo : implémentation et expériences – CSI 4506 - Automne 2026">
+<meta property="og:description" content="CSI 4506 Introduction à l’intelligence artificielle">
 <meta property="og:site_name" content="CSI 4506 - Automne 2026">
 </head>
 
@@ -402,8 +421,11 @@ ul.task-list li input[type="checkbox"] {
     <h2 id="toc-title">Sur cette page</h2>
    
   <ul>
-  <li><a href="#préparer" id="toc-préparer" class="nav-link active" data-scroll-target="#préparer">Préparer</a></li>
+  <li><a href="#se-préparer" id="toc-se-préparer" class="nav-link active" data-scroll-target="#se-préparer">Se préparer</a></li>
   <li><a href="#participer" id="toc-participer" class="nav-link" data-scroll-target="#participer">Participer</a></li>
+  <li><a href="#sexercer" id="toc-sexercer" class="nav-link" data-scroll-target="#sexercer">S’exercer</a></li>
+  <li><a href="#devoir-4" id="toc-devoir-4" class="nav-link" data-scroll-target="#devoir-4">Devoir 4</a></li>
+  <li><a href="#fin-du-cours" id="toc-fin-du-cours" class="nav-link" data-scroll-target="#fin-du-cours">Fin du cours</a></li>
   </ul>
 </nav>
     </div>
@@ -413,8 +435,8 @@ ul.task-list li input[type="checkbox"] {
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title">Neuro-symbolique</h1>
-<p class="subtitle lead">CSI4506 Introduction à l’intelligence artificielle</p>
+<h1 class="title">Recherche arborescente de Monte-Carlo : implémentation et expériences</h1>
+<p class="subtitle lead">CSI 4506 Introduction à l’intelligence artificielle</p>
 </div>
 
 
@@ -441,19 +463,52 @@ Important
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>Contenu en préparation</p>
+<p><strong>Échéance :</strong> le devoir 4 doit être remis individuellement au plus tard le 9 décembre 2026 à 23 h. Consultez l’énoncé publié et les consignes d’accès sur Brightspace.</p>
 </div>
 </div>
-<section id="préparer" class="level2">
-<h2 class="anchored" data-anchor-id="préparer">Préparer</h2>
+<section id="se-préparer" class="level2">
+<h2 class="anchored" data-anchor-id="se-préparer">Se préparer</h2>
+<ul>
+<li>Revoir la <a href="../../lectures/23/index.html">présentation 23</a> : les quatre étapes de MCTS, les points de vue associés aux retours, UCT et le choix du coup final.</li>
+<li>Revoir le <a href="../22/slides.html#/framework-example">cadre de jeu de la présentation 22</a>.</li>
+<li><span class="citation" data-cites="Russell:2020aa">Russell et Norvig (<a href="#ref-Russell:2020aa" role="doc-biblioref">2020</a>)</span>, pages 161-164.</li>
+</ul>
 </section>
 <section id="participer" class="level2">
 <h2 class="anchored" data-anchor-id="participer">Participer</h2>
+<ul>
+<li><a href="slides.html">Diapositives</a> (<a href="slides.pdf">PDF</a>, <a href="slides.ipynb" download="csi4506_slides-24.ipynb">carnet Jupyter</a>)</li>
+</ul>
+</section>
+<section id="sexercer" class="level2">
+<h2 class="anchored" data-anchor-id="sexercer">S’exercer</h2>
+<ul>
+<li>Relier la sélection, l’expansion, la simulation et la remontée du résultat aux quatre méthodes de l’implémentation fournie.</li>
+<li>Mettre à jour les nombres de visites et les retours cumulés le long d’un chemin mémorisé après une victoire de X, une victoire de O ou une partie nulle.</li>
+<li>Prédire comment le budget de simulations et la constante d’exploration modifient la répartition des visites à la racine.</li>
+<li>Comparer MCTS aux joueurs aléatoire et Minimax dans les deux rôles. Distinguer les observations stochastiques des garanties de Minimax.</li>
+<li>Comparer une nouvelle recherche à la conservation des statistiques de recherche à l’aide des exemples fournis.</li>
+<li>Expliquer quelles informations la recherche persistante peut réutiliser entre les coups et les parties, et distinguer les nouveaux calculs des statistiques accumulées.</li>
+<li>Explorer les diagrammes d’arbres de recherche, les réglages d’exploration, les budgets de simulations et les comparaisons de joueurs dans la section Implémentation. Consulter l’annexe pour des lectures complémentaires.</li>
+</ul>
+</section>
+<section id="devoir-4" class="level2">
+<h2 class="anchored" data-anchor-id="devoir-4">Devoir 4</h2>
+<p>Le devoir publié porte sur le recuit simulé et les algorithmes génétiques appliqués au problème du voyageur de commerce. Ces expériences MCTS renforcent les comparaisons contrôlées, l’utilisation de germes et les budgets de calcul; elles n’ajoutent aucune exigence au devoir.</p>
+</section>
+<section id="fin-du-cours" class="level2">
+<h2 class="anchored" data-anchor-id="fin-du-cours">Fin du cours</h2>
+<p>Consultez le site du cours et Brightspace pour les renseignements sur l’examen final.</p>
+
 
 
 </section>
 
-</main> <!-- /main -->
+<div id="quarto-appendix" class="default"><section class="quarto-appendix-contents" role="doc-bibliography" id="quarto-bibliography"><h2 class="anchored quarto-appendix-heading">Les références</h2><div id="refs" class="references csl-bib-body hanging-indent" role="list">
+<div id="ref-Russell:2020aa" class="csl-entry" role="listitem">
+Russell, Stuart, et Peter Norvig. 2020. <em>Artificial Intelligence: <span>A</span> Modern Approach</em>. 4ᵉ éd. Pearson. <a href="http://aima.cs.berkeley.edu/">http://aima.cs.berkeley.edu/</a>.
+</div>
+</div></section></div></main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     // Ensure there is a toggle, if there isn't float one in the top right

@@ -160,7 +160,7 @@
     "href": "course-schedule.html",
     "title": "CSI 4506: Introduction à l’intelligence artificielle",
     "section": "",
-    "text": "Cette page présente un calendrier des sujets, des contenus et des devoirs pour le trimestre.\nCette page sera mise à jour au fil du trimestre ; toutes les modifications y seront indiquées.\n\n\n\n\n\n\n\n\n\n\n\nDate\nSujet\nPrésentation\nDevoir\nExamen\n\n\n\n\n9 sept.\nDéfinir l’IA\n \n-\n-\n\n\n14 sept.\nIntroduction à l’apprentissage automatique\n \n-\n-\n\n\n16 sept.\nAlgorithmes d’apprentissage\n \n-\n-\n\n\n21 sept.\nRégression linéaire et descente de gradient\n \n-\n-\n\n\n23 sept.\nRégression logistique\n \n-\n-\n\n\n28 sept.\nEntropie croisée, interprétation géométrique\n \n-\n-\n\n\n30 sept.\nÉvaluation des modèles\n \n-\n-\n\n\n5 oct.\nValidation croisée et ajustement des hyperparamètres\n \n-\n-\n\n\n5 oct.\n-\n-\nD1: Jupyter\n-\n\n\n7 oct.\n-\n-\n-\nQuiz\n\n\n12 oct.\nAction de grâce - pas de cours\n-\n-\n-\n\n\n14 oct.\nIngénierie de l’apprentissage automatique\n \n-\n-\n\n\n19 oct.\nIntroduction aux réseaux de neurones artificiels\n \n-\n-\n\n\n21 oct.\nEntraîner un réseau de neurones artificiels (1/2)\n \n-\n-\n\n\n26 oct.\n\n\nD2: ML\n-\n\n\n26 oct.\nSemaine de lecture - pas de cours\n-\n-\n-\n\n\n28 oct.\nSemaine de lecture - pas de cours\n-\n-\n-\n\n\n2 nov.\n\n\nD2: ML\n-\n\n\n2 nov.\nEntraîner un réseau de neurones artificiels (2/2)\n \n-\n-\n\n\n4 nov.\nEntraînement des réseaux de neurones : difficultés et choix pratiques\n \n-\n-\n\n\n9 nov\nArchitectures des réseaux de neurones artificiels\n \n-\n-\n\n\n11 nov.\nIntroduction aux algorithmes de recherche\n \n-\n-\n\n\n16 nov.\nRecherche informée\n \n-\n-\n\n\n16 nov.\n-\n-\nD3: DL\n-\n\n\n18 nov.\n-\n-\n-\nQuiz\n\n\n23 nov.\nRecherche locale\n \n-\n-\n\n\n25 nov.\nMétaheuristiques à population\n \n-\n-\n\n\n30 nov.\nAlgorithmes génétiques : représentations et expériences\n \n-\n-\n\n\n2 dec.\nRecherche adversariale\n \n-\n-\n\n\n7 dec.\nRecherche Arborescente de Monte-Carlo\n \n-\n-\n\n\n9 dec.\nRecherche Arborescente de Monte-Carlo (suite)\n \n-\n-\n\n\n9 dec.\n-\n-\nD4: Recherche\n-",
+    "text": "Cette page présente un calendrier des sujets, des contenus et des devoirs pour le trimestre.\nCette page sera mise à jour au fil du trimestre ; toutes les modifications y seront indiquées.\n\n\n\n\n\n\n\n\n\n\n\nDate\nSujet\nPrésentation\nDevoir\nExamen\n\n\n\n\n9 sept.\nDéfinir l’IA\n \n-\n-\n\n\n14 sept.\nIntroduction à l’apprentissage automatique\n \n-\n-\n\n\n16 sept.\nAlgorithmes d’apprentissage\n \n-\n-\n\n\n21 sept.\nRégression linéaire et descente de gradient\n \n-\n-\n\n\n23 sept.\nRégression logistique\n \n-\n-\n\n\n28 sept.\nEntropie croisée, interprétation géométrique\n \n-\n-\n\n\n30 sept.\nÉvaluation des modèles\n \n-\n-\n\n\n5 oct.\nValidation croisée et ajustement des hyperparamètres\n \n-\n-\n\n\n5 oct.\n-\n-\nD1: Jupyter\n-\n\n\n7 oct.\n-\n-\n-\nQuiz\n\n\n12 oct.\nAction de grâce - pas de cours\n-\n-\n-\n\n\n14 oct.\nIngénierie de l’apprentissage automatique\n \n-\n-\n\n\n19 oct.\nIntroduction aux réseaux de neurones artificiels\n \n-\n-\n\n\n21 oct.\nEntraîner un réseau de neurones artificiels (1/2)\n \n-\n-\n\n\n26 oct.\n\n\nD2: ML\n-\n\n\n26 oct.\nSemaine de lecture - pas de cours\n-\n-\n-\n\n\n28 oct.\nSemaine de lecture - pas de cours\n-\n-\n-\n\n\n2 nov.\n\n\nD2: ML\n-\n\n\n2 nov.\nEntraîner un réseau de neurones artificiels (2/2)\n \n-\n-\n\n\n4 nov.\nEntraînement des réseaux de neurones : difficultés et choix pratiques\n \n-\n-\n\n\n9 nov\nArchitectures des réseaux de neurones artificiels\n \n-\n-\n\n\n11 nov.\nIntroduction aux algorithmes de recherche\n \n-\n-\n\n\n16 nov.\nRecherche informée\n \n-\n-\n\n\n16 nov.\n-\n-\nD3: DL\n-\n\n\n18 nov.\n-\n-\n-\nQuiz\n\n\n23 nov.\nRecherche locale\n \n-\n-\n\n\n25 nov.\nMétaheuristiques à population\n \n-\n-\n\n\n30 nov.\nAlgorithmes génétiques : représentations et expériences\n \n-\n-\n\n\n2 dec.\nRecherche adversariale\n \n-\n-\n\n\n7 déc.\nRecherche arborescente de Monte-Carlo : échantillonnage et exploration guidée\n \n-\n-\n\n\n9 déc.\nRecherche arborescente de Monte-Carlo : implémentation et expériences\n \n-\n-\n\n\n9 dec.\n-\n-\nD4: Recherche\n-",
     "crumbs": [
       "**Information du cours**",
       "Calendrier"
@@ -209,9 +209,9 @@
   {
     "objectID": "lectures/24/index.html",
     "href": "lectures/24/index.html",
-    "title": "Neuro-symbolique",
+    "title": "Recherche arborescente de Monte-Carlo : implémentation et expériences",
     "section": "",
-    "text": "Important\n\n\n\nContenu en préparation"
+    "text": "Important\n\n\n\nÉchéance : le devoir 4 doit être remis individuellement au plus tard le 9 décembre 2026 à 23 h. Consultez l’énoncé publié et les consignes d’accès sur Brightspace."
   },
   {
     "objectID": "lectures/24/index.html#préparer",
@@ -223,9 +223,9 @@
   {
     "objectID": "lectures/24/index.html#participer",
     "href": "lectures/24/index.html#participer",
-    "title": "Neuro-symbolique",
+    "title": "Recherche arborescente de Monte-Carlo : implémentation et expériences",
     "section": "Participer",
-    "text": "Participer"
+    "text": "Participer\n\nDiapositives (PDF, carnet Jupyter)"
   },
   {
     "objectID": "lectures/22/index.html",
@@ -503,9 +503,9 @@
   {
     "objectID": "lectures/24/slides.html#objectifs-dapprentissage",
     "href": "lectures/24/slides.html#objectifs-dapprentissage",
-    "title": "Neuro-symbolique",
+    "title": "Recherche arborescente de Monte-Carlo : implémentation et expériences",
     "section": "Objectifs d’apprentissage",
-    "text": "Objectifs d’apprentissage\n\nClarifier…\nRésumer…\nDiscuter…"
+    "text": "Objectifs d’apprentissage\n\nRelier les quatre étapes de MCTS à une implémentation exécutable.\nInterpréter les valeurs des nœuds, les nombres de visites et les recommandations à la racine.\nÉtudier les budgets de simulations et l’exploration au moyen de comparaisons contrôlées.\nDistinguer une nouvelle recherche de la réutilisation de statistiques de recherche valides.\nExpliquer comment les réseaux de politique et de valeur peuvent guider la recherche."
   },
   {
     "objectID": "lectures/24/slides.html#prologue",
@@ -11105,9 +11105,9 @@
   {
     "objectID": "lectures/23/slides.html#objectifs-dapprentissage",
     "href": "lectures/23/slides.html#objectifs-dapprentissage",
-    "title": "Recherche arborescente de Monte-Carlo",
+    "title": "Recherche arborescente de Monte-Carlo : échantillonnage et exploration guidée",
     "section": "Objectifs d’apprentissage",
-    "text": "Objectifs d’apprentissage\n\nExpliquer le concept et les étapes clés de la recherche arborescente de Monte-Carlo (MCTS).\nComparer MCTS avec d’autres algorithmes de recherche tels que BFS, DFS, A^\\star, le recuit simulé et les algorithmes génétiques.\nAnalyser comment MCTS équilibre exploration et exploitation en utilisant la formule UCB1.\nImplémenter MCTS dans des applications pratiques comme le Tic-Tac-Toe."
+    "text": "Objectifs d’apprentissage\n\nSuivre les quatre étapes de la recherche arborescente de Monte-Carlo (MCTS).\nInterpréter les nombres de visites, les retours cumulés et les retours moyens.\nPrédire une sélection selon UCT et expliquer sa prime d’exploration.\nDistinguer la sélection d’un chemin de simulation du choix du coup final.\nExpliquer ce qu’une recherche à budget limité permet ou non d’établir.\n\n\nLa recherche arborescente de Monte-Carlo est abordée dans deux présentations. Celle-ci développe les idées générales et suit l’algorithme à l’aide d’un exemple détaillé. La présentation 24 fournit une implémentation en Python et utilise des expériences pour étudier son comportement."
   },
   {
     "objectID": "lectures/23/slides.html#prologue",
@@ -11385,9 +11385,9 @@
   {
     "objectID": "lectures/23/index.html",
     "href": "lectures/23/index.html",
-    "title": "Recherche arborescente de Monte-Carlo",
+    "title": "Recherche arborescente de Monte-Carlo : échantillonnage et exploration guidée",
     "section": "",
-    "text": "Important\n\n\n\nPour des informations détaillées concernant l’évaluation du cours CSI 4106, veuillez consulter la page évaluation de cours. La période d’évaluation pour le trimestre d’automne est prévue du 23 novembre au 4 décembre 2026.\nÉchéance : Le devoir 4 doit être soumis au plus tard le 9 décembre 2026 à 23 heures. Veuillez consulter l’énoncé du devoir disponible sur Brightspace."
+    "text": "Important\n\n\n\nPour obtenir des renseignements détaillés sur l’évaluation du cours CSI 4506, consultez la page Web sur l’évaluation du cours. La période d’évaluation du trimestre d’automne est prévue du 23 novembre au 4 décembre 2026.\nÉchéance : Le devoir 4 doit être remis individuellement au plus tard le 9 décembre 2026 à 23 h. Consultez l’énoncé publié et les instructions d’accès sur Brightspace."
   },
   {
     "objectID": "lectures/23/index.html#préparer",
@@ -11399,9 +11399,9 @@
   {
     "objectID": "lectures/23/index.html#participer",
     "href": "lectures/23/index.html#participer",
-    "title": "Recherche arborescente de Monte-Carlo",
+    "title": "Recherche arborescente de Monte-Carlo : échantillonnage et exploration guidée",
     "section": "Participer",
-    "text": "Participer\n\nprésentation (PDF, Jupyter Notebook)"
+    "text": "Participer\n\ndiapositives (PDF, carnet Jupyter)"
   },
   {
     "objectID": "lectures/25/index.html",
@@ -17310,9 +17310,9 @@
   {
     "objectID": "lectures/23/slides.html#message-du-jour",
     "href": "lectures/23/slides.html#message-du-jour",
-    "title": "Recherche arborescente de Monte-Carlo",
+    "title": "Recherche arborescente de Monte-Carlo : échantillonnage et exploration guidée",
     "section": "Message du jour",
-    "text": "Message du jour\n\n\n\n\n\n\n\nBref résumé (généré par gtp-5-mini le 21 novembre 2025) :\n\nCe que c’est : « mind-captioning » est une technique qui décode l’activité cérébrale pour générer des phrases descriptives de ce qu’une personne voit ou imagine.\nPrincipe de fonctionnement : les chercheurs ont utilisé un modèle de langage profond pour convertir les légendes de plus de 2 000 vidéos en « empreintes sémantiques » numériques, puis ont entraîné un modèle distinct pour associer les schémas d’imagerie cérébrale de six participants (lorsqu’ils regardaient ou se remémoraient des vidéos) à ces empreintes.\nPrincipales conclusions : la méthode permet de retrouver du contenu descriptif à la fois à partir de la perception et de la mémoire, offrant des indices sur la manière dont le cerveau représente le sens avant la production du langage.\nApplications potentielles : pourrait aider les personnes présentant des troubles du langage à communiquer et faire progresser la compréhension des représentations neuronales de la pensée.\nRisques et mises en garde : les méthodes antérieures ont parfois confondu le langage généré par les modèles avec le contenu cérébral ; cette approche vise à relier les schémas cérébraux à des empreintes sémantiques préexistantes. Le travail soulève de graves problèmes de vie privée mentale (surveillance, manipulation, discrimination) à mesure que le décodage du contenu de la pensée devient plus précis.\n\n\n\n‘Mind-captioning’ AI decodes brain activity to turn thoughts into text, Nature News, 2025-11-05."
+    "text": "Message du jour\n\n\n\n\n\n\n\nCombien de temps avant que l’IA n’ait plus besoin des humains?, Asterisk Magazine, 2026-06-10."
   },
   {
     "objectID": "lectures/23/slides.html#recherche-arborescente-de-monte-carlo",
@@ -17331,9 +17331,9 @@
   {
     "objectID": "lectures/23/slides.html#applications-suite",
     "href": "lectures/23/slides.html#applications-suite",
-    "title": "Recherche arborescente de Monte-Carlo",
+    "title": "Recherche arborescente de Monte-Carlo : échantillonnage et exploration guidée",
     "section": "Applications (suite)",
-    "text": "Applications (suite)\nVoir aussi Besta et al. (2025) sur le rôle de MTCS dans les modèles de langage de raisonnement (RLMs)."
+    "text": "Applications (suite)\n\nÉchecs : l’ajout de 400 simulations MCTS fait passer le classement Elo en tournoi de 1777 (politique seule) et 1992 (valeur seule) à 2470 pour AlphaZero, et de 2292 (politique seule) et 2418 (valeur seule) à 2858 pour Leela Chess Zero. Ruoss et al. (2024)\nDans les modèles de raisonnement, la recherche arborescente de Monte-Carlo guide l’exploration à l’inférence et l’apprentissage par renforcement sur des trajectoires de raisonnement à plusieurs étapes. (Besta et al. 2025)"
   },
   {
     "objectID": "lectures/23/slides.html#notes-historiques",
@@ -17352,9 +17352,9 @@
   {
     "objectID": "lectures/23/slides.html#algorithme",
     "href": "lectures/23/slides.html#algorithme",
-    "title": "Recherche arborescente de Monte-Carlo",
+    "title": "Recherche arborescente de Monte-Carlo : échantillonnage et exploration guidée",
     "section": "Algorithme",
-    "text": "Algorithme\nPour un nombre spécifié d’itérations (simulations) :\n\nSélection (descente guidée de l’arbre)\nExpansion de noeud\nDéroulement (simulation)\nRétropropagation\n\n\n\nNotez que l’Étape 4, étiquetée “rétropropagation,” n’est pas la même que l’algorithme de rétropropagation basé sur le gradient utilisé pour entraîner les réseaux de neurones. MCTS ne calcule pas de gradients ni n’effectue d’optimisation basée sur le gradient.\n\nMCTS n’est pas un algorithme fixe unique, de nombreuses variantes existent dans la littérature et en pratique.\nLes quatre étapes canoniques (Sélection, Expansion, Simulation, Rétropropagation) admettent de multiples choix de conception :\n\nLes stratégies d’expansion varient largement :\n\nExpansion incrémentale : ajouter un enfant par visite (courante dans l’UCT classique).\nExpansion complète : ajouter tous les enfants légaux en une fois (courante dans certains moteurs de jeu).\n\nLes politiques de simulation vont de jeux aléatoires purs à des déroulements guidés par des heuristiques.\nLes mises à jour de rétropropagation peuvent utiliser des comptes de victoires, des valeurs moyennes, des probabilités a priori, ou des estimations de réseaux de valeurs.\nLa persistance de l’arbre peut être réinitialisée à chaque coup, persister dans un jeu, ou persister à travers les jeux.\n\n\nImplication : MCTS doit être compris comme une famille d’algorithmes — différentes implémentations peuvent se comporter très différemment selon les règles d’expansion, de déroulement et de sauvegarde.\n\n\nUn algorithme de Monte Carlo utilise l’échantillonnage aléatoire (simulations) pour l’estimation de distribution de probabilité."
+    "text": "Algorithme\n\n\n\n\n\n\n\nLe pseudocode résume le déroulement du programme. Une simulation suit l’arbre mémorisé, l’étend lorsque c’est possible, obtient un retour et met le chemin à jour. La politique d’arbre sélectionne les actions dans l’arbre mémorisé; la politique par défaut, ou de simulation, choisit les actions pendant la continuation échantillonnée au-delà de celui-ci.\n\n\nRussell et Norvig (2020), figure 5.11. Reliez le pseudocode aux quatre étapes."
   },
   {
     "objectID": "lectures/23/slides.html#algorithme-1",
@@ -17373,37 +17373,37 @@
   {
     "objectID": "lectures/23/slides.html#discussion",
     "href": "lectures/23/slides.html#discussion",
-    "title": "Recherche arborescente de Monte-Carlo",
+    "title": "Recherche arborescente de Monte-Carlo : échantillonnage et exploration guidée",
     "section": "Discussion",
-    "text": "Discussion\nComme d’autres algorithmes déjà abordés, tels que BFS, DFS, et A^\\star, la recherche arborescente de Monte Carlo (MCTS) maintient une frontière de nœuds non développés.\n\nExaminer la relation entre MCTS et les algorithmes de recherche précédents offre des perspectives précieuses sur leurs similitudes et différences, fournissant une excellente opportunité de synthétiser les concepts clés."
+    "text": "Discussion\nComme BFS, DFS et A^\\star, MCTS explore progressivement un espace de recherche.\n\nBFS, DFS et A^\\star sélectionnent un nœud dans une frontière.\nMCTS suit un chemin dans son arbre mémorisé pour déterminer où effectuer la prochaine expansion.\n\n\n\nBFS sélectionne l’entrée la plus ancienne de la frontière, DFS la plus récente, et A* une entrée de valeur g+h minimale. Leur frontière contient des nœuds générés en attente d’expansion.\nMCTS n’a pas nécessairement besoin d’une structure distincte pour la frontière. Dans l’implémentation de la présentation 24, la sélection descend dans l’arbre mémorisé jusqu’à atteindre une position terminale ou un nœud avec une action non essayée. Un tel nœud peut déjà avoir des enfants : l’expansion n’est pas limitée aux feuilles mémorisées. Un nœud non terminal avec une action non essayée peut acquérir un enfant supplémentaire.\nLe lien utile est la limite entre les suites explorées et inexplorées. Les algorithmes diffèrent dans leur manière de choisir où étendre la recherche.\n\n\nQu’est-ce qui détermine où chaque algorithme poursuit sa recherche?"
   },
   {
     "objectID": "lectures/23/slides.html#discussion-1",
     "href": "lectures/23/slides.html#discussion-1",
-    "title": "Recherche arborescente de Monte-Carlo",
+    "title": "Recherche arborescente de Monte-Carlo : échantillonnage et exploration guidée",
     "section": "Discussion",
-    "text": "Discussion\nSimilaire à A^\\star, la recherche arborescente de Monte Carlo (MCTS) utilise une heuristique, appelée politique, pour déterminer le prochain nœud à développer.\nCependant, dans A^\\star, l’heuristique est typiquement une fonction statique estimant le coût vers un objectif, tandis que dans MCTS, la “politique” implique une évaluation dynamique.\n\nPar “évaluation statique,” nous entendons une fonction qui produit le même résultat pour un état donné, indépendamment du moment où la fonction est appelée dans l’exécution du programme."
+    "text": "Discussion\nA^\\star et MCTS utilisent tous deux des critères d’évaluation pour guider la recherche :\n\nA^\\star combine le coût du chemin et une estimation du coût restant.\nMCTS combine des estimations des retours de simulations et une prime d’exploration.\n\nUne heuristique fournit une estimation; une politique précise comment choisir une action.\n\nDans nos exemples de A*, l’heuristique h donne la même estimation pour un état et un objectif donnés tout au long de la recherche. Le meilleur coût de chemin connu g peut s’améliorer lorsqu’un chemin moins coûteux est découvert, ce qui modifie la priorité g+h correspondante.\nDans MCTS avec UCT, la politique d’arbre choisit les actions successives à partir des estimations actuelles des retours et des nombres de visites. La formule de sélection peut rester fixe tandis que ses entrées changent à mesure que les simulations s’accumulent. C’est en ce sens que l’évaluation est dynamique.\nLa politique d’arbre intervient dans l’arbre mémorisé. La politique de simulation choisit les actions pendant la continuation au-delà de cet arbre; elle est aléatoire dans notre implémentation de base. Une politique n’est donc pas un autre nom pour une valeur heuristique (Browne et al. 2012)."
   },
   {
     "objectID": "lectures/23/slides.html#discussion-2",
     "href": "lectures/23/slides.html#discussion-2",
-    "title": "Recherche arborescente de Monte-Carlo",
+    "title": "Recherche arborescente de Monte-Carlo : échantillonnage et exploration guidée",
     "section": "Discussion",
-    "text": "Discussion\nSemblable à l’optimisation par recuit simulé (simulated annealing) et aux algorithmes génétiques (genetic algorithms), la recherche arborescente de Monte Carlo (MCTS) intègre un mécanisme pour équilibrer exploration et exploitation."
+    "text": "Discussion\nComme le recuit simulé et les algorithmes génétiques, MCTS incorpore un mécanisme pour équilibrer exploration et exploitation.\n\n\nEn recuit simulé, les déplacements qui améliorent l’objectif sont acceptés, tandis que la température contrôle la probabilité d’accepter ceux qui le dégradent. Une température plus élevée permet davantage de tels déplacements.\nDans un algorithme génétique, la sélection favorise les individus ayant une meilleure adaptation, tandis que le croisement et la mutation génèrent de la variation. Le croisement peut à la fois préserver des parties utiles des solutions existantes et produire de nouvelles combinaisons.\nDans MCTS avec UCT, le retour moyen favorise les actions qui semblent actuellement prometteuses, tandis que la prime d’exploration encourage l’étude des possibilités moins échantillonnées. Contrairement à une température de recuit dont l’évolution est explicitement définie, la prime change avec les nombres de visites même lorsque la constante d’exploration reste fixe. La comparaison est approfondie dans l’annexe.\n\n\nOù chaque méthode encourage-t-elle l’exploration, et où favorise-t-elle ce qui semble déjà prometteur?"
   },
   {
     "objectID": "lectures/23/slides.html#discussion-3",
     "href": "lectures/23/slides.html#discussion-3",
-    "title": "Recherche arborescente de Monte-Carlo",
+    "title": "Recherche arborescente de Monte-Carlo : échantillonnage et exploration guidée",
     "section": "Discussion",
-    "text": "Discussion\n\nLa MCTS exploite tous les nœuds visités dans son processus de prise de décision, contrairement à A^\\star, qui se concentre principalement sur la frontière actuelle.\nDe plus, la MCTS met à jour itérativement la valeur de ses nœuds en fonction des simulations, alors que A^\\star utilise généralement une heuristique statique.\n\n\n\nL’efficacité de la recherche arborescente de Monte Carlo (MCTS) pour identifier les nœuds prometteurs s’améliore à mesure que le temps d’exécution est prolongé. La comparaison entre le recuit simulé et la MCTS sera réexaminée sous peu."
+    "text": "Discussion\n\nMCTS revisite son arbre mémorisé de façon répétée et met à jour les estimations des retours à l’aide de nouvelles simulations.\nA^\\star conserve les meilleurs coûts de chemin connus et les met à jour lorsqu’un chemin moins coûteux est découvert; son heuristique reste fixe dans nos exemples.\n\n\n\nLes deux méthodes conservent de l’information issue de la recherche antérieure. Notre implémentation de A* enregistre les meilleurs coûts de chemin connus et conserve les chemins dans les entrées de la frontière. Sa prochaine expansion est sélectionnée dans la frontière, mais ce choix dépend de l’information accumulée lors des expansions précédentes.\nMCTS conserve les nombres de visites et les retours cumulés. Dans notre implémentation, chaque simulation terminée met à jour le chemin sélectionné dans l’arbre mémorisé, et non tous les nœuds mémorisés. Le retour terminal résume la continuation échantillonnée; ses états intermédiaires ne sont pas tous conservés comme nœuds de l’arbre.\nDavantage de simulations fournissent des observations supplémentaires et aident généralement à identifier les actions prometteuses, mais une estimation ou une recommandation particulière ne s’améliore pas nécessairement après chaque simulation. Un nombre fini de simulations ne prouve pas que le coup recommandé est optimal.\n\n\nQuelle information change lorsqu’une autre simulation se termine? Lorsque A^\\star trouve un chemin moins coûteux?"
   },
   {
     "objectID": "lectures/23/slides.html#discussion-4",
     "href": "lectures/23/slides.html#discussion-4",
-    "title": "Recherche arborescente de Monte-Carlo",
+    "title": "Recherche arborescente de Monte-Carlo : échantillonnage et exploration guidée",
     "section": "Discussion",
-    "text": "Discussion\nContrairement aux algorithmes précédents avec des arbres de recherche implicites, la MCTS construit une structure d’arbre explicite pendant l’exécution.\n\n\nAlors que les algorithmes précédents impliquent souvent une structure d’arbre de recherche sans la construire explicitement, la MCTS construit et maintient explicitement une structure d’arbre pendant l’exécution.\nCet arbre explicite est utilisé pour enregistrer les résultats des simulations et guider la prise de décision.\nL’arbre explicite suit les états visités et leurs évaluations, tandis que l’aspect implicite se réfère à l’expansion de l’arbre lors des simulations.\n\n\nComme nous l’explorerons, la MCTS maintient à la fois des représentations explicites et implicites de l’arbre de recherche."
+    "text": "Discussion\nMCTS ne mémorise qu’une partie de l’arbre de jeu possible :\n\nUn arbre explicite enregistre les positions, les liens parent–enfant, les nombres de visites et les retours cumulés.\nLes simulations explorent des suites au-delà de cet arbre sans conserver ces états comme nœuds de l’arbre.\n\n\nLes règles du jeu définissent un espace de recherche implicite : les successeurs peuvent être générés au besoin, sans énumérer à l’avance l’arbre de jeu entier. MCTS mémorise un arbre partiel dans cet espace. L’expansion ajoute des nœuds explicites; la simulation génère des suites temporaires au-delà de l’arbre mémorisé.\nBFS, DFS et A* peuvent aussi utiliser des objets nœuds explicites et des liens vers les parents. Nos implémentations précédentes mémorisent les entrées de la frontière, les chemins et l’information sur les états atteints. L’utilisation de structures de données explicites n’est donc pas propre à MCTS.\nCe qui distingue notre arbre MCTS, ce sont les statistiques de recherche conservées dans ses nœuds. Elles résument les issues des simulations et guident les visites répétées (Browne et al. 2012)."
   },
   {
     "objectID": "lectures/23/slides.html#étape-par-étape",
@@ -17625,9 +17625,9 @@
   {
     "objectID": "lectures/23/slides.html#résumé-construction-de-larbre",
     "href": "lectures/23/slides.html#résumé-construction-de-larbre",
-    "title": "Recherche arborescente de Monte-Carlo",
+    "title": "Recherche arborescente de Monte-Carlo : échantillonnage et exploration guidée",
     "section": "Résumé : construction de l’arbre",
-    "text": "Résumé : construction de l’arbre\nInitialement, l’arbre a un nœud, c’est S_0.\nNous ajoutons ses descendants et nous sommes prêts à commencer.\nLa recherche arborescente de Monte Carlo construit lentement son arbre de recherche."
+    "text": "Résumé : construction de l’arbre\nInitialement, l’arbre mémorisé possède un seul nœud, la racine S_0.\nDans l’exemple détaillé, nous ajoutons ses enfants avant la première sélection.\nMCTS fait progressivement croître cet arbre partiel, en revisitant les nœuds existants et en ajoutant des descendants pendant la recherche.\n\nLes règles du jeu définissent les suites possibles sans exiger de mémoriser l’arbre de jeu entier. MCTS conserve un arbre partiel dont les statistiques guident les simulations suivantes. L’arbre est réutilisé entre les simulations d’une même décision.\nL’exemple ajoute les enfants de la racine avant la première itération et développe une feuille après sa première simulation. L’implémentation de la présentation 24 commence plutôt avec la racine seule et ajoute un enfant non essayé pendant une simulation. Les deux construisent l’arbre progressivement; aucune ne construit l’arbre de jeu entier à l’avance."
   },
   {
     "objectID": "lectures/23/slides.html#résumé-4-étapes",
@@ -17639,9 +17639,9 @@
   {
     "objectID": "lectures/23/slides.html#résumé-nœuds",
     "href": "lectures/23/slides.html#résumé-nœuds",
-    "title": "Recherche arborescente de Monte-Carlo",
+    "title": "Recherche arborescente de Monte-Carlo : échantillonnage et exploration guidée",
     "section": "Résumé : nœuds",
-    "text": "Résumé : nœuds\nChaque nœud enregistre son score total et son nombre de visites.\nCette information est utilisée pour calculer une valeur qui guide la descente de l’arbre, équilibrant exploration et exploitation."
+    "text": "Résumé : nœuds\nChaque nœud mémorisé enregistre son retour total et son nombre de visites.\nLeur rapport donne le retour moyen, utilisé dans le score de sélection.\nLes nombres de visites déterminent aussi la prime d’exploration.\n\n\nL’exemple note le retour cumulé t et le nombre de visites n, ce qui donne la moyenne t/n pour un nœud visité. Le code de la présentation 24 utilise les noms W et N pour ces quantités mémorisées. Le score de sélection combine la moyenne et une prime d’exploration; la moyenne seule ne détermine pas où ira la prochaine simulation.\nUn nœud non visité n’a pas encore de moyenne échantillonnée. Notre implémentation essaie les actions non essayées avant de comparer des scores UCT finis, ce qui évite la division par zéro. En recherche adversariale, le point de vue du joueur associé au retour doit aussi être précisé : le solveur classique de la présentation 24 change le signe de la moyenne mémorisée d’un enfant pour la comparer du point de vue du parent.\n\n\nLe retour moyen d’un nœud est-il identique à son score de sélection?"
   },
   {
     "objectID": "lectures/23/slides.html#résumé-exploration-vs-exploitation",
@@ -18304,16 +18304,16 @@
   {
     "objectID": "lectures/23/slides.html#références",
     "href": "lectures/23/slides.html#références",
-    "title": "Recherche arborescente de Monte-Carlo",
+    "title": "Recherche arborescente de Monte-Carlo : échantillonnage et exploration guidée",
     "section": "Références",
-    "text": "Références\n\n\nBesta, Maciej, Julia Barth, Eric Schreiber, et al. 2025. Reasoning Language Models: A Blueprint. https://arxiv.org/abs/2501.11223.\n\n\nBrowne, Cameron B., Edward Powley, Daniel Whitehouse, et al. 2012. « A Survey of Monte Carlo Tree Search Methods ». IEEE Transactions on Computational Intelligence and AI in Games 4 (1): 1‑43. https://doi.org/10.1109/TCIAIG.2012.2186810.\n\n\nChaslot, Guillaume, Sander Bakkes, Istvan Szita, et Pieter Spronck. 2008. « Monte-Carlo Tree Search: a new framework for game AI ». Proceedings of the Fourth AAAI Conference on Artificial Intelligence and Interactive Digital Entertainment (Stanford, California), AIIDE’08, 216‑17.\n\n\nKemmerling, Marco, Daniel Lütticke, et Robert H. Schmitt. 2024. « Beyond games: a systematic review of neural Monte Carlo tree search applications ». Applied Intelligence 54 (1): 1020‑46. https://doi.org/10.1007/s10489-023-05240-w.\n\n\nRussell, Stuart, et Peter Norvig. 2020. Artificial Intelligence: A Modern Approach. 4ᵉ éd. Pearson. http://aima.cs.berkeley.edu/.\n\n\nSilver, David, Aja Huang, Chris J. Maddison, et al. 2016. « Mastering the game of Go with deep neural networks and tree search ». Nature 529 (7587): 484‑89. https://doi.org/10.1038/nature16961.\n\n\nŚwiechowski, Maciej, Konrad Godlewski, Bartosz Sawicki, et Jacek Mańdziuk. 2023. « Monte Carlo Tree Search: a review of recent modifications and applications ». Artificial Intelligence Review 56 (3): 2497‑562. https://doi.org/10.1007/s10462-022-10228-y."
+    "text": "Références\n\n\nBesta, Maciej, Julia Barth, Eric Schreiber, et al. 2025. Reasoning Language Models: A Blueprint. https://arxiv.org/abs/2501.11223.\n\n\nBrowne, Cameron B., Edward Powley, Daniel Whitehouse, et al. 2012. « A Survey of Monte Carlo Tree Search Methods ». IEEE Transactions on Computational Intelligence and AI in Games 4 (1): 1‑43. https://doi.org/10.1109/TCIAIG.2012.2186810.\n\n\nChaslot, Guillaume, Sander Bakkes, Istvan Szita, et Pieter Spronck. 2008. « Monte-Carlo Tree Search: a new framework for game AI ». Proceedings of the Fourth AAAI Conference on Artificial Intelligence and Interactive Digital Entertainment (Stanford, California), AIIDE’08, 216‑17.\n\n\nKemmerling, Marco, Daniel Lütticke, et Robert H. Schmitt. 2024. « Beyond games: a systematic review of neural Monte Carlo tree search applications ». Applied Intelligence 54 (1): 1020‑46. https://doi.org/10.1007/s10489-023-05240-w.\n\n\nRuoss, Anian, Grégoire Delétang, Sourabh Medapati, et al. 2024. « Amortized planning with large-scale transformers: a case study on chess ». Proceedings of the 38th International Conference on Neural Information Processing Systems (Red Hook, NY, USA), NIPS ’24.\n\n\nRussell, Stuart, et Peter Norvig. 2020. Artificial Intelligence: A Modern Approach. 4ᵉ éd. Pearson. http://aima.cs.berkeley.edu/.\n\n\nSilver, David, Aja Huang, Chris J. Maddison, et al. 2016. « Mastering the game of Go with deep neural networks and tree search ». Nature 529 (7587): 484‑89. https://doi.org/10.1038/nature16961.\n\n\nŚwiechowski, Maciej, Konrad Godlewski, Bartosz Sawicki, et Jacek Mańdziuk. 2023. « Monte Carlo Tree Search: a review of recent modifications and applications ». Artificial Intelligence Review 56 (3): 2497‑562. https://doi.org/10.1007/s10462-022-10228-y."
   },
   {
     "objectID": "lectures/23/slides.html#sec-numerical-integration",
     "href": "lectures/23/slides.html#sec-numerical-integration",
-    "title": "Recherche arborescente de Monte-Carlo",
+    "title": "Recherche arborescente de Monte-Carlo : échantillonnage et exploration guidée",
     "section": "Intégration numérique",
-    "text": "Intégration numérique\n\n\nCode\nimport random\nimport math\n\nimport numpy as np\nimport matplotlib.pyplot as plt\n\ndef monte_carlo_integrate_visual_with_sticks(f, a, b, n_samples, seed=None):\n\n    \"\"\"\n    Monte Carlo integration visualization.\n    Shows the function curve, sampled points, and vertical lines (\"sticks\").\n    Also plots convergence of the Monte Carlo estimate.\n    \"\"\"\n\n    if seed is not None:\n        np.random.seed(seed)\n\n    xs = np.random.uniform(a, b, size=n_samples)\n    ys = f(xs)\n\n    cumulative_avg = np.cumsum(ys) / np.arange(1, n_samples + 1)\n    estimates = (b - a) * cumulative_avg\n\n    fig, ax = plt.subplots(1, 2, figsize=(13, 4))\n\n    # ----- Left panel: samples + vertical lines -----\n    X = np.linspace(a, b, 400)\n    ax[0].plot(X, f(X), color=\"black\", label=\"f(x)\")\n\n    # Vertical lines\n    for x_i, y_i in zip(xs, ys):\n        ax[0].plot([x_i, x_i], [0, y_i], color=\"gray\", alpha=0.3, linewidth=1)\n\n    # Sampled points\n    ax[0].scatter(xs, ys, s=12, color=\"blue\", alpha=0.6, label=\"Samples\")\n\n    ax[0].set_title(\"Monte Carlo Samples\")\n    ax[0].set_xlabel(\"x\")\n    ax[0].set_ylabel(\"f(x)\")\n    ax[0].grid(True)\n    ax[0].legend()\n\n    # ----- Right panel: convergence -----\n    true_value = 2.0  # ∫₀^π sin(x) dx\n    ax[1].plot(estimates, label=\"Monte Carlo estimate\")\n    ax[1].axhline(true_value, linestyle=\"--\", color=\"red\", label=\"True value\")\n\n    ax[1].set_title(\"Convergence of Integral Estimate\")\n    ax[1].set_xlabel(\"Number of samples\")\n    ax[1].set_ylabel(\"Estimate\")\n    ax[1].grid(True)\n    ax[1].legend()\n\n    plt.tight_layout()\n    plt.show()\n\n    return estimates[-1]\n\ndef main():\n    f = np.sin\n    a, b = 0.0, math.pi\n    n_samples = 500\n\n    estimate = monte_carlo_integrate_visual_with_sticks(f, a, b, n_samples, seed=123)\n    print(f\"Final estimate ≈ {estimate:.6f} (true = 2.0)\")\n\nmain()\n\n\n\n\n\n\n\n\n\nFinal estimate ≈ 2.022106 (true = 2.0)"
+    "text": "Intégration numérique\nEstimez \\int_0^\\pi\\sin(x)\\,dx=2 en calculant la moyenne de valeurs échantillonnées de la fonction.\n\n\nCode\ndef monte_carlo_integrate_visual_with_sticks(\n    f, a, b, n_samples, seed=None, true_value=None\n):\n    \"\"\"Afficher les échantillons uniformes et les estimations successives de Monte-Carlo.\"\"\"\n    rng = np.random.default_rng(seed)\n    xs = rng.uniform(a, b, size=n_samples)\n    ys = f(xs)\n    cumulative_avg = np.cumsum(ys) / np.arange(1, n_samples + 1)\n    estimates = (b - a) * cumulative_avg\n\n    fig, axes = plt.subplots(1, 2, figsize=(11, 4))\n    grid = np.linspace(a, b, 400)\n    axes[0].plot(grid, f(grid), color=\"black\", label=\"f(x)\")\n    axes[0].vlines(xs, 0, ys, color=\"gray\", alpha=0.3, linewidth=1)\n    axes[0].scatter(xs, ys, s=12, color=\"blue\", label=\"Échantillons\")\n    axes[0].set_title(\"Échantillons de Monte-Carlo\")\n    axes[0].set_xlabel(\"x\")\n    axes[0].set_ylabel(\"f(x)\")\n\n    axes[1].plot(estimates, label=\"Estimation de Monte-Carlo\")\n    if true_value is not None:\n        axes[1].axhline(\n            true_value, linestyle=\"--\", color=\"red\", label=\"Valeur exacte\"\n        )\n    axes[1].set_title(\"Estimations successives de l’intégrale\")\n    axes[1].set_xlabel(\"Nombre d’échantillons\")\n    axes[1].set_ylabel(\"Estimation\")\n    for ax in axes:\n        ax.grid(True)\n        ax.legend()\n    fig.tight_layout()\n    plt.show()\n    plt.close(fig)\n    return estimates[-1]\n\n\nestimate = monte_carlo_integrate_visual_with_sticks(\n    np.sin, 0.0, math.pi, 500, seed=123, true_value=2.0\n)\nprint(f\"Estimation finale : {estimate:.6f}; valeur exacte : 2.0\")\n\n\n\n\n\n\n\n\n\nEstimation finale : 1.994396; valeur exacte : 2.0\n\n\n\nChaque nouvel échantillon met la moyenne à jour. La trajectoire fluctue; un échantillon supplémentaire ne rapproche pas nécessairement l’estimation de l’intégrale exacte. Des échantillons indépendants en font une estimation de Monte-Carlo simple. Les simulations de recherche diffèrent, car les choix dans l’arbre évoluent à mesure que les statistiques changent."
   },
   {
     "objectID": "lectures/23/slides.html#intégration-numérique",
@@ -19623,5 +19623,1006 @@
     "title": "Recherche adversariale",
     "section": "Prochaine présentation",
     "text": "Prochaine présentation\nLa présentation 23 introduit la recherche arborescente Monte-Carlo."
+  },
+  {
+    "objectID": "lectures/24/slides.html#message-du-jour",
+    "href": "lectures/24/slides.html#message-du-jour",
+    "title": "Recherche arborescente de Monte-Carlo : implémentation et expériences",
+    "section": "Message du jour",
+    "text": "Message du jour\n\n\n\n\n\n\n\nL’Université d’Ottawa lance le Centre d’intelligence artificielle appliquée, Communiqué, 2026-10-26.\nVoir : site Web."
+  },
+  {
+    "objectID": "lectures/24/slides.html#rappel-des-quatre-étapes",
+    "href": "lectures/24/slides.html#rappel-des-quatre-étapes",
+    "title": "Recherche arborescente de Monte-Carlo : implémentation et expériences",
+    "section": "Rappel des quatre étapes",
+    "text": "Rappel des quatre étapes\nUne simulation (rollout) vient de se terminer par une victoire de X. Que se passe-t-il ensuite ?\n\nQuels nœuds mémorisés reçoivent une visite ?\nQuels nœuds reçoivent un retour positif ? Un retour négatif ?\nLa simulation suivante doit-elle suivre le même chemin ?\n\n\nLa présentation 23 a introduit la sélection, l’expansion, la simulation et la remontée du résultat. Une simulation terminée met à jour les nœuds de son chemin dans l’arbre mémorisé. Notre utilité terminale est toujours exprimée du point de vue de X, mais l’implémentation conserve le retour de chaque nœud du point de vue du joueur qui doit y jouer. Une victoire de X contribue donc +1 aux nœuds où X doit jouer et -1 à ceux où O doit jouer. Les statistiques mises à jour peuvent modifier la sélection suivante.\nLa trajectoire simulée au-delà de l’arbre mémorisé est temporaire. Ses états individuels ne sont pas tous insérés dans l’arbre."
+  },
+  {
+    "objectID": "lectures/24/slides.html#prédire-la-remontée-du-résultat",
+    "href": "lectures/24/slides.html#prédire-la-remontée-du-résultat",
+    "title": "Recherche arborescente de Monte-Carlo : implémentation et expériences",
+    "section": "Prédire la remontée du résultat",
+    "text": "Prédire la remontée du résultat\nLe chemin mémorisé visité est racine X → enfant O → feuille X ; chaque étiquette indique le joueur qui doit jouer.\nN compte les visites ; W cumule les retours du point de vue de ce joueur. Avant cette simulation, (N,W) vaut (6,2) à la racine, (4,-2) à l’enfant et (2,0) à la feuille.\nLa simulation se termine par une victoire de O. Quelles sont les nouvelles valeurs de (N,W) ? Et si elle se termine plutôt par une partie nulle ? Pour chaque possibilité, repartir des mêmes valeurs initiales.\n\n\n\n\nNœud mémorisé\nAprès une victoire de O\nAprès une partie nulle\n\n\n\n\nRacine X\n(7,1)\n(7,2)\n\n\nEnfant O\n(5,-1)\n(5,-2)\n\n\nFeuille X\n(3,-1)\n(3,0)\n\n\n\n\nChaque nœud mémorisé sur ce chemin visité reçoit une visite supplémentaire. Lors d’une victoire de O, le retour terminal vaut -1 du point de vue de X : les nœuds où X doit jouer ajoutent -1 à W, tandis que le nœud où O doit jouer ajoute +1. Lors d’une partie nulle, chaque nœud ajoute 0 à W ; les nombres de visites augmentent tout de même. La colonne des parties nulles constitue une autre possibilité à partir des valeurs initiales, et non une mise à jour supplémentaire après la victoire de O.\nLes états intermédiaires de la simulation au-delà de ce chemin mémorisé restent temporaires ; ils ne sont pas tous insérés comme nœuds de l’arbre."
+  },
+  {
+    "objectID": "lectures/24/slides.html#référence-du-cadre-de-jeu",
+    "href": "lectures/24/slides.html#référence-du-cadre-de-jeu",
+    "title": "Recherche arborescente de Monte-Carlo : implémentation et expériences",
+    "section": "Référence du cadre de jeu",
+    "text": "Référence du cadre de jeu\nLes règles du jeu, les solveurs et le gestionnaire de parties sont les mêmes que dans la présentation 22.\n\n\nImportations utilisées dans ce carnet autonome\nimport math\nimport random\nfrom base64 import b64encode\nfrom functools import lru_cache\nfrom time import perf_counter\n\nimport numpy as np\nimport pandas as pd\nimport matplotlib.pyplot as plt\nfrom graphviz import Digraph\nfrom IPython.display import HTML, display\n\n\n\n\nGame, TicTacToe, solveurs, GameRunner et minimax exact\nclass Game:\n\n    \"\"\"\n    Interface abstraite pour un jeu déterministe à deux joueurs,\n    à somme nulle et à tours alternés.\n\n    Conventions (utilisées par le tic-tac-toe et les solveurs ci-dessous) :\n    - Les joueurs sont identifiés par les chaînes \"X\" et \"O\".\n    - evaluate(state) renvoie :\n        &gt; 0  si la position est favorable à \"X\"\n        &lt; 0  si la position est favorable à \"O\"\n        == 0 pour une partie nulle ou une position non terminale égale\n    \"\"\"\n\n    def initial_state(self):\n\n        \"\"\"Renvoyer un objet représentant la position initiale du jeu.\"\"\"\n\n        raise NotImplementedError\n\n    def get_valid_moves(self, state):\n\n        \"\"\"\n        Pour un état donné, renvoyer un itérable de coups légaux.\n        Le type de 'move' dépend du jeu (p. ex., (ligne, colonne)).\n        \"\"\"\n\n        raise NotImplementedError\n\n    def make_move(self, state, move, player):\n\n        \"\"\"\n        Renvoyer l’état successeur obtenu en appliquant 'move' pour 'player'\n        à 'state'. L’état original ne doit pas être modifié sur place.\n        \"\"\"\n\n        raise NotImplementedError\n\n    def get_opponent(self, player):\n\n        \"\"\"Renvoyer l’adversaire de 'player'.\"\"\"\n\n        raise NotImplementedError\n\n    def is_terminal(self, state):\n\n        \"\"\"\n        Renvoyer True si 'state' est terminal (victoire, défaite ou nulle),\n        False sinon.\n        \"\"\"\n\n        raise NotImplementedError\n\n    def evaluate(self, state):\n\n        \"\"\"\n        Renvoyer une évaluation scalaire de 'state' :\n            +1 si X gagne, -1 si O gagne, 0 sinon (pour le tic-tac-toe).\n        D’autres jeux peuvent généraliser ce choix; ici, il reste simple.\n        \"\"\"\n\n        raise NotImplementedError\n\n    def display(self, state):\n\n        \"\"\"Afficher une représentation lisible de 'state' (pour le débogage).\"\"\"\n\n        raise NotImplementedError\n\n\nclass TicTacToe(Game):\n\n    \"\"\"\n    Tic-tac-toe classique 3x3 utilisant un tableau NumPy de chaînes.\n    Les cases vides sont représentées par \" \".\n    Le joueur \"X\" est le joueur maximisant.\n    \"\"\"\n\n    def __init__(self):\n        self.size = 3\n\n    def initial_state(self):\n\n        \"\"\"Renvoyer un plateau 3x3 vide.\"\"\"\n\n        return np.full((self.size, self.size), \" \")\n\n    def get_valid_moves(self, state):\n\n        \"\"\"Toutes les paires (i, j) dont la case du plateau est vide.\"\"\"\n\n        return [\n            (i, j)\n            for i in range(self.size)\n            for j in range(self.size)\n            if state[i, j] == \" \"\n        ]\n\n    def make_move(self, state, move, player):\n\n        \"\"\"\n        Renvoyer un nouveau plateau avec 'player' à 'move' (ligne, colonne).\n        L’état original n’est pas modifié.\n        \"\"\"\n\n        new_state = state.copy()\n        new_state[move] = player\n        return new_state\n\n    def get_opponent(self, player):\n\n        \"\"\"Échanger les étiquettes des joueurs entre 'X' et 'O'.\"\"\"\n\n        return \"O\" if player == \"X\" else \"X\"\n\n    def is_terminal(self, state):\n\n        \"\"\"\n        Un état est terminal si :\n        - Un joueur a trois symboles alignés (evaluate != 0), ou\n        - Il ne reste aucune case vide (partie nulle).\n        \"\"\"\n\n        if self.evaluate(state) != 0:\n            return True\n        return \" \" not in state\n\n    def evaluate(self, state):\n\n        \"\"\"\n        Renvoyer +1 si X a trois symboles alignés, -1 si O en a trois,\n        et 0 sinon (y compris les états non terminaux et les parties nulles).\n\n        Aux états terminaux, l’évaluation est celle de la théorie des jeux;\n        pour les positions non terminales, nous renvoyons simplement 0.\n        \"\"\"\n\n        lines = []\n\n        # Lignes et colonnes\n        for i in range(self.size):\n            lines.append(state[i, :])   # ligne i\n            lines.append(state[:, i])   # colonne i\n\n        # Diagonales principales\n        lines.append(np.diag(state))\n        lines.append(np.diag(np.fliplr(state)))\n\n        # Vérifier si une ligne est gagnante\n        for line in lines:\n            if np.all(line == \"X\"):\n                return 1\n            if np.all(line == \"O\"):\n                return -1\n        return 0\n\n    def display(self, state):\n\n        \"\"\"\n        Visualiser un plateau de tic-tac-toe avec matplotlib.\n\n        Paramètres\n        ----------\n        state : np.ndarray de forme (size, size)\n            Plateau contenant ' ', 'X' ou 'O'.\n        \"\"\"\n\n        size = self.size\n\n        fig, ax = plt.subplots()\n        ax.set_aspect('equal')\n        ax.set_xlim(0, size)\n        ax.set_ylim(0, size)\n\n        # Tracer les lignes de la grille\n        for i in range(1, size):\n            ax.axhline(i, color='black')\n            ax.axvline(i, color='black')\n\n        # Masquer complètement les axes\n        ax.axis('off')\n\n        # Dessiner les symboles X et O\n        for i in range(size):\n            for j in range(size):\n                cx = j + 0.5\n                cy = size - i - 0.5     # inverser y pour orienter les lignes correctement\n\n                symbol = state[i, j]\n\n                if symbol == \"X\":\n                    ax.plot(cx, cy, marker='x',\n                            markersize=40 * (3/size),\n                            color='blue',\n                            markeredgewidth=3)\n                elif symbol == \"O\":\n                    circle = plt.Circle((cx, cy),\n                                        radius=0.30 * (3/size),\n                                        fill=False,\n                                        color='red',\n                                        linewidth=3)\n                    ax.add_patch(circle)\n\n        plt.show()\n\n\nclass Solver:\n\n    \"\"\"\n    Classe de base des solveurs (Random, Minimax, AlphaBeta, MCTS, etc.).\n\n    Les solveurs doivent implémenter :\n        - select_move(game, state, player)\n\n    Ils peuvent aussi implémenter :\n        - reset()           : appelée au début de chaque partie\n        - opponent_played() : utilisée par les solveurs persistants (MCTS)\n\n    Notes\n    -----\n    - Un solveur peut conserver une analyse entre les coups d’une partie.\n    - GameRunner appelle reset() avant chaque partie.\n    - La réinitialisation efface l’état propre à une partie. Une analyse\n      exacte réutilisable et l’état du générateur aléatoire peuvent être\n      conservés lorsque ce choix est intentionnel et valide.\n    \"\"\"\n\n    def select_move(self, game, state, player):\n\n        \"\"\"\n        Doit être implémentée par les sous-classes.\n        Renvoie un coup légal pour le joueur donné.\n        \"\"\"\n\n        raise NotImplementedError\n\n    def get_name(self):\n\n        \"\"\"\n        Renvoyer le nom du solveur pour les rapports, journaux ou tournois.\n\n        Par défaut, le nom de la classe est renvoyé. Un solveur peut le\n        redéfinir pour inclure des paramètres (p. ex., \"MCTS(num_simulations=500)\").\n        \"\"\"\n        \n        return self.__class__.__name__\n\n    def opponent_played(self, move):\n        \"\"\"\n        Facultative. Appelée après un coup de l’adversaire.\n        Utile pour les solveurs avec état comme MCTS.\n        Les solveurs sans état peuvent l’ignorer.\n        \"\"\"\n        pass\n\n    def reset(self):\n\n        \"\"\"\n        Appelée par GameRunner au début de chaque partie.\n        Redéfinir pour effacer l’état propre à la partie, comme les compteurs\n        de recherche ou l’arbre de cette partie. Ne conserver une analyse\n        réutilisable ou le flux aléatoire que si le solveur le prévoit.\n        \"\"\"\n\n        pass\n\n\nclass RandomSolver(Solver):\n\n    \"\"\"\n    Un solveur de référence simple :\n    - À chaque tour, choisit uniformément au hasard parmi les coups légaux.\n    - N’apprend aucune stratégie; son flux aléatoire continue entre les parties.\n    \"\"\"\n\n    def __init__(self, seed=None):\n        self.rng = random.Random(seed)\n\n    def select_move(self, game, state, player):\n\n        \"\"\"Renvoyer un coup légal aléatoire pour le joueur actif.\"\"\"\n\n        moves = game.get_valid_moves(state)\n\n        return self.rng.choice(moves)\n\n    def opponent_played(self, move):\n\n        \"\"\"Le solveur aléatoire n’a aucun état interne à mettre à jour.\"\"\"\n\n        pass\n\n\nclass GameRunner:\n\n    \"\"\"\n    Outil pour jouer une partie entre deux solveurs sur un Game donné.\n\n    Cette classe est volontairement simple : elle alterne les coups de \"X\"\n    et de \"O\" jusqu’à atteindre un état terminal.\n    \"\"\"\n\n    def __init__(self, game, verbose=False):\n        self.game = game\n        self.verbose = verbose\n        self.final_state = None\n\n    def play_game(self, solver_X, solver_O):\n\n        \"\"\"\n        Jouer une partie complète :\n        - solver_X contrôle le joueur \"X\"\n        - solver_O contrôle le joueur \"O\"\n\n        Retour\n        ------\n        result : int\n            +1 si X gagne, -1 si O gagne, 0 pour une partie nulle.\n        \"\"\"\n\n        solver_X.reset()\n        solver_O.reset()\n        state = self.game.initial_state()\n        player = \"X\"\n        solvers = {\"X\": solver_X, \"O\": solver_O}\n\n        # Jouer jusqu’à une position terminale\n        while not self.game.is_terminal(state):\n            # Le joueur actif choisit un coup\n            move = solvers[player].select_move(self.game, state, player)\n\n            # Appliquer le coup\n            state = self.game.make_move(state, move, player)\n\n            if self.verbose:\n                self.game.display(state)\n\n            # Prévenir l’adversaire (pour les solveurs persistants comme MCTS)\n            opp = self.game.get_opponent(player)\n            solvers[opp].opponent_played(move)\n\n            # Changer de joueur actif\n            player = opp\n\n        if self.verbose:\n            print(self.game.evaluate(state), \"\\n\")\n\n        # make_move crée de nouveaux états : on peut conserver cet état final.\n        self.final_state = state\n        # Évaluation finale du point de vue de X\n        return self.game.evaluate(state)\n\n\ndef evaluate_solvers(game, solver_X, solver_O, num_games, verbose=False):\n\n    \"\"\"\n    Évaluer deux solveurs l’un contre l’autre sur un jeu donné.\n\n    Paramètres\n    ----------\n    game      : Game\n        Une instance de Game (p. ex., TicTacToe).\n    solver_X  : Solver\n        Solveur contrôlant le joueur \"X\" (le joueur maximisant).\n    solver_O  : Solver\n        Solveur contrôlant le joueur \"O\" (le joueur minimisant).\n    num_games : int\n        Nombre de parties à jouer avec ces rôles fixes.\n\n    Notes\n    -----\n    - Les mêmes instances de solveurs sont réutilisées entre les parties.\n      GameRunner appelle reset() au début de chaque partie. Chaque solveur\n      décide quel état propre à la partie effacer et quelle analyse réutiliser.\n    - RandomSolver conserve son flux aléatoire : les parties successives ne\n      recommencent donc pas la même partie issue de la germe initial.\n    - Les résultats sont interprétés du point de vue de X :\n        +1 -&gt; X gagne\n        -1 -&gt; O gagne\n         0 -&gt; partie nulle\n    \"\"\"\n\n    runner = GameRunner(game)\n\n    # Agréger les statistiques de toutes les parties\n    results = {\n        \"X_wins\": 0,\n        \"O_wins\": 0,\n        \"draws\": 0,\n    }\n\n    for i in range(num_games):\n        # Jouer une partie avec solver_X en \"X\" et solver_O en \"O\"\n        outcome = runner.play_game(solver_X, solver_O)\n\n        # Mettre à jour les compteurs selon le résultat (+1, -1 ou 0)\n        if outcome == 1:\n            results[\"X_wins\"] += 1\n            if verbose:\n                print(f\"Partie {i + 1} : X gagne\") \n        elif outcome == -1:\n            results[\"O_wins\"] += 1\n            if verbose:\n                print(f\"Partie {i + 1} : O gagne\") \n        else:\n            results[\"draws\"] += 1\n            if verbose:\n                print(f\"Partie {i + 1} : partie nulle\")\n\n    # Afficher le bilan final\n    if verbose:\n        print(f\"\\nAprès {num_games} parties :\")\n        print(f\"  Victoires de X ({solver_X.get_name()}) : {results['X_wins']}\")\n        print(f\"  Victoires de O ({solver_O.get_name()}) : {results['O_wins']}\")\n        print(f\"  Parties nulles : {results['draws']}\")\n\n    return results\n\n\ndef canonical(state):\n    \"\"\"Rendre le plateau hachable, sans fusionner rotations et réflexions.\"\"\"\n    return tuple(map(tuple, state))\n\n\nclass MinimaxSolver(Solver):\n    \"\"\"Minimax complet du tic-tac-toe : valeurs exactes en cache, règles fixes.\"\"\"\n\n    def __init__(self):\n        self.game = None\n\n    def clear_cache(self):\n        \"\"\"Vider le cache si les règles ou l’évaluation changent sur place.\"\"\"\n        self._minimax.cache_clear()\n\n    def select_move(self, game, state, player):\n        \"\"\"Choisir un coup optimal; X maximise et O minimise.\"\"\"\n        if self.game is not game:\n            self.clear_cache()\n            self.game = game\n        _, move = self._minimax(canonical(state), player, player == \"X\")\n        return move\n\n    @lru_cache(maxsize=None)\n    def _minimax(self, state_key, player, maximizing):\n        state = np.array(state_key)\n        if self.game.is_terminal(state):\n            return self.game.evaluate(state), None\n\n        best_value = -math.inf if maximizing else math.inf\n        best_move = None\n        for move in self.game.get_valid_moves(state):\n            next_state = self.game.make_move(state, move, player)\n            value, _ = self._minimax(\n                canonical(next_state),\n                self.game.get_opponent(player),\n                not maximizing,\n            )\n            improves = value &gt; best_value if maximizing else value &lt; best_value\n            if improves:\n                best_value, best_move = value, move\n        return best_value, best_move\n\n\n\nCes définitions sont nécessaires pour exécuter ce carnet. Elles sont reprises ici comme référence dans des blocs repliés ; la présentation se poursuit avec l’implémentation de MCTS.\nLes figures d’arbres nécessitent le paquet Python graphviz et l’exécutable dot de Graphviz dans votre PATH. Consulter les instructions d’installation de Graphviz pour exécuter ce carnet dans votre propre environnement.\nGameRunner appelle la méthode reset() des deux solveurs au début de chaque partie. Remettre à zéro les compteurs propres à la partie ne signifie pas réinitialiser le germe du générateur aléatoire ni effacer tous les résultats valides en cache. Chaque solveur effectue la réinitialisation adaptée à son propre état.\nL’état complet comprend le joueur qui doit jouer. Au tic-tac-toe, on peut déduire le tour à partir du nombre de marques dans une position légale, mais le préciser explicitement clarifie l’interface de recherche. canonical transforme la grille en un tuple de tuples ; les grilles obtenues par rotation ou réflexion ne sont pas fusionnées."
+  },
+  {
+    "objectID": "lectures/24/slides.html#classic-mcts",
+    "href": "lectures/24/slides.html#classic-mcts",
+    "title": "Recherche arborescente de Monte-Carlo : implémentation et expériences",
+    "section": "MCTSClassicSolver",
+    "text": "MCTSClassicSolver\n\n\nLe solveur MCTS complet à base de nœuds\nclass MCTSClassicSolver(Solver):\n    \"\"\"Construire un nouvel arbre de nœuds à chaque décision dans un jeu fini.\n\n    Node.W est un total du point de vue du joueur qui doit jouer à ce nœud.\n    Les simulations renvoient l’utilité de X, comme dans le cadre de jeu.\n    \"\"\"\n\n    class Node:\n        def __init__(self, state, player, parent=None, moves=None):\n            self.state = state\n            self.player = player\n            self.parent = parent\n            self.children = {}\n            self.untried_moves = list(moves) if moves is not None else []\n            self.N = 0\n            self.W = 0.0\n\n    def __init__(\n        self, num_simulations=500, exploration_c=math.sqrt(2), seed=None\n    ):\n        if num_simulations &lt; 1:\n            raise ValueError(\"Utiliser au moins une simulation par décision.\")\n        self.num_simulations = num_simulations\n        self.exploration_c = exploration_c\n        self.rng = random.Random(seed)\n        self.game = None\n        MCTSClassicSolver.reset(self)\n\n    def reset(self):\n        \"\"\"Effacer les compteurs propres à la partie sans relancer le flux aléatoire.\"\"\"\n        self.root = None\n        self._tree_size = 0\n        self.game_simulations = 0\n        self.game_nodes = 0\n        self.game_edges = 0\n        self.game_rollout_moves = 0\n        self.game_decisions = 0\n        self.game_first_retained_visits = None\n        self._start_decision()\n\n    def _start_decision(self):\n        self.decision_simulations = 0\n        self.decision_nodes = 0\n        self.decision_edges = 0\n        self.decision_rollout_moves = 0\n        self.retained_root_visits = 0\n\n    def _finish_decision(self):\n        if self.game_first_retained_visits is None:\n            self.game_first_retained_visits = self.retained_root_visits\n        self.game_simulations += self.decision_simulations\n        self.game_nodes += self.decision_nodes\n        self.game_edges += self.decision_edges\n        self.game_rollout_moves += self.decision_rollout_moves\n        self.game_decisions += 1\n\n    @property\n    def root_visits(self):\n        return self.root.N if self.root is not None else 0\n\n    @property\n    def tree_size(self):\n        return self._tree_size\n\n    def get_name(self):\n        return f\"MCTS sans réutilisation ({self.num_simulations})\"\n\n    def select_move(self, game, state, player):\n        \"\"\"Renvoyer un coup sans modifier la grille fournie.\"\"\"\n        self.game = game\n        self._start_decision()\n        self.root = self.Node(\n            state.copy(), player, moves=game.get_valid_moves(state)\n        )\n        self._tree_size = 1\n        self.decision_nodes = 1  # La nouvelle racine est un nœud explicite.\n        if game.is_terminal(state):\n            self._finish_decision()\n            return None\n\n        for _ in range(self.num_simulations):\n            self._run_simulation()\n        self._finish_decision()\n\n        # Les visites déterminent le choix ; la moyenne du parent départage les égalités.\n        best_move, best_key = None, (-1, -math.inf)\n        for move, child in self.root.children.items():\n            key = (child.N, -child.W / child.N)\n            if key &gt; best_key:\n                best_move, best_key = move, key\n        return best_move\n\n    def _run_simulation(self):\n        node = self.root\n        while True:\n            if self.game.is_terminal(node.state):\n                outcome = self.game.evaluate(node.state)\n                break\n            if node.untried_moves:\n                move = self.rng.choice(node.untried_moves)\n                node.untried_moves.remove(move)\n                state = self.game.make_move(node.state, move, node.player)\n                player = self.game.get_opponent(node.player)\n                child = self.Node(\n                    state, player, node,\n                    self.game.get_valid_moves(state),\n                )\n                node.children[move] = child\n                self.decision_nodes += 1\n                self.decision_edges += 1\n                self._tree_size += 1\n                node = child\n                outcome = self._rollout(node.state, node.player)\n                break\n            node = self._select_child(node)\n\n        self._backpropagate(node, outcome)\n        self.decision_simulations += 1\n\n    def _select_child(self, node):\n        best_child, best_score = None, -math.inf\n        for child in node.children.values():\n            if child.N == 0:\n                score = math.inf\n            else:\n                # L’enfant adopte le point de vue du joueur adverse.\n                mean = -child.W / child.N\n                bonus = self.exploration_c * math.sqrt(\n                    math.log(node.N) / child.N\n                )\n                score = mean + bonus\n            if score &gt; best_score:\n                best_child, best_score = child, score\n        return best_child\n\n    def _rollout(self, state, player_to_move):\n        \"\"\"Échantillonner une continuation aléatoire ; renvoyer le résultat pour X.\"\"\"\n        state = state.copy()\n        player = player_to_move\n        while not self.game.is_terminal(state):\n            move = self.rng.choice(self.game.get_valid_moves(state))\n            state = self.game.make_move(state, move, player)\n            player = self.game.get_opponent(player)\n            self.decision_rollout_moves += 1\n        return self.game.evaluate(state)\n\n    def _backpropagate(self, node, outcome):\n        while node is not None:\n            reward = outcome if node.player == \"X\" else -outcome\n            node.N += 1\n            node.W += reward\n            node = node.parent"
+  },
+  {
+    "objectID": "lectures/24/slides.html#node",
+    "href": "lectures/24/slides.html#node",
+    "title": "Recherche arborescente de Monte-Carlo : implémentation et expériences",
+    "section": "Node",
+    "text": "Node\nclass MCTSClassicSolver(Solver):\n    \n    class Node:\n\n        def __init__(self, state, player, parent=None, moves=None):\n            self.state = state            # position sur la grille (tableau NumPy)\n            self.player = player          # joueur qui doit jouer dans cet état\n            self.parent = parent          # Node parent (None pour la racine)\n            self.children = {}            # coup -&gt; Node enfant\n            self.untried_moves = list(moves) if moves is not None else []\n            self.N = 0                    # nombre de visites\n            self.W = 0.0                  # récompense totale (du point de vue de ce joueur)\n\n\nMCTSClassicSolver est un Solver.\nIl utilise Node pour construire explicitement son arbre de recherche."
+  },
+  {
+    "objectID": "lectures/24/slides.html#init__",
+    "href": "lectures/24/slides.html#init__",
+    "title": "Recherche arborescente de Monte-Carlo : implémentation et expériences",
+    "section": "__init__",
+    "text": "__init__\n    def __init__(self, num_simulations=500, exploration_c=math.sqrt(2), seed=None):\n\n        self.num_simulations = num_simulations\n        self.exploration_c = exploration_c\n        self.rng = random.Random(seed)\n\n        self.game = None\n        self.root = None"
+  },
+  {
+    "objectID": "lectures/24/slides.html#interface-publique-de-solver",
+    "href": "lectures/24/slides.html#interface-publique-de-solver",
+    "title": "Recherche arborescente de Monte-Carlo : implémentation et expériences",
+    "section": "Interface publique de Solver",
+    "text": "Interface publique de Solver\n    def select_move(self, game, state, player):\n\n        self.game = game\n        self.root = None  # construire un nouvel arbre à chaque appel\n\n        # Créer le nœud racine de la position courante.\n        root_state = state.copy()\n        root_moves = self.game.get_valid_moves(root_state)\n        self.root = self.Node(root_state, player, parent=None, moves=root_moves)\n\n        # Exécuter plusieurs simulations à partir de la racine.\n        for _ in range(self.num_simulations):\n            self._run_simulation()\n\n        best_move, best_key = None, (-1, -math.inf)\n        for move, child in self.root.children.items():\n            key = (child.N, -child.W / child.N)\n            if key &gt; best_key:\n                best_move, best_key = move, key\n\n        return best_move"
+  },
+  {
+    "objectID": "lectures/24/slides.html#interface-publique-de-solver-1",
+    "href": "lectures/24/slides.html#interface-publique-de-solver-1",
+    "title": "Recherche arborescente de Monte-Carlo : implémentation et expériences",
+    "section": "Interface publique de Solver",
+    "text": "Interface publique de Solver\n    def opponent_played(self, move):\n        pass\n\nopponent_played(move) est une méthode de notification facultative. Après avoir appliqué un coup à l’état du jeu, GameRunner appelle cette méthode sur le solveur de l’autre joueur. Celui-ci peut ainsi mettre à jour ses informations internes avant son prochain tour.\nSon utilité dépend de la conception du solveur plutôt que d’un type particulier de jeu. Par exemple, un solveur MCTS qui conserve un sous-arbre de recherche peut déplacer sa racine après son propre coup, puis la déplacer à nouveau vers l’enfant correspondant au coup de l’adversaire. Le sous-arbre conservé et ses statistiques peuvent alors être réutilisés.\nNotre solveur MCTS classique construit un nouvel arbre à chaque décision ; cette méthode peut donc rester vide. Notre solveur persistant la laisse également vide : select_move reçoit la position courante complète et retrouve directement les statistiques conservées correspondantes. Cette méthode reste disponible pour les implémentations qui suivent plutôt les changements au fil des coups."
+  },
+  {
+    "objectID": "lectures/24/slides.html#run_simulation",
+    "href": "lectures/24/slides.html#run_simulation",
+    "title": "Recherche arborescente de Monte-Carlo : implémentation et expériences",
+    "section": "_run_simulation",
+    "text": "_run_simulation\n    def _run_simulation(self):\n\n        node = self.root\n\n        # 1. SÉLECTION : descendre tant que le nœud est entièrement développé et non terminal.\n        while True:\n\n            if self.game.is_terminal(node.state):\n                # Position terminale : évaluer immédiatement.\n                outcome = self.game.evaluate(node.state)  # du point de vue de X\n                self._backpropagate(node, outcome)\n                return\n\n            if node.untried_moves:\n\n                # 2. EXPANSION : choisir un coup non essayé et créer un nœud enfant.\n                move = self.rng.choice(node.untried_moves)\n                node.untried_moves.remove(move)\n\n                next_state = self.game.make_move(node.state, move, node.player)\n                next_player = self.game.get_opponent(node.player)\n                next_moves = self.game.get_valid_moves(next_state)\n\n                child = self.Node(next_state, next_player, parent=node, moves=next_moves)\n                node.children[move] = child\n\n                # 3. SIMULATION : simuler depuis l’enfant nouvellement créé.\n                outcome = self._rollout(child.state, child.player)\n\n                # 4. RÉTROPROPAGATION : mettre à jour les nœuds du chemin de l’enfant à la racine.\n                self._backpropagate(child, outcome)\n\n                return\n\n            # Nœud entièrement développé et non terminal → choisir un enfant avec UCT.\n            node = self._select_child(node)"
+  },
+  {
+    "objectID": "lectures/24/slides.html#select_child",
+    "href": "lectures/24/slides.html#select_child",
+    "title": "Recherche arborescente de Monte-Carlo : implémentation et expériences",
+    "section": "_select_child",
+    "text": "_select_child\n    def _select_child(self, node):\n\n        parent_visits = node.N\n        best_score = -math.inf\n        best_child = None\n\n        for move, child in node.children.items():\n            if child.N == 0:\n                score = math.inf  # toujours explorer les enfants non visités au moins une fois\n            else:\n                # Récompense moyenne du point de vue de l’enfant.\n                avg_child = child.W / child.N\n\n                # Les joueurs du parent et de l’enfant alternent ; la récompense pour le parent\n                # est l’opposé de celle du point de vue de l’enfant.\n                reward_parent = -avg_child\n\n                exploration = self.exploration_c * math.sqrt(\n                    math.log(parent_visits) / child.N\n                )\n\n                score = reward_parent + exploration\n\n            if score &gt; best_score:\n                best_score = score\n                best_child = child\n\n        return best_child"
+  },
+  {
+    "objectID": "lectures/24/slides.html#rollout",
+    "href": "lectures/24/slides.html#rollout",
+    "title": "Recherche arborescente de Monte-Carlo : implémentation et expériences",
+    "section": "_rollout",
+    "text": "_rollout\n    def _rollout(self, state, player_to_move):\n\n        current_state = state.copy()\n        current_player = player_to_move\n\n        while not self.game.is_terminal(current_state):\n            moves = self.game.get_valid_moves(current_state)\n            move = self.rng.choice(moves)\n            current_state = self.game.make_move(current_state, move, current_player)\n            current_player = self.game.get_opponent(current_player)\n\n        return self.game.evaluate(current_state)"
+  },
+  {
+    "objectID": "lectures/24/slides.html#backpropagate",
+    "href": "lectures/24/slides.html#backpropagate",
+    "title": "Recherche arborescente de Monte-Carlo : implémentation et expériences",
+    "section": "_backpropagate",
+    "text": "_backpropagate\n    def _backpropagate(self, node, outcome):\n\n        current = node\n        while current is not None:\n            if current.player == \"X\":\n                reward = outcome\n            else:\n                reward = -outcome\n\n            current.N += 1\n            current.W += reward\n\n            current = current.parent"
+  },
+  {
+    "objectID": "lectures/24/slides.html#visualize_tree",
+    "href": "lectures/24/slides.html#visualize_tree",
+    "title": "Recherche arborescente de Monte-Carlo : implémentation et expériences",
+    "section": "visualize_tree",
+    "text": "visualize_tree\n\n\n\nCode\nfrom graphviz import Digraph\n\ndef visualize_tree(root, max_depth=3, show_mcts_stats=True, show_edge_labels=True):\n\n    \"\"\"\n    Visualiser avec Graphviz un arbre de jeu enraciné en `root`.\n\n    Hypothèses :\n      - `root` est un Node ayant les attributs :\n          state, player, children: dict[move -&gt; Node], N, W.\n      - Il correspond au Node utilisé dans MCTSClassicSolver.\n\n    Paramètres\n    ----------\n    root : Node\n        Racine du (sous-)arbre à visualiser.\n    max_depth : int\n        Profondeur maximale de la récursion (racine à la profondeur 0).\n    show_mcts_stats : bool\n        Si True, inclure N et V pour chaque nœud (disposition verticale compacte).\n    show_edge_labels : bool\n        Si True, étiqueter les arêtes avec le coup (p. ex., (ligne, colonne)).\n    \"\"\"\n\n    dot = Digraph(format=\"svg\")\n\n    dot.edge_attr.update(\n        fontsize=\"8\",\n        fontname=\"Helvetica\"\n    )\n\n    # Rendre l’arbre compact\n\n    dot.graph_attr.update(\n        rankdir=\"TB\",   # du haut vers le bas\n        nodesep=\"0.15\", # espacement horizontal\n        ranksep=\"0.50\", # espacement vertical\n    )\n    dot.node_attr.update(\n        shape=\"box\",\n        fontsize=\"9\",\n        fontname=\"Helvetica\",\n        margin=\"0.02,0.02\",\n    )\n\n    def add_node(node, node_id, depth):\n        if depth &gt; max_depth:\n            return\n\n        # Construire une étiquette compacte\n        if show_mcts_stats and node.N &gt; 0:\n            V = node.W / node.N\n            # joueur en haut, puis N, puis V (verticalement)\n            label = f\"{node.player}\\\\nN={node.N}\\\\nV={V:.2f}\"\n        else:\n            label = f\"{node.player}\"\n\n        dot.node(node_id, label=label)\n\n        # Parcourir récursivement les enfants\n        if depth == max_depth:\n            return\n\n        for move, child in node.children.items():\n            child_id = f\"{id(child)}\"\n            if show_edge_labels:\n                dot.edge(node_id, child_id, label=str(move))\n            else:\n                dot.edge(node_id, child_id)\n            add_node(child, child_id, depth + 1)\n\n    add_node(root, \"root\", depth=0)\n\n    return dot\n\n\ndef display_tree(dot):\n    \"\"\"Conserver l’arbre vectoriel dans les exports HTML, carnet et PDF.\"\"\"\n    svg = dot.pipe(format=\"svg\")\n    encoded = b64encode(svg).decode(\"ascii\")\n    source = f\"data:image/svg+xml;base64,{encoded}\"\n    display(HTML(\n        f'&lt;a class=\"lightbox\" href=\"{source}\" data-type=\"image\"&gt;'\n        '&lt;img alt=\"Arbre MCTS avec nombres de visites et valeurs des nœuds\" '\n        f'src=\"{source}\" '\n        'style=\"max-width:100%;height:auto;\"/&gt;'\n        '&lt;/a&gt;'\n    ))"
+  },
+  {
+    "objectID": "lectures/24/slides.html#arbre-de-recherche-num_simulations10",
+    "href": "lectures/24/slides.html#arbre-de-recherche-num_simulations10",
+    "title": "Recherche arborescente de Monte-Carlo : implémentation et expériences",
+    "section": "Arbre de recherche (num_simulations=10)",
+    "text": "Arbre de recherche (num_simulations=10)\n\n\nCode\ngame = TicTacToe()\nstate = game.initial_state()\nplayer = \"X\"\n\nsolver = MCTSClassicSolver(num_simulations=10, seed=4)\n\nmove = solver.select_move(game, state, player)\n\ndot = visualize_tree(solver.root, 9, True)\nprint(move)\ndisplay_tree(dot)\n\n\n(1, 0)"
+  },
+  {
+    "objectID": "lectures/24/slides.html#arbre-de-recherche-num_simulations500",
+    "href": "lectures/24/slides.html#arbre-de-recherche-num_simulations500",
+    "title": "Recherche arborescente de Monte-Carlo : implémentation et expériences",
+    "section": "Arbre de recherche (num_simulations=500)",
+    "text": "Arbre de recherche (num_simulations=500)\n\n\nCode\ngame = TicTacToe()\nstate = game.initial_state()\nplayer = \"X\"\n\nsolver = MCTSClassicSolver(num_simulations=500, seed=4)\n\nmove = solver.select_move(game, state, player)\n\ndot = visualize_tree(solver.root, 9, True)\nprint(move)\ndisplay_tree(dot)\n\n\n(1, 1)"
+  },
+  {
+    "objectID": "lectures/24/slides.html#arbre-de-recherche-exploration_cmath.sqrt22",
+    "href": "lectures/24/slides.html#arbre-de-recherche-exploration_cmath.sqrt22",
+    "title": "Recherche arborescente de Monte-Carlo : implémentation et expériences",
+    "section": "Arbre de recherche (exploration_c=math.sqrt(2)/2)",
+    "text": "Arbre de recherche (exploration_c=math.sqrt(2)/2)\n\n\nCode\ngame = TicTacToe()\nstate = game.initial_state()\nplayer = \"X\"\n\nsolver = MCTSClassicSolver(num_simulations=500, exploration_c=math.sqrt(2)/2, seed=4)\n\nmove = solver.select_move(game, state, player)\n\ndot = visualize_tree(solver.root, 9, True)\nprint(move)\ndisplay_tree(dot)\n\n\n(2, 2)\n\n\n\n\n\n\nAvec C=\\sqrt{2}/2\\approx0.707, la prime d’exploration est deux fois plus petite qu’avec la valeur par défaut C=\\sqrt{2}, à nombres de visites égaux. Cela favorise l’exploitation : la recherche tend à se concentrer sur les actions dont les retours estimés sont meilleurs pour le joueur qui choisit l’action, plutôt qu’à répartir les visites aussi uniformément. La prime encourage toujours l’exploration; son influence dépend de l’échelle des retours, ici [-1,1].\nLorsque les estimations issues des simulations sont relativement fiables et que le budget est limité, concentrer les visites permet de consacrer une plus grande partie de ce budget à préciser l’évaluation des actions prometteuses. Si ces estimations sont bruitées, cette même concentration peut donner trop d’influence aux erreurs d’échantillonnage initiales."
+  },
+  {
+    "objectID": "lectures/24/slides.html#arbre-de-recherche-exploration_c1e-09",
+    "href": "lectures/24/slides.html#arbre-de-recherche-exploration_c1e-09",
+    "title": "Recherche arborescente de Monte-Carlo : implémentation et expériences",
+    "section": "Arbre de recherche (exploration_c=1e-09)",
+    "text": "Arbre de recherche (exploration_c=1e-09)\n\n\nCode\ngame = TicTacToe()\nstate = game.initial_state()\nplayer = \"X\"\n\nsolver = MCTSClassicSolver(num_simulations=500, exploration_c=1e-09, seed=4)\n\nmove = solver.select_move(game, state, player)\n\ndot = visualize_tree(solver.root, 9, True)\nprint(move)\ndisplay_tree(dot)\n\n\n(2, 2)\n\n\n\n\n\n\nAvec C=10^{-9}, la prime d’exploration est négligeable lorsque les retours moyens diffèrent : la sélection favorise donc presque entièrement l’exploitation des estimations actuelles. Les actions non essayées sont toujours développées en premier à chaque nœud visité, et la petite prime positive peut encore favoriser les enfants moins visités lorsque les moyennes sont égales. Les premiers résultats aléatoires peuvent ainsi concentrer fortement la recherche avant que les autres possibilités aient été bien évaluées."
+  },
+  {
+    "objectID": "lectures/24/slides.html#arbre-de-recherche-exploration_c1000",
+    "href": "lectures/24/slides.html#arbre-de-recherche-exploration_c1000",
+    "title": "Recherche arborescente de Monte-Carlo : implémentation et expériences",
+    "section": "Arbre de recherche (exploration_c=1000)",
+    "text": "Arbre de recherche (exploration_c=1000)\n\n\nCode\ngame = TicTacToe()\nstate = game.initial_state()\nplayer = \"X\"\n\nsolver = MCTSClassicSolver(num_simulations=500, exploration_c=1000, seed=4)\n\nmove = solver.select_move(game, state, player)\n\ndot = visualize_tree(solver.root, 9, True)\nprint(move)\ndisplay_tree(dot)\n\n\n(2, 2)\n\n\n\n\n\n\nAvec des retours dans [-1,1], C=1000 donne à la prime d’exploration beaucoup plus d’influence qu’aux différences entre les retours estimés. Les visites sont réparties plus uniformément entre les actions disponibles, ce qui produit un arbre plus large et généralement moins profond pour ce budget fixe de 500 simulations. Cela favorise l’exploration, mais laisse moins de place à une étude ciblée des branches les plus prometteuses; une valeur de C plus élevée ne produit pas nécessairement un meilleur coup.\nUn échantillonnage plus large peut être utile lorsque les estimations issues des simulations sont bruitées, mais il consacre aussi des simulations limitées à des actions qui semblent actuellement moins bonnes. Une valeur intermédiaire de C peut offrir un compromis utile pour une position, une politique de simulation, une échelle de retours et un budget de simulations donnés; il faut vérifier ses performances avec plusieurs germes plutôt que les tenir pour acquises."
+  },
+  {
+    "objectID": "lectures/24/slides.html#arbre-de-recherche-num_simulations500-1",
+    "href": "lectures/24/slides.html#arbre-de-recherche-num_simulations500-1",
+    "title": "Recherche arborescente de Monte-Carlo : implémentation et expériences",
+    "section": "Arbre de recherche (num_simulations=500)",
+    "text": "Arbre de recherche (num_simulations=500)\n\n\nCode\ngame = TicTacToe()\nstate = game.initial_state()\nplayer = \"X\"\n\nsolver = MCTSClassicSolver(num_simulations=500, seed=4)\n\nmove = solver.select_move(game, state, player)\n\ndot = visualize_tree(solver.root, 2, True)\nprint(move)\ndisplay_tree(dot)\n\n\n(1, 1)\n\n\n\n\n\n\n\nSeuls deux niveaux de l’arbre sont affichés (profondeur = 2)."
+  },
+  {
+    "objectID": "lectures/24/slides.html#arbre-de-recherche-num_simulations10-1",
+    "href": "lectures/24/slides.html#arbre-de-recherche-num_simulations10-1",
+    "title": "Recherche arborescente de Monte-Carlo : implémentation et expériences",
+    "section": "Arbre de recherche (num_simulations=10)",
+    "text": "Arbre de recherche (num_simulations=10)\n\n\nCode\ngame = TicTacToe()\nstate = game.initial_state()\nplayer = \"X\"\n\nsolver = MCTSClassicSolver(num_simulations=10, seed=4)\nmove = solver.select_move(game, state, player)\ndot = visualize_tree(solver.root, 1, True)\nprint(move)\ndisplay_tree(dot)\n\n\n(1, 0)\n\n\n\n\n\n\n\nSeules les actions issues de la racine actuelle sont candidates au prochain coup réel. Chaque simulation suit l’une de ces actions, explore une continuation possible et remonte le retour le long de son chemin mémorisé. Les choix plus profonds comptent, car ils déterminent les observations recueillies pour la décision à la racine.\nLa profondeur d’affichage détermine les nœuds mémorisés qui sont dessinés; elle ne limite pas MCTS à une recherche d’un seul demi-coup. Toutes les simulations associées à cette décision partent de la même position racine. L’arbre mémorisé plus profond et les continuations temporaires contribuent aux statistiques résumées ici.\nDavantage de simulations apportent des observations supplémentaires pour la recommandation. Dans cette implémentation, une simulation ajoute au plus un nouveau nœud enfant; revisiter un nœud terminal n’en ajoute aucun. La profondeur augmente de façon inégale : ni la taille de l’arbre ni sa profondeur ne doivent donc être décrites comme proportionnelles au nombre de simulations. Une estimation ou une recommandation particulière ne s’améliore pas nécessairement après chaque simulation.\nAu prochain tour réel, MCTS classique commence une nouvelle recherche à partir de la nouvelle position courante. MCTS persistant peut réutiliser les analyses précédentes, mais choisit lui aussi une action issue de sa racine actuelle.\n\n\nSeules la racine et ses enfants immédiats sont affichés (profondeur = 1). Explorer plus loin dans l’arbre fournit des observations pour choisir le prochain coup réel."
+  },
+  {
+    "objectID": "lectures/24/slides.html#arbre-de-recherche-num_simulations50",
+    "href": "lectures/24/slides.html#arbre-de-recherche-num_simulations50",
+    "title": "Recherche arborescente de Monte-Carlo : implémentation et expériences",
+    "section": "Arbre de recherche (num_simulations=50)",
+    "text": "Arbre de recherche (num_simulations=50)\n\n\nCode\ngame = TicTacToe()\nstate = game.initial_state()\nplayer = \"X\"\n\nsolver = MCTSClassicSolver(num_simulations=50, seed=4)\nmove = solver.select_move(game, state, player)\ndot = visualize_tree(solver.root, 1, True)\nprint(move)\ndisplay_tree(dot)\n\n\n(1, 0)"
+  },
+  {
+    "objectID": "lectures/24/slides.html#arbre-de-recherche-num_simulations250",
+    "href": "lectures/24/slides.html#arbre-de-recherche-num_simulations250",
+    "title": "Recherche arborescente de Monte-Carlo : implémentation et expériences",
+    "section": "Arbre de recherche (num_simulations=250)",
+    "text": "Arbre de recherche (num_simulations=250)\n\n\nCode\ngame = TicTacToe()\nstate = game.initial_state()\nplayer = \"X\"\n\nsolver = MCTSClassicSolver(num_simulations=250, seed=4)\nmove = solver.select_move(game, state, player)\ndot = visualize_tree(solver.root, 1, True)\nprint(move)\ndisplay_tree(dot)\n\n\n(1, 1)"
+  },
+  {
+    "objectID": "lectures/24/slides.html#arbre-de-recherche-num_simulations500-2",
+    "href": "lectures/24/slides.html#arbre-de-recherche-num_simulations500-2",
+    "title": "Recherche arborescente de Monte-Carlo : implémentation et expériences",
+    "section": "Arbre de recherche (num_simulations=500)",
+    "text": "Arbre de recherche (num_simulations=500)\n\n\nCode\ngame = TicTacToe()\nstate = game.initial_state()\nplayer = \"X\"\n\nsolver = MCTSClassicSolver(num_simulations=500, seed=4)\nmove = solver.select_move(game, state, player)\ndot = visualize_tree(solver.root, 1, True)\nprint(move)\ndisplay_tree(dot)\n\n\n(1, 1)"
+  },
+  {
+    "objectID": "lectures/24/slides.html#arbre-de-recherche-num_sims1000",
+    "href": "lectures/24/slides.html#arbre-de-recherche-num_sims1000",
+    "title": "Recherche arborescente de Monte-Carlo : implémentation et expériences",
+    "section": "Arbre de recherche (num_sims=1000)",
+    "text": "Arbre de recherche (num_sims=1000)\n\n\nCode\ngame = TicTacToe()\nstate = game.initial_state()\nplayer = \"X\"\n\nsolver = MCTSClassicSolver(num_simulations=1000, seed=4)\nmove = solver.select_move(game, state, player)\ndot = visualize_tree(solver.root, 1, True)\nprint(move)\ndisplay_tree(dot)\n\n\n(1, 1)"
+  },
+  {
+    "objectID": "lectures/24/slides.html#préférence-des-coups-selon-num_simulations",
+    "href": "lectures/24/slides.html#préférence-des-coups-selon-num_simulations",
+    "title": "Recherche arborescente de Monte-Carlo : implémentation et expériences",
+    "section": "Préférence des coups selon num_simulations",
+    "text": "Préférence des coups selon num_simulations\n\n\nCode\ndef mcts_heatmaps(game, solver_class, simulations_list, player=\"X\", seed=0):\n\n    \"\"\"\n    Afficher des cartes thermiques des fréquences de visite des cases\n    pour différents nombres de simulations MCTS.\n\n    Paramètres\n    ----------\n    game : instance de TicTacToe\n    solver_class : classe telle que MCTSClassicSolver\n    simulations_list : liste d'entiers (p. ex. [50, 100, 200, 500, 1000])\n    player : \"X\" ou \"O\"\n    \"\"\"\n\n    initial = game.initial_state()\n\n    num_plots = len(simulations_list)\n    fig, axes = plt.subplots(1, num_plots, figsize=(3 * num_plots, 3))\n\n    if num_plots == 1:\n        axes = [axes]  # uniformiser l'indexation\n\n    for ax, sims in zip(axes, simulations_list):\n\n        # ---------------------------------------------------------\n        # Exécuter MCTS\n        # ---------------------------------------------------------\n\n        solver = solver_class(num_simulations=sims, seed=seed)\n        solver.reset()\n        solver.select_move(game, initial, player)   # construit l'arbre\n        root = solver.root\n\n        # ---------------------------------------------------------\n        # Construire une matrice 3×3 des visites\n        # ---------------------------------------------------------\n\n        visit_matrix = np.zeros((3, 3), dtype=float)\n\n        for move, child in root.children.items():\n            i, j = move\n            visit_matrix[i, j] = child.N\n\n        # ---------------------------------------------------------\n        # Normaliser (éviter la division par zéro)\n        # ---------------------------------------------------------\n\n        vmax = visit_matrix.max()\n        if vmax &gt; 0:\n            heat = visit_matrix / vmax\n        else:\n            heat = visit_matrix\n\n        # ---------------------------------------------------------\n        # Tracer la carte thermique\n        # ---------------------------------------------------------\n\n        im = ax.imshow(heat, cmap=\"viridis\", vmin=0, vmax=1)\n        ax.set_title(f\"{sims} simulations\")\n        ax.set_xticks([])\n        ax.set_yticks([])\n\n    plt.tight_layout()\n    plt.show()\n    plt.close(fig)\n\n\n\n\nCode\ngame = TicTacToe()\n\nmcts_heatmaps(\n    game,\n    solver_class=MCTSClassicSolver,\n    simulations_list=[50, 200, 500, 1000, 5000],\n    player=\"X\",\n)\n\n\n\n\n\n\n\n\n\n\n\nChaque case représente un premier coup possible de X sur le plateau vide. La couleur indique le nombre de visites du nœud enfant correspondant à ce coup : le violet foncé indique relativement peu de visites, tandis que le jaune vif marque le nombre le plus élevé du panneau. Selon notre règle de décision finale fondée d’abord sur les visites, le coup le plus visité est la recommandation actuelle; une égalité du nombre de visites est départagée à l’aide du retour moyen estimé pour X.\nChaque panneau est normalisé indépendamment par son nombre maximal de visites : la valeur affichée est donc n_i/\\max_j n_j. La case la plus claire a ainsi la valeur 1 dans chaque panneau. Les couleurs comparent la répartition relative des visites à l’intérieur d’un panneau, et non les nombres absolus de visites entre différents budgets de simulations.\nUne case plus claire indique une préférence plus marquée selon la règle de recommandation actuelle de cette recherche, plutôt qu’une probabilité de victoire mesurée plus élevée ou une preuve que le coup est optimal. Les visites reflètent à la fois l’exploitation des actions prometteuses et l’exploration des possibilités moins échantillonnées.\n\n\nnum_simulations \\in 50, 200, 500, 1000, 5000."
+  },
+  {
+    "objectID": "lectures/24/slides.html#décomptes-selon-le-premier-coup-de-x",
+    "href": "lectures/24/slides.html#décomptes-selon-le-premier-coup-de-x",
+    "title": "Recherche arborescente de Monte-Carlo : implémentation et expériences",
+    "section": "Décomptes selon le premier coup de X",
+    "text": "Décomptes selon le premier coup de X\n\n\nCode\ndef tally_scores(game):\n    \"\"\"\n    Énumérer toutes les parties complètes de tic-tac-toe depuis la position\n    initiale (à X de jouer) et compter celles qui se terminent par :\n\n        - une victoire de X\n        - une partie nulle\n        - une victoire de O\n\n    Retours\n    -------\n    overall : dict\n        {'X': total_X_wins, 'draw': total_draws, 'O': total_O_wins}\n\n    table : list[list[dict]]\n        Une grille 3×3 de dictionnaires. Pour chaque case (i, j),\n        table[i][j] = {'X': ..., 'draw': ..., 'O': ...}\n        compte les parties où le *premier coup* de X était en (i, j).\n    \"\"\"\n\n    size = game.size  # vaut 3 pour le tic-tac-toe standard\n\n    # Décomptes globaux pour toutes les parties\n    overall = {'X': 0, 'draw': 0, 'O': 0}\n\n    # Décomptes par premier coup dans une grille 3×3\n    table = [\n        [ {'X': 0, 'draw': 0, 'O': 0} for _ in range(size) ]\n        for _ in range(size)\n    ]\n\n    def recurse(state, player, first_move):\n\n        \"\"\"\n        Énumération en profondeur de toutes les parties complètes.\n\n        Paramètres\n        ----------\n        state : position sur le plateau (tableau NumPy)\n        player : 'X' ou 'O' (joueur dont c'est le tour)\n        first_move : None, ou (row, col) du tout premier coup de X\n        \"\"\"\n\n        # Cas de base : état terminal → classer le résultat\n\n        if game.is_terminal(state):\n            v = game.evaluate(state)  # +1 (victoire de X), -1 (victoire de O), 0 (nulle)\n\n            if v &gt; 0:\n                outcome = 'X'\n            elif v &lt; 0:\n                outcome = 'O'\n            else:\n                outcome = 'draw'\n\n            # Mettre à jour le décompte global\n            overall[outcome] += 1\n\n            # Si le premier coup de X est connu, mettre aussi à jour cette case\n            if first_move is not None:\n                i, j = first_move\n                table[i][j][outcome] += 1\n\n            return\n\n        # Cas récursif : développer tous les coups légaux\n        for move in game.get_valid_moves(state):\n            next_state = game.make_move(state, move, player)\n            next_player = game.get_opponent(player)\n\n            # Enregistrer le tout premier coup de X\n            if first_move is None and player == \"X\":\n                fm = move  # devient first_move pour la suite de cette branche\n            else:\n                fm = first_move\n\n            recurse(next_state, next_player, fm)\n\n    # Partir du plateau vide, à X de jouer, sans first_move pour l'instant\n    initial_state = game.initial_state()\n    recurse(initial_state, player=\"X\", first_move=None)\n\n    return overall, table\n\ndef print_tally_table(table):\n\n    \"\"\"\n    Afficher une grille 3×3 des décomptes.\n\n    Chaque case affiche : X:&lt;victoires&gt; N:&lt;nulles&gt; O:&lt;victoires&gt;,\n    en ne comptant que les parties où le premier coup de X\n    a été joué dans cette case.\n    \"\"\"\n\n    size = len(table)\n    for i in range(size):\n        row_cells = []\n        for j in range(size):\n            stats = table[i][j]\n            cell_str = f\"X:{stats['X']} N:{stats['draw']} O:{stats['O']}\"\n            row_cells.append(cell_str)\n        print(\" | \".join(row_cells))\n    print()\n\ndef print_tally_table_percentages(table):\n\n    \"\"\"\n    Afficher une grille 3×3 des décomptes.\n\n    Chaque case affiche : X:&lt;victoires&gt; N:&lt;nulles&gt; O:&lt;victoires&gt;,\n    en ne comptant que les parties où le premier coup de X\n    a été joué dans cette case.\n    \"\"\"\n\n    size = len(table)\n    for i in range(size):\n        row_cells = []\n        for j in range(size):\n            stats = table[i][j]\n            cell_str = f\"X:{stats['X']/255168:.2%} N:{stats['draw']/255168:.2%} O:{stats['O']/255168:.2%}\"\n            row_cells.append(cell_str)\n        print(\" | \".join(row_cells))\n    print()\n\n\ngame = TicTacToe()\n\noverall, table = tally_scores(game)\n\nprint(\"Décompte global :\")\nprint(overall)  # {'X': ..., 'draw': ..., 'O': ...}\n\nprint(\"\\nDécomptes selon le premier coup de X (grille 3×3) :\")\nprint_tally_table(table)\n\nprint(\"\\nDécomptes selon le premier coup de X (grille 3×3), en pourcentages :\")\nprint_tally_table_percentages(table)\n\n\nDécompte global :\n{‘X’: 131184, ‘nulles’: 46080, ‘O’: 77904}\n{‘X’: 51.41%, ‘nulles’: 18.06%, ‘O’: 30.53%}\nDécomptes selon le premier coup de X (grille 3×3, X/nulle/O) :\n\n\n\n14652/5184/7896\n14232/5184/10176\n14652/5184/7896\n\n\n14232/5184/10176\n15648/4608/5616\n14232/5184/10176\n\n\n14652/5184/7896\n14232/5184/10176\n14652/5184/7896\n\n\n\nDécomptes selon le premier coup de X (grille 3×3, X/nulle/O), en pourcentages :\n\n\n\n5.74% / 2.03% / 3.09%\n5.58% / 2.03% / 3.99%\n5.74% / 2.03% / 3.09%\n\n\n5.58% / 2.03% / 3.99%\n6.13% / 1.81% / 2.20%\n5.58% / 2.03% / 3.99%\n\n\n5.74% / 2.03% / 3.09%\n5.58% / 2.03% / 3.99%\n5.74% / 2.03% / 3.09%"
+  },
+  {
+    "objectID": "lectures/24/slides.html#evaluate_solvers_with_plot",
+    "href": "lectures/24/slides.html#evaluate_solvers_with_plot",
+    "title": "Recherche arborescente de Monte-Carlo : implémentation et expériences",
+    "section": "evaluate_solvers_with_plot",
+    "text": "evaluate_solvers_with_plot\n\n\nCode\ndef evaluate_solvers_with_plot(game, solver_X, solver_O, num_games):\n    \"\"\"\n    Jouer 'num_games' parties entre solver_X (X) et solver_O (O),\n    suivre les performances cumulées et tracer les scores moyens cumulés.\n\n    Le score est exprimé du point de vue de X :\n        outcome = +1  si X gagne\n        outcome = -1  si O gagne\n        outcome =  0  pour une partie nulle\n\n    Le score moyen cumulé de O est simplement l'opposé de celui de X\n    (jeu à somme nulle).\n    \"\"\"\n\n    runner = GameRunner(game)\n\n    # Compteurs pour le résumé final\n    results = {\n        \"X_wins\": 0,\n        \"O_wins\": 0,\n        \"draws\": 0,\n    }\n\n    # Pour le graphique : score moyen cumulé selon le numéro de partie\n    avg_scores_X = []\n    avg_scores_O = []\n\n    cumulative_score_X = 0.0\n\n    for i in range(num_games):\n        outcome = runner.play_game(solver_X, solver_O)\n        # Mettre à jour les compteurs de victoires et de parties nulles\n        if outcome == 1:\n            results[\"X_wins\"] += 1\n        elif outcome == -1:\n            results[\"O_wins\"] += 1\n        else:\n            results[\"draws\"] += 1\n\n        # Mettre à jour le score cumulé (du point de vue de X)\n        cumulative_score_X += outcome\n        avg_X = cumulative_score_X / (i + 1)\n        avg_O = -avg_X  # somme nulle\n\n        avg_scores_X.append(avg_X)\n        avg_scores_O.append(avg_O)\n\n    # Tracer les scores moyens cumulés\n    games = range(1, num_games + 1)\n    plt.figure(figsize=(8, 4))\n    plt.plot(games, avg_scores_X, label=f\"X: {solver_X.get_name()}\")\n    plt.plot(games, avg_scores_O, label=f\"O: {solver_O.get_name()}\")\n    plt.axhline(0.0, linestyle=\"--\", linewidth=1)\n    plt.xlabel(\"Numéro de partie\")\n    plt.ylabel(\"Score moyen\")\n    plt.title(\"Score moyen cumulé (point de vue de X)\")\n    plt.legend()\n    plt.tight_layout()\n    plt.show()\n\n    return results, avg_scores_X, avg_scores_O\n\n\n\nLe premier solveur d’une confrontation joue X et commence; le second joue O. Chaque point est le score moyen cumulé sur toutes les parties jouées jusque-là. Une victoire de X contribue +1, une victoire de O −1 et une partie nulle 0. La courbe de O est exactement l’opposée de celle de X : les deux courbes ne sont donc pas des mesures indépendantes.\nUne moyenne proche de zéro peut provenir de parties nulles ou d’un équilibre entre victoires et défaites; les décomptes des résultats distinguent ces cas. Ces séries à germes fixés illustrent le comportement des joueurs. Répéter les expériences avec plusieurs germes et permuter les rôles fournirait une comparaison plus solide. Les solveurs MCTS qui reconstruisent leur arbre n’apprennent pas d’une partie à l’autre simplement parce que leur moyenne cumulée change."
+  },
+  {
+    "objectID": "lectures/24/slides.html#aléatoire-contre-mcts",
+    "href": "lectures/24/slides.html#aléatoire-contre-mcts",
+    "title": "Recherche arborescente de Monte-Carlo : implémentation et expériences",
+    "section": "Aléatoire contre MCTS",
+    "text": "Aléatoire contre MCTS\n\nrand = RandomSolver(seed=0)\nmcts = MCTSClassicSolver(num_simulations=10, seed=1)\n\nresults, avg_X, avg_O = evaluate_solvers_with_plot(game, rand,  mcts, num_games=100)\nresults\n\n\n\n\nMême un très petit budget de recherche peut dépasser le jeu aléatoire. Avec seulement 10 simulations par décision, MCTS gagne la plupart des parties malgré sa position de second joueur. Le joueur aléatoire gagne toutefois encore certaines parties : un échantillonnage limité laisse des erreurs tactiques possibles. C’est une référence de départ encourageante, plutôt qu’une preuve que le joueur à petit budget est proche de l’optimum.\n\n\nnum_simulations=10"
+  },
+  {
+    "objectID": "lectures/24/slides.html#aléatoire-contre-mcts-output",
+    "href": "lectures/24/slides.html#aléatoire-contre-mcts-output",
+    "title": "Recherche arborescente de Monte-Carlo : implémentation et expériences",
+    "section": "Aléatoire contre MCTS",
+    "text": "Aléatoire contre MCTS\n\n\n\n\n\n\n\n\n{'X_wins': 21, 'O_wins': 68, 'draws': 11}"
+  },
+  {
+    "objectID": "lectures/24/slides.html#aléatoire-contre-mcts-1",
+    "href": "lectures/24/slides.html#aléatoire-contre-mcts-1",
+    "title": "Recherche arborescente de Monte-Carlo : implémentation et expériences",
+    "section": "Aléatoire contre MCTS",
+    "text": "Aléatoire contre MCTS\n\nrand = RandomSolver(seed=0)\nmcts = MCTSClassicSolver(num_simulations=100, seed=1)\n\nresults, avg_X, avg_O = evaluate_solvers_with_plot(game, rand,  mcts, num_games=100)\nresults\n\n\n\n\nAugmenter le budget de simulations améliore la fiabilité des décisions contre cet adversaire. Par rapport à l’expérience précédente à 10 simulations, MCTS à 100 simulations gagne davantage de parties et en perd moins tout en jouant encore en second. Ce calcul supplémentaire permet d’étudier davantage les coups possibles; des défaites occasionnelles restent possibles avec ce budget fini.\n\n\nnum_simulations=100"
+  },
+  {
+    "objectID": "lectures/24/slides.html#aléatoire-contre-mcts-1-output",
+    "href": "lectures/24/slides.html#aléatoire-contre-mcts-1-output",
+    "title": "Recherche arborescente de Monte-Carlo : implémentation et expériences",
+    "section": "Aléatoire contre MCTS",
+    "text": "Aléatoire contre MCTS\n\n\n\n\n\n\n\n\n{'X_wins': 2, 'O_wins': 85, 'draws': 13}"
+  },
+  {
+    "objectID": "lectures/24/slides.html#mcts-contre-aléatoire",
+    "href": "lectures/24/slides.html#mcts-contre-aléatoire",
+    "title": "Recherche arborescente de Monte-Carlo : implémentation et expériences",
+    "section": "MCTS contre aléatoire",
+    "text": "MCTS contre aléatoire\n\nmcts = MCTSClassicSolver(num_simulations=10, seed=0)\nrand = RandomSolver(seed=0)\n\nresults, avg_X, avg_O = evaluate_solvers_with_plot(game, mcts, rand, num_games=100)\nresults\n\n\n\n\nJouer en premier peut aider un joueur dont les décisions sont imparfaites. MCTS gagne une plus grande proportion de cette série en tant que X que dans la série précédente à 10 simulations en tant que O. Le rôle et le germe de MCTS changent tous deux entre ces exemples : la comparaison illustre donc la sensibilité au rôle de départ sans en isoler l’effet. Un petit budget de recherche exploite déjà efficacement de nombreuses erreurs d’un adversaire aléatoire.\n\n\nnum_simulations=10"
+  },
+  {
+    "objectID": "lectures/24/slides.html#mcts-contre-aléatoire-output",
+    "href": "lectures/24/slides.html#mcts-contre-aléatoire-output",
+    "title": "Recherche arborescente de Monte-Carlo : implémentation et expériences",
+    "section": "MCTS contre aléatoire",
+    "text": "MCTS contre aléatoire\n\n\n\n\n\n\n\n\n{'X_wins': 89, 'O_wins': 6, 'draws': 5}"
+  },
+  {
+    "objectID": "lectures/24/slides.html#mcts-contre-aléatoire-1",
+    "href": "lectures/24/slides.html#mcts-contre-aléatoire-1",
+    "title": "Recherche arborescente de Monte-Carlo : implémentation et expériences",
+    "section": "MCTS contre aléatoire",
+    "text": "MCTS contre aléatoire\n\nmcts = MCTSClassicSolver(num_simulations=100, seed=0)\nrand = RandomSolver(seed=0)\n\nresults, avg_X, avg_O = evaluate_solvers_with_plot(game, mcts, rand, num_games=100)\nresults\n\n\n\n\nUn adversaire aléatoire devient une référence facile à dépasser lorsque le budget de recherche augmente. Avec 100 simulations et le premier coup, MCTS gagne presque toutes les parties de cette série. Les comparaisons suivantes utilisent Minimax pour vérifier si MCTS peut aussi éviter les erreurs contre un adversaire optimal.\nPour une expérience supplémentaire, fixez le paramètre exploration_c à math.sqrt(2)/2 en conservant le même budget de simulations. Comment le résultat change-t-il?\n\n\nnum_simulations=100"
+  },
+  {
+    "objectID": "lectures/24/slides.html#mcts-contre-aléatoire-1-output",
+    "href": "lectures/24/slides.html#mcts-contre-aléatoire-1-output",
+    "title": "Recherche arborescente de Monte-Carlo : implémentation et expériences",
+    "section": "MCTS contre aléatoire",
+    "text": "MCTS contre aléatoire\n\n\n\n\n\n\n\n\n{'X_wins': 99, 'O_wins': 0, 'draws': 1}"
+  },
+  {
+    "objectID": "lectures/24/slides.html#minimax-contre-mcts",
+    "href": "lectures/24/slides.html#minimax-contre-mcts",
+    "title": "Recherche arborescente de Monte-Carlo : implémentation et expériences",
+    "section": "Minimax contre MCTS",
+    "text": "Minimax contre MCTS\n\nminimax = MinimaxSolver()\nmcts = MCTSClassicSolver(num_simulations=10, seed=2)\n\nresults, avg_X, avg_O = evaluate_solvers_with_plot(game, minimax, mcts, num_games=100)\nresults\n\n\n\n\nRéussir contre le jeu aléatoire n’implique pas une défense fiable contre un adversaire optimal. Avec seulement 10 simulations, MCTS en tant que O perd la plupart des parties contre Minimax. Minimax exploite les erreurs tactiques que des continuations aléatoires peu nombreuses peuvent ne pas révéler. Depuis le plateau vide, Minimax exact ne peut perdre dans aucun des deux rôles; l’objectif de MCTS face à lui est une partie nulle.\n\n\nnum_simulations=10"
+  },
+  {
+    "objectID": "lectures/24/slides.html#minimax-contre-mcts-output",
+    "href": "lectures/24/slides.html#minimax-contre-mcts-output",
+    "title": "Recherche arborescente de Monte-Carlo : implémentation et expériences",
+    "section": "Minimax contre MCTS",
+    "text": "Minimax contre MCTS\n\n\n\n\n\n\n\n\n{'X_wins': 94, 'O_wins': 0, 'draws': 6}"
+  },
+  {
+    "objectID": "lectures/24/slides.html#minimax-contre-mcts-1",
+    "href": "lectures/24/slides.html#minimax-contre-mcts-1",
+    "title": "Recherche arborescente de Monte-Carlo : implémentation et expériences",
+    "section": "Minimax contre MCTS",
+    "text": "Minimax contre MCTS\n\nminimax = MinimaxSolver()\nmcts = MCTSClassicSolver(num_simulations=100, seed=2)\n\nresults, avg_X, avg_O = evaluate_solvers_with_plot(game, minimax, mcts, num_games=100)\nresults\n\n\n\n\nDavantage de simulations améliorent la capacité de MCTS à se défendre contre Minimax. Passer d’un budget de 10 à 100 transforme de nombreuses défaites en parties nulles dans cette série. Une partie nulle est un bon résultat contre un adversaire optimal au tic-tac-toe. L’amélioration vient de la recherche supplémentaire à chaque décision : ce solveur qui reconstruit son arbre ne conserve pas ses analyses entre les parties.\n\n\nnum_simulations=100"
+  },
+  {
+    "objectID": "lectures/24/slides.html#minimax-contre-mcts-1-output",
+    "href": "lectures/24/slides.html#minimax-contre-mcts-1-output",
+    "title": "Recherche arborescente de Monte-Carlo : implémentation et expériences",
+    "section": "Minimax contre MCTS",
+    "text": "Minimax contre MCTS\n\n\n\n\n\n\n\n\n{'X_wins': 49, 'O_wins': 0, 'draws': 51}"
+  },
+  {
+    "objectID": "lectures/24/slides.html#minimax-contre-mcts-2",
+    "href": "lectures/24/slides.html#minimax-contre-mcts-2",
+    "title": "Recherche arborescente de Monte-Carlo : implémentation et expériences",
+    "section": "Minimax contre MCTS",
+    "text": "Minimax contre MCTS\n\nminimax = MinimaxSolver()\nmcts = MCTSClassicSolver(num_simulations=500, seed=2)\n\nresults, avg_X, avg_O = evaluate_solvers_with_plot(game, minimax, mcts, num_games=100)\nresults\n\n\n\n\nAvec un budget plus élevé, MCTS obtient plus souvent la partie nulle associée au jeu optimal. À 500 simulations, la plupart des parties sont nulles, même si Minimax en gagne encore certaines. Cela montre à la fois le bénéfice de la recherche supplémentaire et les erreurs qui subsistent avec un budget fini. Comparez ce résultat à l’expérience à 500 simulations où les rôles sont inversés : jouer en premier ou en second peut modifier la difficulté, pour un joueur approximatif, d’éviter la défaite.\n\n\nnum_simulations=500"
+  },
+  {
+    "objectID": "lectures/24/slides.html#minimax-contre-mcts-2-output",
+    "href": "lectures/24/slides.html#minimax-contre-mcts-2-output",
+    "title": "Recherche arborescente de Monte-Carlo : implémentation et expériences",
+    "section": "Minimax contre MCTS",
+    "text": "Minimax contre MCTS\n\n\n\n\n\n\n\n\n{'X_wins': 13, 'O_wins': 0, 'draws': 87}"
+  },
+  {
+    "objectID": "lectures/24/slides.html#mcts-contre-minimax",
+    "href": "lectures/24/slides.html#mcts-contre-minimax",
+    "title": "Recherche arborescente de Monte-Carlo : implémentation et expériences",
+    "section": "MCTS contre Minimax",
+    "text": "MCTS contre Minimax\n\nmcts = MCTSClassicSolver(num_simulations=10, seed=2)\nminimax = MinimaxSolver()\n\nresults, avg_X, avg_O = evaluate_solvers_with_plot(game, mcts, minimax, num_games=100)\nresults\n\n\n\n\nLe premier coup ne protège pas à lui seul un joueur approximatif contre Minimax. Avec seulement 10 simulations, MCTS en tant que X obtient certaines parties nulles, mais perd encore souvent. Minimax exact en tant que O peut empêcher X de gagner et exploiter ses erreurs. Il faut donc distinguer l’avantage pratique de jouer en premier d’une victoire garantie.\n\n\nnum_simulations=10"
+  },
+  {
+    "objectID": "lectures/24/slides.html#mcts-contre-minimax-output",
+    "href": "lectures/24/slides.html#mcts-contre-minimax-output",
+    "title": "Recherche arborescente de Monte-Carlo : implémentation et expériences",
+    "section": "MCTS contre Minimax",
+    "text": "MCTS contre Minimax\n\n\n\n\n\n\n\n\n{'X_wins': 0, 'O_wins': 55, 'draws': 45}"
+  },
+  {
+    "objectID": "lectures/24/slides.html#mcts-contre-minimax-1",
+    "href": "lectures/24/slides.html#mcts-contre-minimax-1",
+    "title": "Recherche arborescente de Monte-Carlo : implémentation et expériences",
+    "section": "MCTS contre Minimax",
+    "text": "MCTS contre Minimax\n\nmcts = MCTSClassicSolver(num_simulations=100, seed=2)\nminimax = MinimaxSolver()\n\nresults, avg_X, avg_O = evaluate_solvers_with_plot(game, mcts, minimax, num_games=100)\nresults\n\n\n\n\nUn budget de simulations modéré produit des résultats proches de ceux de Minimax dans cette série. Avec 100 simulations en tant que X, MCTS obtient presque toujours une partie nulle et ne perd qu’une seule partie. Sa recherche par échantillonnage trouve maintenant généralement des coups qui préservent la partie nulle. Il s’agit de résultats contre ce joueur Minimax particulier, et non d’un examen de toutes les positions ou continuations adverses possibles.\n\n\nnum_simulations=100"
+  },
+  {
+    "objectID": "lectures/24/slides.html#mcts-contre-minimax-1-output",
+    "href": "lectures/24/slides.html#mcts-contre-minimax-1-output",
+    "title": "Recherche arborescente de Monte-Carlo : implémentation et expériences",
+    "section": "MCTS contre Minimax",
+    "text": "MCTS contre Minimax\n\n\n\n\n\n\n\n\n{'X_wins': 0, 'O_wins': 1, 'draws': 99}"
+  },
+  {
+    "objectID": "lectures/24/slides.html#mcts-contre-minimax-2",
+    "href": "lectures/24/slides.html#mcts-contre-minimax-2",
+    "title": "Recherche arborescente de Monte-Carlo : implémentation et expériences",
+    "section": "MCTS contre Minimax",
+    "text": "MCTS contre Minimax\n\nmcts = MCTSClassicSolver(num_simulations=500, seed=2)\nminimax = MinimaxSolver()\n\nresults, avg_X, avg_O = evaluate_solvers_with_plot(game, mcts, minimax, num_games=100)\nresults\n\n\n\n\nAvec suffisamment de simulations, MCTS peut approcher le jeu de Minimax par échantillonnage. Ici, MCTS à 500 simulations en tant que X obtient 100 parties nulles sur 100 contre Minimax, ce qui correspond au résultat du jeu parfait. Une force semblable n’exige pas de choisir les mêmes coups : plusieurs actions peuvent être aussi bonnes. Cette implémentation qui reconstruit son arbre prend ses décisions en calculant davantage à chaque coup, plutôt qu’en apprenant une politique au fil des parties.\n\n\nnum_simulations=500"
+  },
+  {
+    "objectID": "lectures/24/slides.html#mcts-contre-minimax-2-output",
+    "href": "lectures/24/slides.html#mcts-contre-minimax-2-output",
+    "title": "Recherche arborescente de Monte-Carlo : implémentation et expériences",
+    "section": "MCTS contre Minimax",
+    "text": "MCTS contre Minimax\n\n\n\n\n\n\n\n\n{'X_wins': 0, 'O_wins': 0, 'draws': 100}"
+  },
+  {
+    "objectID": "lectures/24/slides.html#mcts-peu-de-simulations-contre-mcts-peu-de-simulations",
+    "href": "lectures/24/slides.html#mcts-peu-de-simulations-contre-mcts-peu-de-simulations",
+    "title": "Recherche arborescente de Monte-Carlo : implémentation et expériences",
+    "section": "MCTS (peu de simulations) contre MCTS (peu de simulations)",
+    "text": "MCTS (peu de simulations) contre MCTS (peu de simulations)\n\nmcts_a = MCTSClassicSolver(num_simulations=10, seed=3)\nmcts_b = MCTSClassicSolver(num_simulations=10, seed=4)\n\nresults, avg_X, avg_O = evaluate_solvers_with_plot(game, mcts_a, mcts_b, num_games=100)\nresults\n\n\n\nDes algorithmes et des budgets de simulations égaux peuvent tout de même produire un avantage pratique pour le premier joueur. Avec seulement 10 simulations chacun, X gagne sensiblement plus souvent que O dans cette série à germes fixés. Les deux joueurs sont approximatifs et peuvent commettre des erreurs tactiques; avec un jeu parfait, le tic-tac-toe est une partie nulle. L’évolution de la moyenne cumulée résume leurs résultats, pas un apprentissage : les deux joueurs reconstruisent leur arbre à chaque décision."
+  },
+  {
+    "objectID": "lectures/24/slides.html#mcts-peu-de-simulations-contre-mcts-peu-de-simulations-output",
+    "href": "lectures/24/slides.html#mcts-peu-de-simulations-contre-mcts-peu-de-simulations-output",
+    "title": "Recherche arborescente de Monte-Carlo : implémentation et expériences",
+    "section": "MCTS (peu de simulations) contre MCTS (peu de simulations)",
+    "text": "MCTS (peu de simulations) contre MCTS (peu de simulations)\n\n\n\n\n\n\n\n\n{'X_wins': 64, 'O_wins': 23, 'draws': 13}"
+  },
+  {
+    "objectID": "lectures/24/slides.html#mcts-peu-de-simulations-contre-mcts-beaucoup-de-simulations",
+    "href": "lectures/24/slides.html#mcts-peu-de-simulations-contre-mcts-beaucoup-de-simulations",
+    "title": "Recherche arborescente de Monte-Carlo : implémentation et expériences",
+    "section": "MCTS (peu de simulations) contre MCTS (beaucoup de simulations)",
+    "text": "MCTS (peu de simulations) contre MCTS (beaucoup de simulations)\n\nmcts_a = MCTSClassicSolver(num_simulations=10, seed=3)\nmcts_b = MCTSClassicSolver(num_simulations=500, seed=4)\n\nresults, avg_X, avg_O = evaluate_solvers_with_plot(game, mcts_a, mcts_b, num_games=100)\nresults\n\n\n\nUne recherche supplémentaire peut surmonter l’avantage pratique de jouer en premier. X reçoit toujours 10 simulations, tandis que O en reçoit maintenant 500; le second joueur, plus fort, gagne plus souvent et perd rarement. Comparez avec la confrontation précédente à budgets égaux, où X avait l’avantage. Le budget de simulations peut donc compter davantage que le rôle de départ, même si certaines décisions prises avec un budget fini peuvent encore être erronées."
+  },
+  {
+    "objectID": "lectures/24/slides.html#mcts-peu-de-simulations-contre-mcts-beaucoup-de-simulations-output",
+    "href": "lectures/24/slides.html#mcts-peu-de-simulations-contre-mcts-beaucoup-de-simulations-output",
+    "title": "Recherche arborescente de Monte-Carlo : implémentation et expériences",
+    "section": "MCTS (peu de simulations) contre MCTS (beaucoup de simulations)",
+    "text": "MCTS (peu de simulations) contre MCTS (beaucoup de simulations)\n\n\n\n\n\n\n\n\n{'X_wins': 2, 'O_wins': 51, 'draws': 47}"
+  },
+  {
+    "objectID": "lectures/24/slides.html#persistent-search",
+    "href": "lectures/24/slides.html#persistent-search",
+    "title": "Recherche arborescente de Monte-Carlo : implémentation et expériences",
+    "section": "Apprentissage entre les coups et les parties",
+    "text": "Apprentissage entre les coups et les parties\n\n\nMCTS persistant corrigé avec statistiques parent-action\nclass MCTSSolver(MCTSClassicSolver):\n    \"\"\"Réutiliser les statistiques état-action entre les décisions si reuse=True.\n\n    La clé d'un état est (plateau, joueur dont c'est le tour). Une position\n    répétée peut avoir plusieurs parents. Chaque arête parent-action conserve\n    donc ses propres N et W, avec W du point de vue du parent. UCT et la règle\n    de décision finale utilisent ces décomptes d'arêtes, et non le nombre\n    global de visites d'un enfant.\n\n    reuse=False réinitialise la même implémentation avant chaque décision.\n    La réutilisation n'est valide que si les règles et l'évaluation restent fixes.\n    \"\"\"\n\n    def __init__(\n        self, num_simulations=500, exploration_c=math.sqrt(2),\n        seed=None, reuse=True,\n    ):\n        super().__init__(num_simulations, exploration_c, seed)\n        self.reuse = reuse\n        self.tree = {}\n        self.root_key = None\n\n    def reset(self):\n        \"\"\"Commencer une partie en conservant les analyses valides et le flux aléatoire.\"\"\"\n        super().reset()\n        self.root_key = None\n        if not self.reuse:\n            self.clear_cache()\n\n    def clear_cache(self):\n        \"\"\"Effacer les analyses conservées si les règles ou l'évaluation changent.\"\"\"\n        self.tree.clear()\n        self.root_key = None\n\n    @property\n    def root_visits(self):\n        if self.root_key is None:\n            return 0\n        return self.tree[self.root_key][\"N\"]\n\n    @property\n    def tree_size(self):\n        return len(self.tree)\n\n    def get_name(self):\n        mode = \"conservé\" if self.reuse else \"nouveau\"\n        return f\"MCTS-état-{mode}({self.num_simulations})\"\n\n    def select_move(self, game, state, player):\n        \"\"\"Se synchroniser avec le plateau réel, puis ajouter de nouvelles simulations.\"\"\"\n        if game is not self.game or not self.reuse:\n            self.clear_cache()\n        self.game = game\n        self._start_decision()\n        self.root_key = (canonical(state), player)\n        node = self._get_or_create_node(self.root_key)\n        self.retained_root_visits = node[\"N\"]\n        if game.is_terminal(state):\n            self._finish_decision()\n            return None\n\n        for _ in range(self.num_simulations):\n            self._run_simulation()\n        self._finish_decision()\n\n        best_move, best_key = None, (-1, -math.inf)\n        for move, edge in node[\"children\"].items():\n            key = (edge[\"N\"], edge[\"W\"] / edge[\"N\"])\n            if key &gt; best_key:\n                best_move, best_key = move, key\n        return best_move\n\n    def opponent_played(self, move):\n        \"\"\"Le prochain select_move reçoit le plateau réel; aucune supposition nécessaire.\"\"\"\n        pass\n\n    def _get_or_create_node(self, key):\n        if key not in self.tree:\n            board, player = key\n            self.tree[key] = {\n                \"player\": player, \"N\": 0, \"W\": 0.0,\n                \"children\": {},\n                \"untried_moves\": list(\n                    self.game.get_valid_moves(np.array(board))\n                ),\n            }\n            self.decision_nodes += 1\n        return self.tree[key]\n\n    def _run_simulation(self):\n        key = self.root_key\n        nodes, edges = [], []\n        while True:\n            node = self.tree[key]\n            nodes.append(key)\n            state = np.array(key[0])\n            if self.game.is_terminal(state):\n                outcome = self.game.evaluate(state)\n                break\n\n            if node[\"untried_moves\"]:\n                move = self.rng.choice(node[\"untried_moves\"])\n                node[\"untried_moves\"].remove(move)\n                state = self.game.make_move(state, move, node[\"player\"])\n                player = self.game.get_opponent(node[\"player\"])\n                child_key = (canonical(state), player)\n                self._get_or_create_node(child_key)\n                node[\"children\"][move] = {\n                    \"child\": child_key, \"N\": 0, \"W\": 0.0,\n                }\n                self.decision_edges += 1\n                edges.append((key, move))\n                nodes.append(child_key)\n                outcome = self._rollout(state, player)\n                break\n\n            move, edge = self._select_edge(node)\n            edges.append((key, move))\n            key = edge[\"child\"]\n\n        self._backpropagate_graph(nodes, edges, outcome)\n        self.decision_simulations += 1\n\n    def _select_edge(self, node):\n        best_move, best_edge, best_score = None, None, -math.inf\n        for move, edge in node[\"children\"].items():\n            if edge[\"N\"] == 0:\n                score = math.inf\n            else:\n                # Les retours des arêtes sont déjà du point de vue de ce parent.\n                mean = edge[\"W\"] / edge[\"N\"]\n                bonus = self.exploration_c * math.sqrt(\n                    math.log(node[\"N\"]) / edge[\"N\"]\n                )\n                score = mean + bonus\n            if score &gt; best_score:\n                best_move, best_edge, best_score = move, edge, score\n        return best_move, best_edge\n\n    def _backpropagate_graph(self, nodes, edges, outcome):\n        for key in nodes:\n            node = self.tree[key]\n            reward = outcome if node[\"player\"] == \"X\" else -outcome\n            node[\"N\"] += 1\n            node[\"W\"] += reward\n        for key, move in edges:\n            node = self.tree[key]\n            edge = node[\"children\"][move]\n            reward = outcome if node[\"player\"] == \"X\" else -outcome\n            edge[\"N\"] += 1\n            edge[\"W\"] += reward"
+  },
+  {
+    "objectID": "lectures/24/slides.html#même-budget-de-calcul",
+    "href": "lectures/24/slides.html#même-budget-de-calcul",
+    "title": "Recherche arborescente de Monte-Carlo : implémentation et expériences",
+    "section": "Même budget de calcul",
+    "text": "Même budget de calcul\n10 nouvelles simulations par décision pour chaque joueur.\n\nmcts_a = MCTSSolver(num_simulations=10, seed=3)\nmcts_c = MCTSClassicSolver(num_simulations=10, seed=4)\nresults, _, _ = evaluate_solvers_with_plot(game, mcts_a, mcts_c, num_games=100)\nresults\n\n\n\nConserver les statistiques de recherche permet de réutiliser des calculs précédents. Les deux joueurs reçoivent 10 nouvelles simulations par décision, mais X persistant peut les combiner aux visites et aux retours déjà mémorisés pour les positions familières. O reconstruit son arbre à chaque décision. Les observations conservées proviennent de continuations simulées; aucune étape d’entraînement distincte n’utilise le résultat final de la partie jouée.\nLe titre désigne des budgets égaux de nouvelles simulations, et non un temps de calcul ou une quantité totale d’observations égaux. X joue aussi en premier, et les implémentations et les germes diffèrent : cette confrontation illustre donc la réutilisation sans en isoler l’effet."
+  },
+  {
+    "objectID": "lectures/24/slides.html#même-budget-de-calcul-output",
+    "href": "lectures/24/slides.html#même-budget-de-calcul-output",
+    "title": "Recherche arborescente de Monte-Carlo : implémentation et expériences",
+    "section": "Même budget de calcul",
+    "text": "Même budget de calcul\n\n\n\n\n\n\n\n\n{'X_wins': 80, 'O_wins': 14, 'draws': 6}"
+  },
+  {
+    "objectID": "lectures/24/slides.html#apprenant-contre-penseur",
+    "href": "lectures/24/slides.html#apprenant-contre-penseur",
+    "title": "Recherche arborescente de Monte-Carlo : implémentation et expériences",
+    "section": "Apprenant contre penseur",
+    "text": "Apprenant contre penseur\n\na = MCTSSolver(num_simulations=10, seed=3)\nb = MCTSClassicSolver(num_simulations=40, seed=4)\n\nresults, _, _ = evaluate_solvers_with_plot(game, a, b, num_games=375)\nresults\n\n\n\nRéutiliser une recherche précédente peut compenser un plus petit budget de nouvelles simulations. X persistant ajoute 10 simulations par décision, tandis que O, qui reconstruit son arbre, en ajoute 40; X obtient néanmoins de bons résultats dans cette série. Les budgets restent de 10 et 40 tout au long de l’expérience. Le joueur persistant profite des analyses précédentes lorsque des positions reviennent, tandis que l’autre recommence à chaque décision.\nLes courbes sont des moyennes cumulées sur toutes les parties jouées jusque-là. Leur évolution peut être compatible avec un bénéfice de la réutilisation, mais les courbes seules ne mesurent pas l’amélioration de la politique actuelle."
+  },
+  {
+    "objectID": "lectures/24/slides.html#apprenant-contre-penseur-output",
+    "href": "lectures/24/slides.html#apprenant-contre-penseur-output",
+    "title": "Recherche arborescente de Monte-Carlo : implémentation et expériences",
+    "section": "Apprenant contre penseur",
+    "text": "Apprenant contre penseur\n\n\n\n\n\n\n\n\n{'X_wins': 258, 'O_wins': 7, 'draws': 110}"
+  },
+  {
+    "objectID": "lectures/24/slides.html#apprenant-contre-minimax",
+    "href": "lectures/24/slides.html#apprenant-contre-minimax",
+    "title": "Recherche arborescente de Monte-Carlo : implémentation et expériences",
+    "section": "Apprenant contre Minimax",
+    "text": "Apprenant contre Minimax\n\na = MCTSSolver(num_simulations=10, seed=3)\nb = MinimaxSolver()\n\nresults, _, _ = evaluate_solvers_with_plot(game, a, b, num_games=375)\nresults\n\n\n\nUn petit budget par décision peut permettre de bien jouer lorsque des statistiques de recherche utiles sont conservées. Avec 10 nouvelles simulations par coup, X persistant obtient 366 parties nulles sur 375 et perd neuf fois contre Minimax. Le rapprochement de zéro reflète une forte proportion de parties nulles; Minimax exact ne peut pas perdre ici.\nContrairement aux expériences qui reconstruisent l’arbre, ces parties successives partagent des statistiques de simulations conservées. Chacune des expériences de budget suivantes crée un nouveau solveur avec un cache vide : ce sont donc des exécutions distinctes, et non des étapes consécutives d’entraînement."
+  },
+  {
+    "objectID": "lectures/24/slides.html#apprenant-contre-minimax-output",
+    "href": "lectures/24/slides.html#apprenant-contre-minimax-output",
+    "title": "Recherche arborescente de Monte-Carlo : implémentation et expériences",
+    "section": "Apprenant contre Minimax",
+    "text": "Apprenant contre Minimax\n\n\n\n\n\n\n\n\n{'X_wins': 0, 'O_wins': 9, 'draws': 366}"
+  },
+  {
+    "objectID": "lectures/24/slides.html#apprenant-contre-minimax-1",
+    "href": "lectures/24/slides.html#apprenant-contre-minimax-1",
+    "title": "Recherche arborescente de Monte-Carlo : implémentation et expériences",
+    "section": "Apprenant contre Minimax",
+    "text": "Apprenant contre Minimax\n\na = MCTSSolver(num_simulations=20, seed=3)\nb = MinimaxSolver()\n\nresults, _, _ = evaluate_solvers_with_plot(game, a, b, num_games=375)\nresults\n\n\n\nDavantage de nouvelles simulations peuvent réduire les erreurs restantes tout en conservant le bénéfice de la réutilisation. En commençant avec un cache vide et en utilisant 20 simulations par décision, X persistant obtient 374 parties nulles et une défaite dans cette série. Puisque X n’a aucune victoire, la moyenne cumulée se rapproche de zéro à mesure que les parties nulles supplémentaires atténuent l’effet de cette défaite. La variation régulière de la moyenne ne doit pas être interprétée comme une amélioration continue après chaque partie."
+  },
+  {
+    "objectID": "lectures/24/slides.html#apprenant-contre-minimax-1-output",
+    "href": "lectures/24/slides.html#apprenant-contre-minimax-1-output",
+    "title": "Recherche arborescente de Monte-Carlo : implémentation et expériences",
+    "section": "Apprenant contre Minimax",
+    "text": "Apprenant contre Minimax\n\n\n\n\n\n\n\n\n{'X_wins': 0, 'O_wins': 1, 'draws': 374}"
+  },
+  {
+    "objectID": "lectures/24/slides.html#apprenant-contre-minimax-2",
+    "href": "lectures/24/slides.html#apprenant-contre-minimax-2",
+    "title": "Recherche arborescente de Monte-Carlo : implémentation et expériences",
+    "section": "Apprenant contre Minimax",
+    "text": "Apprenant contre Minimax\n\na = MCTSSolver(num_simulations=50, seed=3)\nb = MinimaxSolver()\n\nresults, _, _ = evaluate_solvers_with_plot(game, a, b, num_games=375)\nresults\n\n\n\nLorsque les performances approchent le plafond de la référence, davantage de calcul peut apporter peu d’amélioration visible. Avec 50 nouvelles simulations par décision, cette série a les mêmes résultats finaux que l’expérience à 20 simulations : 374 parties nulles et une défaite. Un budget plus élevé n’améliore pas nécessairement chaque exécution à germe fixé. Les axes verticaux sont ajustés automatiquement : comparez donc les scores numériques et les décomptes des résultats plutôt que de juger les performances uniquement à la hauteur apparente des courbes."
+  },
+  {
+    "objectID": "lectures/24/slides.html#apprenant-contre-minimax-2-output",
+    "href": "lectures/24/slides.html#apprenant-contre-minimax-2-output",
+    "title": "Recherche arborescente de Monte-Carlo : implémentation et expériences",
+    "section": "Apprenant contre Minimax",
+    "text": "Apprenant contre Minimax\n\n\n\n\n\n\n\n\n{'X_wins': 0, 'O_wins': 1, 'draws': 374}"
+  },
+  {
+    "objectID": "lectures/24/slides.html#exploration",
+    "href": "lectures/24/slides.html#exploration",
+    "title": "Recherche arborescente de Monte-Carlo : implémentation et expériences",
+    "section": "Exploration",
+    "text": "Exploration\n\nIncorporer des heuristiques pour détecter lorsqu’un coup gagnant est réalisable en une seule étape.\nFaire varier le nombre d’itérations et la constante C."
+  },
+  {
+    "objectID": "lectures/24/slides.html#recherche-arborescente-de-monte-carlo",
+    "href": "lectures/24/slides.html#recherche-arborescente-de-monte-carlo",
+    "title": "Recherche arborescente de Monte-Carlo : implémentation et expériences",
+    "section": "Recherche arborescente de Monte-Carlo",
+    "text": "Recherche arborescente de Monte-Carlo\nOù nous en sommes : MCTS sans réseau neuronal\n\nNous connaissons déjà :\n\nUn arbre de recherche de positions de tic-tac-toe\nLes nœuds mémorisent :\n\nLe nombre de visites\nLe résultat moyen des parties depuis cette position\n\nMCTS utilise cet arbre pour choisir les coups"
+  },
+  {
+    "objectID": "lectures/24/slides.html#recherche-arborescente-de-monte-carlo-1",
+    "href": "lectures/24/slides.html#recherche-arborescente-de-monte-carlo-1",
+    "title": "Recherche arborescente de Monte-Carlo : implémentation et expériences",
+    "section": "Recherche arborescente de Monte-Carlo",
+    "text": "Recherche arborescente de Monte-Carlo\n\nDans notre code actuel :\n\nSélection : suivre l’arbre (UCT) vers des nœuds prometteurs\nExpansion : ajouter un nouveau nœud enfant\nSimulation : jouer des coups aléatoires jusqu’à la fin de la partie\nRétropropagation : remonter le résultat final dans l’arbre"
+  },
+  {
+    "objectID": "lectures/24/slides.html#recherche-arborescente-de-monte-carlo-2",
+    "href": "lectures/24/slides.html#recherche-arborescente-de-monte-carlo-2",
+    "title": "Recherche arborescente de Monte-Carlo : implémentation et expériences",
+    "section": "Recherche arborescente de Monte-Carlo",
+    "text": "Recherche arborescente de Monte-Carlo\n\nCela fonctionne très bien au tic-tac-toe, mais :\n\nLes simulations aléatoires peuvent être lentes et bruitées dans les jeux plus grands\nLes règles et les utilités terminales sont connues, mais un nouvel arbre estime les valeurs non terminales à partir de simulations."
+  },
+  {
+    "objectID": "lectures/24/slides.html#ajouter-un-réseau-de-politique",
+    "href": "lectures/24/slides.html#ajouter-un-réseau-de-politique",
+    "title": "Recherche arborescente de Monte-Carlo : implémentation et expériences",
+    "section": "Ajouter un réseau de politique",
+    "text": "Ajouter un réseau de politique\nObjectif : donner à MCTS une meilleure idée des coups à explorer en premier.\nNouvelle composante : réseau de politique\n\nEntrée : une position sur le plateau\nSortie : une probabilité pour chaque coup légal\n\n« Dans cette position, le coup A reçoit 40 %, le coup B 30 %, le coup C 10 %, … »"
+  },
+  {
+    "objectID": "lectures/24/slides.html#ajouter-un-réseau-de-politique-1",
+    "href": "lectures/24/slides.html#ajouter-un-réseau-de-politique-1",
+    "title": "Recherche arborescente de Monte-Carlo : implémentation et expériences",
+    "section": "Ajouter un réseau de politique",
+    "text": "Ajouter un réseau de politique\nUtilisation dans MCTS :\n\nÀ un nouveau nœud (lors du développement d’un état) :\n\nAppliquer le réseau de politique au plateau\nMémoriser les probabilités des coups comme probabilités a priori pour ce nœud\n\nPendant la sélection :\n\nMCTS utilise toujours les nombres de visites de l’arbre\nIl utilise aussi les probabilités a priori de la politique pour privilégier les coups qui semblent bons selon le réseau\n\n\n\nCes probabilités des coups légaux sont des probabilités a priori qui expriment les préférences d’action de la politique, et non la probabilité de gagner avec chaque coup. Leur intégration modifie la règle de sélection UCT de base utilisée précédemment, qui ne contient aucune probabilité a priori issue d’un réseau. Les paramètres du réseau entraîné restent fixes pendant une décision de recherche, même si sa sortie dépend de la position fournie."
+  },
+  {
+    "objectID": "lectures/24/slides.html#ajouter-un-réseau-de-valeur",
+    "href": "lectures/24/slides.html#ajouter-un-réseau-de-valeur",
+    "title": "Recherche arborescente de Monte-Carlo : implémentation et expériences",
+    "section": "Ajouter un réseau de valeur",
+    "text": "Ajouter un réseau de valeur\nObjectif : éviter les longues simulations aléatoires et obtenir une estimation directe de la qualité d’une position.\nNouvelle composante : réseau de valeur\n\nEntrée : une position sur le plateau\nSortie : un seul nombre estimant le retour espéré de X :\n\nProche de +1 si X a de fortes chances de gagner\n\nProche de −1 si O a de fortes chances de gagner\n\nProche de 0 pour un retour espéré équilibré\n\n\n\nLa valeur estime le retour terminal espéré du point de vue de X, avec +1 pour une victoire de X, −1 pour une victoire de O et 0 pour une partie nulle. Une partie nulle certaine et un mélange à parts égales de victoires de X et de O ont tous deux un retour espéré de 0. Cette estimation scalaire n’est donc pas une probabilité de partie nulle. Si la partie est déjà terminée, il faut utiliser son résultat terminal connu plutôt qu’une estimation du réseau."
+  },
+  {
+    "objectID": "lectures/24/slides.html#ajouter-un-réseau-de-valeur-1",
+    "href": "lectures/24/slides.html#ajouter-un-réseau-de-valeur-1",
+    "title": "Recherche arborescente de Monte-Carlo : implémentation et expériences",
+    "section": "Ajouter un réseau de valeur",
+    "text": "Ajouter un réseau de valeur\nUtilisation dans MCTS :\n\nÀ un nœud feuille (frontière de l’arbre) :\n\nAu lieu d’effectuer une simulation aléatoire :\n\nAppliquer le réseau de valeur au plateau\nUtiliser sa sortie comme valeur de la feuille\nRétropropager cette valeur dans l’arbre"
+  },
+  {
+    "objectID": "lectures/24/slides.html#alphatictactoe",
+    "href": "lectures/24/slides.html#alphatictactoe",
+    "title": "Recherche arborescente de Monte-Carlo : implémentation et expériences",
+    "section": "AlphaTicTacToe",
+    "text": "AlphaTicTacToe\nEn combinant le tout (« AlphaTicTacToe » à la manière d’AlphaGo) :\n\nMCTS + réseau de politique :\n\nOriente les coups à explorer\n\nMCTS + réseau de valeur :\n\nÉvalue les positions sans continuations aléatoires\n\nAu fil du temps, les deux réseaux peuvent être entraînés à partir de parties exemples (p. ex., en jouant contre eux-mêmes) :\n\nLe réseau de politique apprend les « bons coups »\n\nLe réseau de valeur apprend les « bonnes positions »\n\n\n\nBien maîtriser l’apprentissage par renforcement demande environ un semestre. En pratique, des systèmes comme AlphaGo/AlphaZero combinent la recherche arborescente de Monte-Carlo (MCTS) avec des réseaux neuronaux profonds qui produisent une politique (coups prometteurs) et une valeur (qualité d’une position). Ces réseaux sont entraînés à partir de parties contre eux-mêmes (self-play), en utilisant les résultats des parties comme signal de récompense. Cette boucle, agir, observer les résultats, mettre à jour la politique et la valeur pour mieux faire la prochaine fois, correspond à ce que nous appelons l’apprentissage par renforcement.\nDans les travaux ultérieurs, AlphaGo Zero et AlphaZero utilisent un seul réseau neuronal avec deux sorties (politique et valeur). Cela simplifie l’architecture."
+  },
+  {
+    "objectID": "lectures/24/slides.html#résumé",
+    "href": "lectures/24/slides.html#résumé",
+    "title": "Recherche arborescente de Monte-Carlo : implémentation et expériences",
+    "section": "Résumé",
+    "text": "Résumé\n\nMCTS répartit les simulations à l’aide d’estimations qui évoluent et de primes d’exploration.\nLes valeurs des nœuds exigent un point de vue de joueur explicite.\nLe choix UCT pendant la recherche diffère de la règle de décision finale à la racine.\nUn budget plus élevé apporte davantage d’observations, sans garantie pour une exécution finie.\nLa recherche persistante peut réutiliser des statistiques valides; la politique de réinitialisation et de cache doit être explicite.\nLes modèles de politique et de valeur peuvent guider le même processus de recherche."
+  },
+  {
+    "objectID": "lectures/24/slides.html#questions-de-conclusion",
+    "href": "lectures/24/slides.html#questions-de-conclusion",
+    "title": "Recherche arborescente de Monte-Carlo : implémentation et expériences",
+    "section": "Questions de conclusion",
+    "text": "Questions de conclusion\n\nQuand Minimax exact serait-il préférable? Quand l’échantillonnage serait-il utile?\nQuelles informations d’un résultat de recherche sont prouvées, estimées ou observées?\nQue demande une comparaison équitable des ressources de calcul?\n\n\nLa séquence a commencé par la recherche dans un espace d’états, puis a abordé les heuristiques, les méthodes locales et les méthodes à population, la recherche adversariale et la planification par simulation. Pour ces méthodes, la représentation, les critères de décision, les ressources de calcul et les observations empiriques déterminent les conclusions que l’on peut soutenir."
+  },
+  {
+    "objectID": "lectures/24/slides.html#références",
+    "href": "lectures/24/slides.html#références",
+    "title": "Recherche arborescente de Monte-Carlo : implémentation et expériences",
+    "section": "Références",
+    "text": "Références\n\n\nBrowne, Cameron B., Edward Powley, Daniel Whitehouse, et al. 2012. « A Survey of Monte Carlo Tree Search Methods ». IEEE Transactions on Computational Intelligence and AI in Games 4 (1): 1‑43. https://doi.org/10.1109/TCIAIG.2012.2186810.\n\n\nRussell, Stuart, et Peter Norvig. 2020. Artificial Intelligence: A Modern Approach. 4ᵉ éd. Pearson. http://aima.cs.berkeley.edu/.\n\n\nŚwiechowski, Maciej, Konrad Godlewski, Bartosz Sawicki, et Jacek Mańdziuk. 2023. « Monte Carlo Tree Search: a review of recent modifications and applications ». Artificial Intelligence Review 56 (3): 2497‑562. https://doi.org/10.1007/s10462-022-10228-y."
+  },
+  {
+    "objectID": "lectures/24/slides.html#combiner-logique-et-apprentissage",
+    "href": "lectures/24/slides.html#combiner-logique-et-apprentissage",
+    "title": "Recherche arborescente de Monte-Carlo : implémentation et expériences",
+    "section": "Combiner logique et apprentissage",
+    "text": "Combiner logique et apprentissage\n\n\n\n\n\n\n\nCet article complémentaire présente des propositions combinant raisonnement symbolique et modèles neuronaux. Il offre une piste possible au-delà du cours, plutôt qu’une preuve qu’une combinaison particulière est nécessaire ou suffisante pour atteindre une intelligence de niveau humain.\n\n\n\n\n\n\n\nCette combinaison d’IA pourrait ouvrir la voie à une intelligence de niveau humain, Nature News, 2025-11-25."
+  },
+  {
+    "objectID": "lectures/24/slides.html#pour-aller-plus-loin",
+    "href": "lectures/24/slides.html#pour-aller-plus-loin",
+    "title": "Recherche arborescente de Monte-Carlo : implémentation et expériences",
+    "section": "Pour aller plus loin",
+    "text": "Pour aller plus loin\n\nLeela Chess Zero\nAlphaZero\nMuZero\nRecherche de Gumbel\nVisualisation MCTS au tic-tac-toe\nEnvironnements de simulation natifs pour JAX"
+  },
+  {
+    "objectID": "lectures/24/index.html#se-préparer",
+    "href": "lectures/24/index.html#se-préparer",
+    "title": "Recherche arborescente de Monte-Carlo : implémentation et expériences",
+    "section": "Se préparer",
+    "text": "Se préparer\n\nRevoir la présentation 23 : les quatre étapes de MCTS, les points de vue associés aux retours, UCT et le choix du coup final.\nRevoir le cadre de jeu de la présentation 22.\nRussell et Norvig (2020), pages 161-164."
+  },
+  {
+    "objectID": "lectures/24/index.html#sexercer",
+    "href": "lectures/24/index.html#sexercer",
+    "title": "Recherche arborescente de Monte-Carlo : implémentation et expériences",
+    "section": "S’exercer",
+    "text": "S’exercer\n\nRelier la sélection, l’expansion, la simulation et la remontée du résultat aux quatre méthodes de l’implémentation fournie.\nMettre à jour les nombres de visites et les retours cumulés le long d’un chemin mémorisé après une victoire de X, une victoire de O ou une partie nulle.\nPrédire comment le budget de simulations et la constante d’exploration modifient la répartition des visites à la racine.\nComparer MCTS aux joueurs aléatoire et Minimax dans les deux rôles. Distinguer les observations stochastiques des garanties de Minimax.\nComparer une nouvelle recherche à la conservation des statistiques de recherche à l’aide des exemples fournis.\nExpliquer quelles informations la recherche persistante peut réutiliser entre les coups et les parties, et distinguer les nouveaux calculs des statistiques accumulées.\nExplorer les diagrammes d’arbres de recherche, les réglages d’exploration, les budgets de simulations et les comparaisons de joueurs dans la section Implémentation. Consulter l’annexe pour des lectures complémentaires."
+  },
+  {
+    "objectID": "lectures/24/index.html#devoir-4",
+    "href": "lectures/24/index.html#devoir-4",
+    "title": "Recherche arborescente de Monte-Carlo : implémentation et expériences",
+    "section": "Devoir 4",
+    "text": "Devoir 4\nLe devoir publié porte sur le recuit simulé et les algorithmes génétiques appliqués au problème du voyageur de commerce. Ces expériences MCTS renforcent les comparaisons contrôlées, l’utilisation de germes et les budgets de calcul; elles n’ajoutent aucune exigence au devoir."
+  },
+  {
+    "objectID": "lectures/24/index.html#fin-du-cours",
+    "href": "lectures/24/index.html#fin-du-cours",
+    "title": "Recherche arborescente de Monte-Carlo : implémentation et expériences",
+    "section": "Fin du cours",
+    "text": "Fin du cours\nConsultez le site du cours et Brightspace pour les renseignements sur l’examen final."
+  },
+  {
+    "objectID": "lectures/23/slides.html#motivation",
+    "href": "lectures/23/slides.html#motivation",
+    "title": "Recherche arborescente de Monte-Carlo : échantillonnage et exploration guidée",
+    "section": "Motivation",
+    "text": "Motivation\nEn apprentissage supervisé, nous apprenons à partir d’exemples étiquetés. L’apprentissage par renforcement adopte une autre approche : apprendre quelles actions fonctionnent bien à partir des récompenses qu’elles produisent. La recherche arborescente de Monte-Carlo nous offre une introduction progressive à cette idée. Avec un simulateur des règles, nous pouvons essayer des suites de coups possibles et utiliser leurs issues pour choisir un coup. Nous nous appuierons sur la recherche arborescente et l’échantillonnage aléatoire déjà familiers, sans développer tout l’appareil de l’apprentissage par renforcement."
+  },
+  {
+    "objectID": "lectures/23/slides.html#recherche-arborescente-de-monte-carlo-mcts",
+    "href": "lectures/23/slides.html#recherche-arborescente-de-monte-carlo-mcts",
+    "title": "Recherche arborescente de Monte-Carlo : échantillonnage et exploration guidée",
+    "section": "Recherche arborescente de Monte-Carlo (MCTS)",
+    "text": "Recherche arborescente de Monte-Carlo (MCTS)\nLa présentation 16 a introduit AlphaGo comme exemple de recherche dans le raisonnement. La présentation 22 a montré pourquoi l’exploration complète de l’arbre de jeu devient impraticable.\nPourrions-nous estimer la valeur d’une position en jouant quelques suites de coups possibles?\n\nMinimax raisonne sur la meilleure réponse à chaque tour. Avec un grand arbre, même la recherche alpha–bêta doit limiter son travail et évaluer des positions non terminales. La recherche arborescente de Monte-Carlo utilise des suites de coups échantillonnées pour guider la répartition de ce travail. Elle fait croître un arbre de recherche mémorisé et met ses statistiques à jour de façon répétée.\nLes retours de quelques suites de coups aléatoires sont des estimations dépendant des choix échantillonnés, et non des valeurs minimax exactes. MCTS utilise l’arbre en croissance pour faire des choix de plus en plus éclairés dans les limites de son budget de calcul. La présentation 24 relie ces idées à une implémentation et à des expériences contrôlées."
+  },
+  {
+    "objectID": "lectures/23/slides.html#repères-historiques",
+    "href": "lectures/23/slides.html#repères-historiques",
+    "title": "Recherche arborescente de Monte-Carlo : échantillonnage et exploration guidée",
+    "section": "Repères historiques",
+    "text": "Repères historiques\n\n2006 : travaux fondateurs sur la recherche arborescente de Monte-Carlo et UCT.\n2016 : des réseaux de politique et de valeur sont combinés à MCTS dans AlphaGo (Silver et al. 2016).\n\n\n\nMCTS désigne une famille de méthodes; UCT applique dans l’arbre une règle de sélection fondée sur une borne supérieure de confiance. Les synthèses de Browne et ses collègues (Browne et al. 2012) et de Świechowski et ses collègues (Świechowski et al. 2023) fournissent un contexte plus large.\n\n\nLe cadre de recherche arborescente de Coulom et l’article sur UCT de Kocsis et Szepesvári précèdent la synthèse ultérieure de Chaslot et al. (2008)."
+  },
+  {
+    "objectID": "lectures/23/slides.html#mcts-applications",
+    "href": "lectures/23/slides.html#mcts-applications",
+    "title": "Recherche arborescente de Monte-Carlo : échantillonnage et exploration guidée",
+    "section": "Applications",
+    "text": "Applications\n\nConception de médicaments de novo\nRoutage de circuits électroniques\nSurveillance de la charge dans les réseaux électriques intelligents\nMaintien dans la voie et dépassement\nPlanification des mouvements en conduite autonome\nMême la résolution du problème du voyageur de commerce\n\n\n\nL’article de Kemmerling et ses collègues (Kemmerling et al. 2024) illustre la grande diversité des applications de MCTS lorsqu’elle est combinée à des réseaux de neurones profonds.\n\n\nVoir : Kemmerling et al. (2024)"
+  },
+  {
+    "objectID": "lectures/23/slides.html#échantillonnage-de-monte-carlo",
+    "href": "lectures/23/slides.html#échantillonnage-de-monte-carlo",
+    "title": "Recherche arborescente de Monte-Carlo : échantillonnage et exploration guidée",
+    "section": "Échantillonnage de Monte-Carlo",
+    "text": "Échantillonnage de Monte-Carlo\nUne méthode de Monte-Carlo utilise des échantillons aléatoires pour estimer une quantité numérique.\n\nComment pourrions-nous estimer la qualité d’un coup sans examiner toutes les suites de coups possibles?\n\n\n\nL’échantillonnage produit une estimation qui présente une variabilité. Augmenter le nombre d’échantillons fournit généralement plus d’information, mais une estimation donnée ne s’améliore pas nécessairement après chaque échantillon supplémentaire.\nPour des échantillons uniformes indépendants X_i\\sim\\mathrm{Uniform}(a,b), une estimation de Monte-Carlo est\n\n\\int_a^b f(x)\\,dx \\approx (b-a)\\frac{1}{n}\\sum_{i=1}^n f(X_i).\n\nDans un jeu, la quantité échantillonnée peut plutôt être un retour terminal obtenu en poursuivant la partie à partir de la position actuelle. La qualité de cette estimation dépend de la manière dont ces suites de coups sont échantillonnées.\n\n\nUn exemple consiste à estimer une intégrale en calculant la moyenne de valeurs échantillonnées d’une fonction. L’annexe fournit un exemple visuel et du code exécutable."
+  },
+  {
+    "objectID": "lectures/23/slides.html#quatre-étapes",
+    "href": "lectures/23/slides.html#quatre-étapes",
+    "title": "Recherche arborescente de Monte-Carlo : échantillonnage et exploration guidée",
+    "section": "Quatre étapes",
+    "text": "Quatre étapes\nPour chaque simulation terminée :\n\nSélection : suivre un chemin dans l’arbre mémorisé.\nExpansion : ajouter un prolongement non essayé lorsque c’est approprié.\nSimulation (rollout) : simuler d’autres coups jusqu’à un état terminal.\nRétropropagation : mettre à jour les statistiques le long du chemin sélectionné.\n\n\n\nLa rétropropagation signifie ici la remontée du retour d’une simulation dans l’arbre de recherche. Elle ne calcule pas de dérivées et n’entraîne pas les poids d’un réseau de neurones.\nMCTS admet différentes règles d’expansion, de simulation et de remontée des retours. Notre exemple visuel développe les enfants d’une feuille après sa première simulation. L’implémentation de la présentation 24 ajoute plutôt un enfant non essayé par simulation. Les deux illustrent les mêmes quatre étapes; le moment de l’expansion est un choix de conception. Les états terminaux sont évalués directement.\n\n\nLaquelle de ces étapes choisit où consacrer les calculs? Laquelle fournit une nouvelle observation?"
+  },
+  {
+    "objectID": "lectures/23/slides.html#définition-politiques-et-valeurs",
+    "href": "lectures/23/slides.html#définition-politiques-et-valeurs",
+    "title": "Recherche arborescente de Monte-Carlo : échantillonnage et exploration guidée",
+    "section": "Définition : politiques et valeurs",
+    "text": "Définition : politiques et valeurs\nUne politique (policy) est une règle pour choisir une action.\n\n\n\n\n\n\n\nTerme\nRôle dans notre MCTS\n\n\n\n\nPolitique d’arbre (tree policy)\nGuide le parcours de l’arbre mémorisé et détermine où l’expansion a lieu.\n\n\nPolitique de simulation (rollout policy, ou default policy)\nChoisit les actions pendant la continuation temporaire au-delà de l’arbre mémorisé, aléatoirement ici.\n\n\nFonction de valeur (value function)\nEstime le retour espéré d’une position du point de vue d’un joueur précisé.\n\n\n\n\n\nUne politique peut choisir une action de façon déterministe ou aléatoire. Notre politique d’arbre utilise UCT pour choisir parmi les possibilités existantes. Dans l’implémentation de la présentation 24, les actions légales non essayées sont développées avant de comparer des scores UCT finis. Ensemble, ces choix déterminent comment une simulation parcourt et étend l’arbre mémorisé.\nLa politique de simulation prend le relais pendant la continuation temporaire au-delà de cet arbre. Notre implémentation de base choisit uniformément au hasard parmi les coups légaux jusqu’à atteindre un état terminal. Les états intermédiaires de cette simulation ne sont pas tous conservés comme nœuds de l’arbre.\nDans nos exemples de jeux, le retour (return) est le résultat numérique d’une simulation terminée. La moyenne des retours échantillonnés fournit une estimation du retour espéré d’une position. Une fonction de valeur fournit une telle estimation; elle ne précise pas quelle action entreprendre. La présentation 24 introduit ensuite un réseau de valeur qui peut estimer directement la valeur d’une position, sans nécessiter une simulation aléatoire complète (Browne et al. 2012).\n\n\nLes politiques choisissent les actions; les valeurs évaluent les positions."
+  },
+  {
+    "objectID": "lectures/23/slides.html#algorithme-interruptible",
+    "href": "lectures/23/slides.html#algorithme-interruptible",
+    "title": "Recherche arborescente de Monte-Carlo : échantillonnage et exploration guidée",
+    "section": "Algorithme interruptible",
+    "text": "Algorithme interruptible\nMCTS est un exemple classique d’algorithme interruptible (anytime algorithm) :\n\nIl peut être interrompu et fournir sa recommandation actuelle.\nPlus de temps ⇒ plus de simulations ⇒ plus d’observations pour estimer les actions.\nIl renvoie le coup qu’il recommande actuellement à partir des simulations terminées jusqu’ici.\n\n\n\nAvec un budget de temps, la recherche se poursuit jusqu’à l’expiration du budget, puis l’agent agit."
+  },
+  {
+    "objectID": "lectures/23/slides.html#de-quel-score-calculons-nous-la-moyenne",
+    "href": "lectures/23/slides.html#de-quel-score-calculons-nous-la-moyenne",
+    "title": "Recherche arborescente de Monte-Carlo : échantillonnage et exploration guidée",
+    "section": "De quel score calculons-nous la moyenne?",
+    "text": "De quel score calculons-nous la moyenne?\nL’exemple utilise des retours numériques pour un seul décideur, avec C=2.\nAu tic-tac-toe, game.evaluate(state) renvoie toujours l’utilité de X :\n\n\n\nIssue terminale\nUtilité de X\n\n\n\n\nX gagne\n+1\n\n\nPartie nulle\n0\n\n\nO gagne\n-1\n\n\n\n\nL’exemple générique porte sur les nombres de visites et les décisions d’échantillonnage; ses retours tels que 20 et 10 ne sont pas des utilités du tic-tac-toe. Ses couleurs distinguent des parties de l’illustration, et non une alternance entre les joueurs MAX et MIN. L’échelle des récompenses et le sens du retour doivent être précisés avant d’appliquer une formule de sélection.\nL’implémentation adversariale de la présentation 24 convertit l’utilité terminale de X au point de vue du joueur dont c’est le tour à chaque nœud. Une simulation gagnante pour X contribue +1 à un nœud où X doit jouer et -1 à un nœud où O doit jouer. Lorsqu’un parent compare la moyenne d’un enfant, il en change le signe, car le joueur dont c’est le tour change. Chaque choix reste ainsi conforme aux intérêts du joueur courant."
+  },
+  {
+    "objectID": "lectures/23/slides.html#choisir-quel-enfant-échantillonner",
+    "href": "lectures/23/slides.html#choisir-quel-enfant-échantillonner",
+    "title": "Recherche arborescente de Monte-Carlo : échantillonnage et exploration guidée",
+    "section": "Choisir quel enfant échantillonner",
+    "text": "Choisir quel enfant échantillonner\nPour un enfant visité i, UCT utilise\n\n\\operatorname{UCT}(i)=\\overline V_i+C\\sqrt{\\frac{\\ln N}{n_i}}.\n\n\n\\overline V_i : retour moyen du point de vue du parent;\nN : visites du parent; n_i : visites de l’enfant;\nC : échelle d’exploration.\n\n\n\nUCT adapte à la recherche arborescente l’idée UCB1 issue du problème du bandit à plusieurs bras. La moyenne exploite les observations actuelles; la prime donne une nouvelle occasion aux actions moins échantillonnées. Cette prime est une priorité de recherche, et non une estimation de la probabilité de gagner; le score total peut dépasser l’intervalle des récompenses.\nL’exemple utilise l’étiquette « UCB1 » pour le score; cet indice y sert de règle de sélection dans l’arbre, UCT. Des scores égaux nécessitent une règle de départage. L’illustration choisit un enfant admissible; l’implémentation utilise un choix aléatoire avec un germe pour les coups non essayés.\n\n\nUn enfant non visité est essayé avant d’appliquer la formule avec n_i&gt;0."
+  },
+  {
+    "objectID": "lectures/23/slides.html#exemple-détaillé",
+    "href": "lectures/23/slides.html#exemple-détaillé",
+    "title": "Recherche arborescente de Monte-Carlo : échantillonnage et exploration guidée",
+    "section": "Exemple détaillé",
+    "text": "Exemple détaillé\n\n\n\n\n\n\n\nLe premier diagramme donne un aperçu de l’arbre après quatre itérations. Les images suivantes reconstituent ces itérations. Chaque nœud mémorisé enregistre son nombre de visites n et son retour total t; sa moyenne est t/n lorsque n&gt;0. Les arêtes indiquent les actions et les lignes ondulées représentent des simulations temporaires.\nAvant chaque révélation, utilisez les nombres de visites et les moyennes actuels pour prédire l’enfant sélectionné ou les statistiques qui changeront. Chaque simulation terminée ne met à jour que les nœuds de son chemin sélectionné.\n\n\nAdapté de : Monte Carlo Tree Search de John Levine, publié sur YouTube le 2017-03-06."
+  },
+  {
+    "objectID": "lectures/23/slides.html#exemple-détaillé-1",
+    "href": "lectures/23/slides.html#exemple-détaillé-1",
+    "title": "Recherche arborescente de Monte-Carlo : échantillonnage et exploration guidée",
+    "section": "Exemple détaillé",
+    "text": "Exemple détaillé\n\n\n\n\n\n\n\nChaque nœud conserve le nombre de visites (n) et un score total (t).\nS_0 est l’état initial."
+  },
+  {
+    "objectID": "lectures/23/slides.html#exemple-détaillé-2",
+    "href": "lectures/23/slides.html#exemple-détaillé-2",
+    "title": "Recherche arborescente de Monte-Carlo : échantillonnage et exploration guidée",
+    "section": "Exemple détaillé",
+    "text": "Exemple détaillé\n\n\n\n\n\n\n\nAjout des actions disponibles, a_1 et a_2, ainsi que des états correspondants, S_1 et S_2."
+  },
+  {
+    "objectID": "lectures/23/slides.html#exemple-détaillé-1.1",
+    "href": "lectures/23/slides.html#exemple-détaillé-1.1",
+    "title": "Recherche arborescente de Monte-Carlo : échantillonnage et exploration guidée",
+    "section": "Exemple détaillé (1.1)",
+    "text": "Exemple détaillé (1.1)\n\n\n\n\n\n\n\n1.1 Début de la première itération : étape de sélection."
+  },
+  {
+    "objectID": "lectures/23/slides.html#exemple-détaillé-1.1-1",
+    "href": "lectures/23/slides.html#exemple-détaillé-1.1-1",
+    "title": "Recherche arborescente de Monte-Carlo : échantillonnage et exploration guidée",
+    "section": "Exemple détaillé (1.1)",
+    "text": "Exemple détaillé (1.1)\n\n\n\n\n\n\n\n1.1 Les scores UCB1 de S_1 et de S_2 valent tous deux \\infty, car n_1 = n_2 = 0.\nL’un ou l’autre de ces nœuds non visités peut être sélectionné. Lequel essaieriez-vous?"
+  },
+  {
+    "objectID": "lectures/23/slides.html#exemple-détaillé-1.1-2",
+    "href": "lectures/23/slides.html#exemple-détaillé-1.1-2",
+    "title": "Recherche arborescente de Monte-Carlo : échantillonnage et exploration guidée",
+    "section": "Exemple détaillé (1.1)",
+    "text": "Exemple détaillé (1.1)\n\n\n\n\n\n\n\n1.1 Nous avons atteint un nœud feuille, S_1."
+  },
+  {
+    "objectID": "lectures/23/slides.html#exemple-détaillé-1.2",
+    "href": "lectures/23/slides.html#exemple-détaillé-1.2",
+    "title": "Recherche arborescente de Monte-Carlo : échantillonnage et exploration guidée",
+    "section": "Exemple détaillé (1.2)",
+    "text": "Exemple détaillé (1.2)\n\n\n\n\n\n\n\nLe statut non visité du nœud est indiqué par n=0. Cette illustration échantillonne une feuille une fois avant de développer ses enfants. L’implémentation de la présentation 24 utilise plutôt la convention d’un enfant non essayé par simulation; aucune de ces règles de chronologie n’est imposée à toutes les variantes de MCTS.\n\n\n1.2 Expansion. Selon la convention de cette illustration, cette feuille non visitée est échantillonnée avant l’ajout de ses enfants."
+  },
+  {
+    "objectID": "lectures/23/slides.html#exemple-détaillé-1.3",
+    "href": "lectures/23/slides.html#exemple-détaillé-1.3",
+    "title": "Recherche arborescente de Monte-Carlo : échantillonnage et exploration guidée",
+    "section": "Exemple détaillé (1.3)",
+    "text": "Exemple détaillé (1.3)\n\n\n\n\n\n\n\nPendant une simulation, l’algorithme sélectionne les actions suivantes de manière itérative jusqu’à atteindre un nœud terminal. L’utilité de l’état obtenu est alors évaluée (game.evaluate(state)). La trajectoire du nœud sélectionné à l’état terminal n’est pas conservée, comme l’indique la ligne ondulée du diagramme.\nLes simulations partent du nœud sélectionné et se poursuivent jusqu’à un état terminal ou une limite de profondeur prédéfinie. Dans ce dernier cas, une heuristique ou une fonction de valeur est utilisée pour évaluer l’état.\n\n\n1.3 Une simulation (rollout) consiste simplement à sélectionner des actions au hasard jusqu’à atteindre un nœud terminal. Qu’est-ce qu’un nœud terminal?"
+  },
+  {
+    "objectID": "lectures/23/slides.html#exemple-détaillé-1.4",
+    "href": "lectures/23/slides.html#exemple-détaillé-1.4",
+    "title": "Recherche arborescente de Monte-Carlo : échantillonnage et exploration guidée",
+    "section": "Exemple détaillé (1.4)",
+    "text": "Exemple détaillé (1.4)\n\n\n\n\n\n\n\n1.4 Rétropropagation."
+  },
+  {
+    "objectID": "lectures/23/slides.html#exemple-détaillé-1.fin",
+    "href": "lectures/23/slides.html#exemple-détaillé-1.fin",
+    "title": "Recherche arborescente de Monte-Carlo : échantillonnage et exploration guidée",
+    "section": "Exemple détaillé (1.Fin)",
+    "text": "Exemple détaillé (1.Fin)\n\n\n\n\n\n\n\nFin de l’itération 1."
+  },
+  {
+    "objectID": "lectures/23/slides.html#exemple-détaillé-2.1",
+    "href": "lectures/23/slides.html#exemple-détaillé-2.1",
+    "title": "Recherche arborescente de Monte-Carlo : échantillonnage et exploration guidée",
+    "section": "Exemple détaillé (2.1)",
+    "text": "Exemple détaillé (2.1)\n\n\n\n\n\n\n\nL’enfant non visité reçoit la priorité. Échantillonner chaque action disponible une fois fournit une observation initiale, et non son utilité exacte. Les sélections UCT ultérieures peuvent revisiter les actions à mesure que les observations changent.\n\n\n2.1 Sélection. Calcul de la valeur UCB1 de S_1 = 20 + 2 \\sqrt{\\frac{\\ln(1)}{1}} et de S_2  = \\infty.\nNous sélectionnons S_2."
+  },
+  {
+    "objectID": "lectures/23/slides.html#exemple-détaillé-2.2",
+    "href": "lectures/23/slides.html#exemple-détaillé-2.2",
+    "title": "Recherche arborescente de Monte-Carlo : échantillonnage et exploration guidée",
+    "section": "Exemple détaillé (2.2)",
+    "text": "Exemple détaillé (2.2)\n\n\n\n\n\n\n\n2.2 Expansion. Cette feuille non visitée est échantillonnée avant l’ajout de ses enfants."
+  },
+  {
+    "objectID": "lectures/23/slides.html#exemple-détaillé-2.3",
+    "href": "lectures/23/slides.html#exemple-détaillé-2.3",
+    "title": "Recherche arborescente de Monte-Carlo : échantillonnage et exploration guidée",
+    "section": "Exemple détaillé (2.3)",
+    "text": "Exemple détaillé (2.3)\n\n\n\n\n\n\n\n2.3 Simulation."
+  },
+  {
+    "objectID": "lectures/23/slides.html#exemple-détaillé-2.4",
+    "href": "lectures/23/slides.html#exemple-détaillé-2.4",
+    "title": "Recherche arborescente de Monte-Carlo : échantillonnage et exploration guidée",
+    "section": "Exemple détaillé (2.4)",
+    "text": "Exemple détaillé (2.4)\n\n\n\n\n\n\n\n2.4 Rétropropagation."
+  },
+  {
+    "objectID": "lectures/23/slides.html#exemple-détaillé-2.fin",
+    "href": "lectures/23/slides.html#exemple-détaillé-2.fin",
+    "title": "Recherche arborescente de Monte-Carlo : échantillonnage et exploration guidée",
+    "section": "Exemple détaillé (2.Fin)",
+    "text": "Exemple détaillé (2.Fin)\n\n\n\n\n\n\n\nFin de l’itération 2."
+  },
+  {
+    "objectID": "lectures/23/slides.html#exemple-détaillé-3.1",
+    "href": "lectures/23/slides.html#exemple-détaillé-3.1",
+    "title": "Recherche arborescente de Monte-Carlo : échantillonnage et exploration guidée",
+    "section": "Exemple détaillé (3.1)",
+    "text": "Exemple détaillé (3.1)\n\n\n\n\n\n\n\n3.1 Sélection. Calcul des valeurs UCB1."
+  },
+  {
+    "objectID": "lectures/23/slides.html#exemple-détaillé-3.1-1",
+    "href": "lectures/23/slides.html#exemple-détaillé-3.1-1",
+    "title": "Recherche arborescente de Monte-Carlo : échantillonnage et exploration guidée",
+    "section": "Exemple détaillé (3.1)",
+    "text": "Exemple détaillé (3.1)\n\n\n\n\n\n\n\n3.1 Sélection.\nCalcul de la valeur UCB1 de S_1 = 20 + 2 \\sqrt{\\frac{\\ln(2)}{1}} = 21.67 et de S_2  = 10 + 2 \\sqrt{\\frac{\\ln(2)}{1}} = 11.67.\nSélection de S_1"
+  },
+  {
+    "objectID": "lectures/23/slides.html#exemple-détaillé-3.2",
+    "href": "lectures/23/slides.html#exemple-détaillé-3.2",
+    "title": "Recherche arborescente de Monte-Carlo : échantillonnage et exploration guidée",
+    "section": "Exemple détaillé (3.2)",
+    "text": "Exemple détaillé (3.2)\n\n\n\n\n\n\n\n3.2 Expansion du nœud."
+  },
+  {
+    "objectID": "lectures/23/slides.html#exemple-détaillé-3.2-1",
+    "href": "lectures/23/slides.html#exemple-détaillé-3.2-1",
+    "title": "Recherche arborescente de Monte-Carlo : échantillonnage et exploration guidée",
+    "section": "Exemple détaillé (3.2)",
+    "text": "Exemple détaillé (3.2)\n\n\n\n\n\n\n\n3.2 Expansion du nœud. Selon la convention de cette illustration, la feuille déjà visitée est maintenant développée."
+  },
+  {
+    "objectID": "lectures/23/slides.html#exemple-détaillé-3.3",
+    "href": "lectures/23/slides.html#exemple-détaillé-3.3",
+    "title": "Recherche arborescente de Monte-Carlo : échantillonnage et exploration guidée",
+    "section": "Exemple détaillé (3.3)",
+    "text": "Exemple détaillé (3.3)\n\n\n\n\n\n\n\n3.3 Simulation."
+  },
+  {
+    "objectID": "lectures/23/slides.html#exemple-détaillé-3.4",
+    "href": "lectures/23/slides.html#exemple-détaillé-3.4",
+    "title": "Recherche arborescente de Monte-Carlo : échantillonnage et exploration guidée",
+    "section": "Exemple détaillé (3.4)",
+    "text": "Exemple détaillé (3.4)\n\n\n\n\n\n\n\n3.4 Rétropropagation."
+  },
+  {
+    "objectID": "lectures/23/slides.html#exemple-détaillé-3.fin",
+    "href": "lectures/23/slides.html#exemple-détaillé-3.fin",
+    "title": "Recherche arborescente de Monte-Carlo : échantillonnage et exploration guidée",
+    "section": "Exemple détaillé (3.Fin)",
+    "text": "Exemple détaillé (3.Fin)\n\n\n\n\n\n\n\nFin de l’itération 3."
+  },
+  {
+    "objectID": "lectures/23/slides.html#exemple-détaillé-4.1",
+    "href": "lectures/23/slides.html#exemple-détaillé-4.1",
+    "title": "Recherche arborescente de Monte-Carlo : échantillonnage et exploration guidée",
+    "section": "Exemple détaillé (4.1)",
+    "text": "Exemple détaillé (4.1)\n\n\n\n\n\n\n\n4.1 Sélection. Calcul des valeurs UCB1."
+  },
+  {
+    "objectID": "lectures/23/slides.html#exemple-détaillé-4.1-1",
+    "href": "lectures/23/slides.html#exemple-détaillé-4.1-1",
+    "title": "Recherche arborescente de Monte-Carlo : échantillonnage et exploration guidée",
+    "section": "Exemple détaillé (4.1)",
+    "text": "Exemple détaillé (4.1)\n\n\n\n\n\n\n\nCalcul de la valeur UCB1 de S_1 = \\frac{20}{2} + 2 \\sqrt{\\frac{\\ln(3)}{2}} = 10 + 2 \\sqrt{\\frac{\\ln(3)}{2}} = 11.48 et de S_2 = 10 + 2 \\sqrt{\\frac{\\ln(3)}{1}} = 12.10.\nSélection de S_2"
+  },
+  {
+    "objectID": "lectures/23/slides.html#exemple-détaillé-4.2",
+    "href": "lectures/23/slides.html#exemple-détaillé-4.2",
+    "title": "Recherche arborescente de Monte-Carlo : échantillonnage et exploration guidée",
+    "section": "Exemple détaillé (4.2)",
+    "text": "Exemple détaillé (4.2)\n\n\n\n\n\n\n\n4.2 Expansion."
+  },
+  {
+    "objectID": "lectures/23/slides.html#exemple-détaillé-4.2-1",
+    "href": "lectures/23/slides.html#exemple-détaillé-4.2-1",
+    "title": "Recherche arborescente de Monte-Carlo : échantillonnage et exploration guidée",
+    "section": "Exemple détaillé (4.2)",
+    "text": "Exemple détaillé (4.2)\n\n\n\n\n\n\n\n4.2 Expansion. Les deux nœuds non visités ont la même priorité UCT, \\infty.\nSélection de S_5."
+  },
+  {
+    "objectID": "lectures/23/slides.html#exemple-détaillé-4.3",
+    "href": "lectures/23/slides.html#exemple-détaillé-4.3",
+    "title": "Recherche arborescente de Monte-Carlo : échantillonnage et exploration guidée",
+    "section": "Exemple détaillé (4.3)",
+    "text": "Exemple détaillé (4.3)\n\n\n\n\n\n\n\n4.3 Simulation."
+  },
+  {
+    "objectID": "lectures/23/slides.html#exemple-détaillé-4.4",
+    "href": "lectures/23/slides.html#exemple-détaillé-4.4",
+    "title": "Recherche arborescente de Monte-Carlo : échantillonnage et exploration guidée",
+    "section": "Exemple détaillé (4.4)",
+    "text": "Exemple détaillé (4.4)\n\n\n\n\n\n\n\n4.4 Rétropropagation."
+  },
+  {
+    "objectID": "lectures/23/slides.html#exemple-détaillé-4.fin",
+    "href": "lectures/23/slides.html#exemple-détaillé-4.fin",
+    "title": "Recherche arborescente de Monte-Carlo : échantillonnage et exploration guidée",
+    "section": "Exemple détaillé (4.Fin)",
+    "text": "Exemple détaillé (4.Fin)\n\n\n\n\n\n\n\nFin de l’itération 4."
+  },
+  {
+    "objectID": "lectures/23/slides.html#exemple-détaillé-3",
+    "href": "lectures/23/slides.html#exemple-détaillé-3",
+    "title": "Recherche arborescente de Monte-Carlo : échantillonnage et exploration guidée",
+    "section": "Exemple détaillé",
+    "text": "Exemple détaillé\n\n\n\n\n\n\n\nNotre règle de choix du coup final sélectionne l’enfant de la racine le plus visité, puis utilise son retour moyen du point de vue du joueur à la racine pour départager une égalité de visites. Une égalité exacte restante conserve le premier enfant dans l’ordre existant. Les deux enfants de la racine ont ici le même nombre de visites; le départage par la moyenne choisit donc a_2.\nSeules les actions disponibles à la racine actuelle sont candidates pour le prochain coup réel. Toutes les simulations de cette décision commencent leur parcours de l’arbre à cette racine. Les choix plus profonds comptent aussi, car ils déterminent les suites simulées, dont les retours remontent le long du chemin mémorisé pour éclairer la recommandation à la racine.\nIl s’agit de la recommandation actuelle après quatre simulations, et non d’une preuve que a_2 est optimal. Sélectionner un chemin pour la prochaine simulation et sélectionner une action à jouer sont des décisions différentes. La première utilise une prime d’exploration; la seconde utilise l’information accumulée par la recherche sans cette prime.\nLe budget de simulations et le nombre de nœuds explicites sont aussi des quantités différentes. L’implémentation de la présentation 24 ajoute au plus un nouveau nœud par simulation; revisiter un nœud terminal n’en ajoute aucun. La profondeur croît de manière inégale. Aucun nombre universel de simulations n’est utilisé par tous les systèmes de jeu.\n\n\nLes deux enfants de la racine ont deux visites. Leurs moyennes sont 20/2=10 et 24/2=12.\nNous explorons de nombreux futurs possibles pour choisir un seul coup maintenant.\nQuelle action choisirions-nous si les visites sont prioritaires et que la moyenne départage une égalité?"
+  },
+  {
+    "objectID": "lectures/23/slides.html#résumé-quatre-étapes",
+    "href": "lectures/23/slides.html#résumé-quatre-étapes",
+    "title": "Recherche arborescente de Monte-Carlo : échantillonnage et exploration guidée",
+    "section": "Résumé : quatre étapes",
+    "text": "Résumé : quatre étapes\n\nSélection : descendre dans l’arbre mémorisé à l’aide de UCT.\nExpansion : ajouter un prolongement légal non essayé lorsque c’est possible.\nSimulation : échantillonner une suite de coups ou évaluer directement un état terminal.\nRétropropagation : mettre à jour les nombres de visites et les retours du chemin visité.\n\n\n\nLe chemin de sélection appartient à l’arbre explicite; la simulation peut se prolonger au-delà. L’implémentation de base enregistre le retour le long du chemin mémorisé, et non un nœud distinct pour chaque état de la simulation. La convention d’expansion de l’exemple diffère de celle de l’implémentation par son moment d’exécution, comme précisé avant le déroulement détaillé.\n\n\nQu’est-ce qui change après une simulation : le chemin sélectionné, tous les nœuds de l’arbre ou tous les états de la simulation?"
+  },
+  {
+    "objectID": "lectures/23/slides.html#lexploration-peut-revenir-à-un-enfant-délaissé",
+    "href": "lectures/23/slides.html#lexploration-peut-revenir-à-un-enfant-délaissé",
+    "title": "Recherche arborescente de Monte-Carlo : échantillonnage et exploration guidée",
+    "section": "L’exploration peut revenir à un enfant délaissé",
+    "text": "L’exploration peut revenir à un enfant délaissé\n\n\\operatorname{UCT}(i)=\\overline V_i+C\\sqrt{\\frac{\\ln N}{n_i}}.\n\n\nFixons N : davantage de visites à l’enfant i réduisent sa prime.\nFixons n_i : davantage de visites au parent augmentent la prime de cet enfant.\nLa prime peut compenser une différence entre les moyennes actuelles.\n\n\n\nL’exploration n’est limitée ni aux moyennes égales ni à une phase initiale. Pour un enfant déjà échantillonné qui n’est pas revisité alors que son parent l’est, \\ln N croît et sa prime augmente. Pour un enfant échantillonné régulièrement, la croissance du dénominateur réduit souvent la prime. Les deux nombres changent ensemble pendant une recherche réelle; aucune règle universelle n’impose que la prime de chaque enfant diminue à chaque itération.\n\n\nSi nous continuons à choisir d’autres enfants, qu’arrive-t-il à la priorité d’un enfant délaissé?"
+  },
+  {
+    "objectID": "lectures/23/slides.html#prédire-où-devrait-aller-la-prochaine-simulation",
+    "href": "lectures/23/slides.html#prédire-où-devrait-aller-la-prochaine-simulation",
+    "title": "Recherche arborescente de Monte-Carlo : échantillonnage et exploration guidée",
+    "section": "Prédire : où devrait aller la prochaine simulation?",
+    "text": "Prédire : où devrait aller la prochaine simulation?\nSoit N=100 et C=\\sqrt2. Les moyennes sont du point de vue du parent.\n\n\n\nEnfant\nVisites n_i\nMoyenne \\overline V_i\nScore UCT\n\n\n\n\nA\n90\n0.7\n?\n\n\nB\n10\n0.5\n?\n\n\n\nQuel enfant reçoit la prochaine simulation? Quelle action la règle finale donnant priorité aux visites jouerait-elle?\n\nLes scores UCT sont d’environ 1.020 pour A et 1.460 pour B. La prochaine simulation va vers B; la règle du choix final choisit A.\n\nLa moyenne estimée plus faible n’empêche pas la sélection de B pour approfondir son étude : sa prime d’exploration est plus grande. Le score n’est pas une probabilité et peut dépasser 1. Choisir le coup réel selon les visites pose une autre question que choisir où recueillir plus d’observations.\nLe départage par la moyenne n’intervient que lorsque les nombres de visites sont égaux. Il ne modifie pas le choix final de A dans cet exemple."
+  },
+  {
+    "objectID": "lectures/23/slides.html#c-dépend-de-léchelle-des-récompenses",
+    "href": "lectures/23/slides.html#c-dépend-de-léchelle-des-récompenses",
+    "title": "Recherche arborescente de Monte-Carlo : échantillonnage et exploration guidée",
+    "section": "C dépend de l’échelle des récompenses",
+    "text": "C dépend de l’échelle des récompenses\n\nUn C plus grand donne plus d’influence à la prime d’exploration.\nUn C plus petit donne plus de poids aux retours moyens actuels.\nInterprétez C relativement à l’échelle de ces retours.\n\n\n\nL’indice UCB1 classique est établi pour des récompenses bornées dans [0,1]; son coefficient ne doit pas être considéré comme un choix universellement optimal pour toutes les échelles de récompenses de MCTS. Voir Auer, Cesa-Bianchi et Fischer (2002). Nous utilisons C comme paramètre expérimental explicite.\nMultiplier tous les retours par un facteur positif et multiplier C par le même facteur préserve l’ordre des scores de sélection. Cela rappelle la relation entre la température du recuit simulé et l’échelle de l’objectif. Par exemple, une température initiale peut être liée à une cible telle que l’acceptation de 60 à 80 % des déplacements qui dégradent l’objectif. L’annexe fournit un exemple détaillé de calibration et développe la comparaison avec C.\n\n\nL’exemple utilise des retours tels que 20 avec C=2. L’implémentation du tic-tac-toe utilise des retours dans [-1,1]."
+  },
+  {
+    "objectID": "lectures/23/slides.html#choisir-c-avec-un-budget-fixe",
+    "href": "lectures/23/slides.html#choisir-c-avec-un-budget-fixe",
+    "title": "Recherche arborescente de Monte-Carlo : échantillonnage et exploration guidée",
+    "section": "Choisir C avec un budget fixe",
+    "text": "Choisir C avec un budget fixe\n\n\n\n\n\n\n\nUn C plus petit peut aider lorsque…\nUn C plus grand peut aider lorsque…\n\n\n\n\nLes estimations actuelles sont relativement fiables.\nLes premiers retours sont bruités.\n\n\nLes actions prometteuses sont faciles à distinguer.\nLes autres possibilités nécessitent plus d’étude.\n\n\n\nUne valeur intermédiaire pourrait-elle mieux utiliser les simulations disponibles?\n\n\nUne constante d’exploration plus petite peut concentrer un budget limité sur les branches prometteuses lorsque les retours échantillonnés les distinguent déjà de façon fiable. Cela peut être utile avec des simulations peu bruitées ou une bonne action facile à reconnaître. Avec très peu d’échantillons, les différences apparentes peuvent toutefois être peu fiables; un petit budget ne justifie donc pas à lui seul de réduire l’exploration.\nUne constante plus grande donne davantage d’occasions aux possibilités moins échantillonnées et peut éviter d’écarter une bonne action après des premiers retours malchanceux. Avec un budget fixe, cela laisse aussi moins de simulations pour affiner l’étude des branches actuellement les plus prometteuses.\nLes deux extrêmes peuvent donc être inefficaces dans une situation donnée : trop peu d’exploration peut engager tôt la recherche dans un mauvais choix, tandis qu’un excès peut trop disperser le budget. Une valeur intermédiaire peut donner un meilleur niveau de jeu. Son emplacement dépend de la position, de l’échelle des récompenses, du bruit des simulations, de l’adversaire et du budget de simulations; aucune forme particulière de courbe ni valeur universellement optimale n’est supposée.\nGardez ces conditions fixes lors de la comparaison des constantes, répétez avec différents germes et examinez la répartition des visites ainsi que les issues. Un échantillonnage plus équilibré et un meilleur niveau de jeu sont des observations différentes.\n\n\nComparez les visites à la racine, la forme de l’arbre et les issues des parties. Les arbres de la présentation 24 illustrent le compromis; l’annexe développe les conseils pratiques."
+  },
+  {
+    "objectID": "lectures/23/slides.html#une-recommandation-disponible-à-tout-moment",
+    "href": "lectures/23/slides.html#une-recommandation-disponible-à-tout-moment",
+    "title": "Recherche arborescente de Monte-Carlo : échantillonnage et exploration guidée",
+    "section": "Une recommandation disponible à tout moment",
+    "text": "Une recommandation disponible à tout moment\nAprès une simulation terminée, MCTS peut fournir sa recommandation actuelle.\n\nDavantage de simulations fournissent des observations supplémentaires.\nUne estimation ou un coup particulier ne s’améliore pas nécessairement après chaque simulation.\nUn budget fini ne permet pas d’établir un jeu optimal.\n\n\n\nUne méthode interruptible maintient un résultat utilisable à mesure que le calcul progresse. Ici, la fin d’une simulation est le moment naturel de mise à jour. Une implémentation avec une limite de temps réel doit décider quoi faire d’une simulation encore en cours à l’expiration du délai; nos exemples utilisent un nombre fixe de simulations.\nL’exemple d’approfondissement itératif de la présentation 22 conservait la dernière profondeur entièrement terminée. MCTS conserve plutôt les statistiques de ses simulations terminées. Ce sont deux façons d’organiser une décision avec un calcul limité.\n\n\nComment cela se compare-t-il au fait de conserver la dernière profondeur entièrement terminée dans l’expérience à budget de temps de la présentation 22?"
+  },
+  {
+    "objectID": "lectures/23/slides.html#résumé",
+    "href": "lectures/23/slides.html#résumé",
+    "title": "Recherche arborescente de Monte-Carlo : échantillonnage et exploration guidée",
+    "section": "Résumé",
+    "text": "Résumé\n\nMCTS fait croître un arbre mémorisé et échantillonne des suites de coups.\nLes nombres de visites et les retours cumulés guident la suite de la recherche.\nUCT équilibre les moyennes actuelles avec une prime d’exploration.\nLe point de vue du score et l’échelle des récompenses doivent être explicites.\nLa sélection de l’action finale diffère de celle du chemin de simulation.\nDavantage d’observations étayent une recommandation; elles ne prouvent pas l’optimalité avec un budget fini."
+  },
+  {
+    "objectID": "lectures/23/slides.html#prochaine-présentation",
+    "href": "lectures/23/slides.html#prochaine-présentation",
+    "title": "Recherche arborescente de Monte-Carlo : échantillonnage et exploration guidée",
+    "section": "Prochaine présentation",
+    "text": "Prochaine présentation\nLa présentation 24 relie les quatre étapes au code et étudie les budgets de simulations, l’exploration et la recherche persistante.\n\n\nLa prochaine présentation utilise la même interface de jeu que la présentation 22. Elle compare une nouvelle recherche à des statistiques de recherche persistantes, tout en distinguant la réutilisation d’information de recherche de l’entraînement d’un réseau de neurones. Les réseaux de politique et de valeur offrent un bref lien final avec la partie du cours consacrée aux réseaux de neurones.\n\n\nPouvons-nous conserver de l’information de recherche utile après un coup ou entre les parties?"
+  },
+  {
+    "objectID": "lectures/23/slides.html#ucb1-et-uct",
+    "href": "lectures/23/slides.html#ucb1-et-uct",
+    "title": "Recherche arborescente de Monte-Carlo : échantillonnage et exploration guidée",
+    "section": "UCB1 et UCT",
+    "text": "UCB1 et UCT\nLe problème du bandit à plusieurs bras consiste à choisir de manière répétée parmi des actions aux retours incertains.\n\nExploiter : utiliser la meilleure moyenne actuelle.\nExplorer : échantillonner une action dont la valeur est moins certaine.\nUCT : appliquer une règle de borne supérieure de confiance aux nœuds successifs de l’arbre.\n\n\nL’algorithme UCB1 combine une moyenne échantillonnée avec une prime liée à l’incertitude. Son analyse initiale suppose des tirages indépendants dans des distributions de récompenses stationnaires bornées dans [0,1]. Voir Auer, Cesa-Bianchi et Fischer (2002).\nDans un arbre de recherche en croissance, la politique sous un nœud change aussi à mesure que de l’information est recueillie. UCT adapte l’idée du bandit à ce contexte; l’article original de Kocsis et Szepesvári (2006) développe l’analyse. Nous utilisons la formule de sélection sans exiger les preuves de convergence ou de regret.\nSi deux enfants ont la même moyenne, leurs primes décident de la comparaison et favorisent le moins visité pour C&gt;0. Des moyennes égales constituent un cas particulier utile, et non une condition de l’exploration. Une prime suffisamment grande peut aussi compenser une moyenne actuelle plus faible."
+  },
+  {
+    "objectID": "lectures/23/slides.html#exploration-scale",
+    "href": "lectures/23/slides.html#exploration-scale",
+    "title": "Recherche arborescente de Monte-Carlo : échantillonnage et exploration guidée",
+    "section": "Recuit simulé et échelle des récompenses",
+    "text": "Recuit simulé et échelle des récompenses\nPour un problème de minimisation, soit \\Delta E=E_{\\text{new}}-E_{\\text{old}}.\n\nSi \\Delta E\\leq0, accepter le candidat.\nSi \\Delta E&gt;0, accepter avec la probabilité\n\n\np=\\exp(-\\Delta E/T).\n\n\nLa température doit être interprétée relativement à la taille des différences d’objectif. Une température élevée par rapport aux dégradations typiques permet assez souvent des déplacements qui dégradent même substantiellement l’objectif. Une température plus petite les rend moins probables. Pour une température positive, la règle d’acceptation rend les grandes dégradations peu probables, plutôt que d’imposer un seuil strict.\nUn exemple concret de calibration. Une cible initiale illustrative est l’acceptation de 60 à 80 % des propositions qui dégradent l’objectif. Pour une augmentation représentative du coût et une probabilité cible p_0, réarranger la règle d’acceptation donne\n\nT_0=-\\frac{\\Delta E}{\\ln p_0}.\n\nPour \\Delta E=10 et p_0=0.80, cela donne T_0\\approx44.8 dans les unités de l’objectif. Doubler l’augmentation du coût exige de doubler la température pour préserver cette probabilité d’acceptation. La cible exprime une quantité souhaitée d’exploration initiale; le pourcentage n’est pas une recommandation universelle.\nCalibrer un échantillon. Donner à un déplacement représentatif une probabilité d’acceptation de 80 % diffère du fait de fixer à 80 % la probabilité moyenne sur un ensemble de propositions qui dégradent l’objectif. Le devoir 4 utilise cette seconde approche avec un échantillon pilote d’augmentations du coût; suivez sa procédure publiée. Cette cible ne concerne que les déplacements qui dégradent l’objectif. Ceux qui améliorent l’objectif ou préservent le coût sont toujours acceptés.\nLe C de UCT a lui aussi un sens relatif à l’échelle des récompenses : il détermine dans quelle mesure une prime peut compenser une différence entre les moyennes actuelles. La ressemblance concerne l’échelle et l’exploration, et non une équivalence entre les algorithmes."
+  },
+  {
+    "objectID": "lectures/23/slides.html#deux-mécanismes-dexploration-différents",
+    "href": "lectures/23/slides.html#deux-mécanismes-dexploration-différents",
+    "title": "Recherche arborescente de Monte-Carlo : échantillonnage et exploration guidée",
+    "section": "Deux mécanismes d’exploration différents",
+    "text": "Deux mécanismes d’exploration différents\n\n\n\n\n\n\n\nRecuit simulé\nMCTS avec UCT\n\n\n\n\nUne seule trajectoire de recherche courante\nUne structure de recherche mémorisée et ramifiée\n\n\nL’évolution de la température est explicitement définie\nC peut rester fixe\n\n\nDes dégradations peuvent être acceptées\nLes actions moins échantillonnées reçoivent une prime de sélection\n\n\n\n\nMême avec C fixe, la prime d’un enfant change avec ses propres visites et celles de son parent. Pour un enfant visité régulièrement, elle diminue souvent. Pour un enfant délaissé, elle augmente à mesure que le parent continue d’être visité. Ce mécanisme n’est pas un calendrier de refroidissement fixe."
+  },
+  {
+    "objectID": "lectures/23/slides.html#quand-lexploration-peut-elle-lemporter-sur-la-moyenne-la-plus-élevée",
+    "href": "lectures/23/slides.html#quand-lexploration-peut-elle-lemporter-sur-la-moyenne-la-plus-élevée",
+    "title": "Recherche arborescente de Monte-Carlo : échantillonnage et exploration guidée",
+    "section": "Quand l’exploration peut-elle l’emporter sur la moyenne la plus élevée?",
+    "text": "Quand l’exploration peut-elle l’emporter sur la moyenne la plus élevée?\nL’enfant 2 est sélectionné plutôt que l’enfant 1 lorsque\n\n\\overline V_2+C\\sqrt{\\frac{\\ln N}{n_2}}&gt;\n\\overline V_1+C\\sqrt{\\frac{\\ln N}{n_1}}.\n\nDe manière équivalente,\n\n\\overline V_2-\\overline V_1&gt;\nC\\left(\\sqrt{\\frac{\\ln N}{n_1}}-\n\\sqrt{\\frac{\\ln N}{n_2}}\\right).\n\n\nPour un enfant 2 moins visité, le membre de droite est négatif. Sa moyenne actuelle peut donc être inférieure à celle de l’enfant 1 tout en satisfaisant l’inégalité. Augmenter C augmente l’influence de la différence de primes. Multiplier les retours et C par le même facteur positif préserve ces comparaisons."
+  },
+  {
+    "objectID": "lectures/23/slides.html#small-and-large-c",
+    "href": "lectures/23/slides.html#small-and-large-c",
+    "title": "Recherche arborescente de Monte-Carlo : échantillonnage et exploration guidée",
+    "section": "Petites et grandes valeurs de C",
+    "text": "Petites et grandes valeurs de C\n\nC=0 : après l’expansion initiale des coups non essayés, la sélection est gloutonne selon les moyennes actuelles.\nGrand C : le déséquilibre des visites a plus d’influence par rapport aux moyennes actuelles.\nValeurs intermédiaires : étudier le compromis avec un budget précisé.\n\n\nPetit C. Des simulations initiales chanceuses ou malchanceuses peuvent avoir une influence durable, car la sélection revisite les branches actuellement favorisées. Lorsque les estimations des simulations sont relativement peu bruitées et que les bonnes actions sont faciles à distinguer, une constante plus petite peut concentrer un budget limité sur ces actions. Si les estimations initiales sont peu fiables, le même engagement précoce peut laisser une action réellement forte insuffisamment étudiée.\nGrand C. La recherche tend à répartir davantage de simulations entre les possibilités. Cela peut recueillir de l’information utile lorsque les simulations sont bruitées, tout en consacrant davantage d’un budget limité à des actions dont les moyennes semblent actuellement faibles. La forme de l’arbre et le niveau de jeu dépendent toujours de la position et du budget.\nExpansion initiale. L’implémentation de la présentation 24 essaie chaque action légale non essayée avant de choisir parmi les enfants avec UCT. Même C=0 ne supprime pas cette expansion initiale. Un petit budget de simulations peut être consacré presque entièrement aux premières visites.\nUn compromis intermédiaire. Si un engagement précoce manque de bonnes possibilités tandis qu’un échantillonnage très large laisse les branches prometteuses insuffisamment étudiées, une valeur intermédiaire peut donner un taux de victoire supérieur à ceux des deux extrêmes. Ce sommet éventuel est une question empirique, et non une courbe garantie. Une bonne valeur peut changer avec le bruit des simulations et le budget de calcul.\nQuoi observer. Gardez fixes la position, l’échelle des récompenses, l’adversaire et le budget de simulations. Comparez les nombres de visites à la racine, la largeur et la profondeur de l’arbre, ainsi que les victoires, parties nulles et défaites avec différents germes. Ces observations montrent à la fois où le calcul est consacré et si cette répartition améliore le jeu. Les constantes numériques sont des réglages à étudier, et non des recommandations universelles."
+  },
+  {
+    "objectID": "lectures/23/slides.html#une-autre-convention-de-comptage-des-victoires",
+    "href": "lectures/23/slides.html#une-autre-convention-de-comptage-des-victoires",
+    "title": "Recherche arborescente de Monte-Carlo : échantillonnage et exploration guidée",
+    "section": "Une autre convention de comptage des victoires",
+    "text": "Une autre convention de comptage des victoires\n\n\n\n\n\n\n\nCette figure du manuel utilise une convention de comptage des victoires qui alterne avec les joueurs. Sur le chemin illustré, 27/35 devient 28/36 et 60/79 devient 61/80; 16/53 devient 16/54 et 37/100 devient 37/101. Chaque nœud visité reçoit une visite supplémentaire, tandis que seuls les nœuds comptant les victoires du joueur gagnant reçoivent une victoire supplémentaire.\nLes fractions ne sont donc pas toutes des taux de victoire d’un même joueur noir. Leur interprétation doit suivre la convention des joueurs de la figure. L’implémentation de la présentation 24 mémorise plutôt des retours signés du point de vue du joueur dont c’est le tour. Les deux exigent un traitement explicite du point de vue; leurs étiquettes numériques ne doivent pas être mélangées sans conversion.\n\n\nRussell et Norvig (2020), figure 5.10. Pour la victoire des noirs illustrée, quels numérateurs changent? Quels dénominateurs changent?"
+  },
+  {
+    "objectID": "lectures/23/slides.html#fonctions-de-tracé",
+    "href": "lectures/23/slides.html#fonctions-de-tracé",
+    "title": "Recherche arborescente de Monte-Carlo : échantillonnage et exploration guidée",
+    "section": "Fonctions de tracé",
+    "text": "Fonctions de tracé\n\n\nCode\nimport math\nimport random\nimport numpy as np\nimport matplotlib.pyplot as plt"
+  },
+  {
+    "objectID": "lectures/23/slides.html#croissance-logarithmique",
+    "href": "lectures/23/slides.html#croissance-logarithmique",
+    "title": "Recherche arborescente de Monte-Carlo : échantillonnage et exploration guidée",
+    "section": "Croissance logarithmique",
+    "text": "Croissance logarithmique\n\n\nCode\nn_values = np.arange(1, 10_001)\nplt.figure(figsize=(8, 4))\nplt.plot(n_values, np.log(n_values), label=r\"$\\ln N$\")\nplt.xlabel(\"N\")\nplt.ylabel(r\"$\\ln N$\")\nplt.title(\"Le numérateur croît lentement; il ne diminue pas\")\nplt.grid(True)\nplt.legend()\nplt.tight_layout()\nplt.show()\nplt.close()\nprint(\"ln(100), ln(1000), ln(10000):\", np.log([100, 1000, 10000]))\n\n\n\n\n\n\n\n\n\nln(100), ln(1000), ln(10000): [4.60517019 6.90775528 9.21034037]\n\n\n\nLe logarithme croît lentement, mais il croît. Garder fixe le nombre de visites d’un enfant tout en augmentant celui du parent augmente sa prime d’exploration. Ce graphique isole le numérateur; une recherche réelle modifie aussi les visites des enfants."
+  },
+  {
+    "objectID": "lectures/23/slides.html#prime-dexploration-pour-des-nombres-de-visites-réalisables",
+    "href": "lectures/23/slides.html#prime-dexploration-pour-des-nombres-de-visites-réalisables",
+    "title": "Recherche arborescente de Monte-Carlo : échantillonnage et exploration guidée",
+    "section": "Prime d’exploration pour des nombres de visites réalisables",
+    "text": "Prime d’exploration pour des nombres de visites réalisables\n\n\nCode\ndef plot_exploration_bonus(max_visits):\n    \"\"\"Tracer la prime lorsque les visites de l’enfant ne dépassent pas celles du parent.\"\"\"\n    visits = np.arange(1, max_visits + 1)\n    parent_visits, child_visits = np.meshgrid(visits, visits)\n    bonus = math.sqrt(2) * np.sqrt(\n        np.log(parent_visits) / child_visits\n    )\n    bonus = np.ma.masked_where(child_visits &gt; parent_visits, bonus)\n    fig, ax = plt.subplots(figsize=(7, 4))\n    contour = ax.contourf(\n        parent_visits, child_visits, bonus, levels=15, cmap=\"viridis\"\n    )\n    fig.colorbar(contour, ax=ax, label=\"Prime d’exploration\")\n    ax.set_xlabel(\"Visites du parent N\")\n    ax.set_ylabel(\"Visites de l’enfant n\")\n    ax.set_title(f\"Prime pour 1 ≤ n ≤ N ≤ {max_visits}\")\n    fig.tight_layout()\n    plt.show()\n    plt.close(fig)\n\n\nplot_exploration_bonus(10)"
+  },
+  {
+    "objectID": "lectures/23/slides.html#prime-dexploration-à-une-plus-grande-échelle",
+    "href": "lectures/23/slides.html#prime-dexploration-à-une-plus-grande-échelle",
+    "title": "Recherche arborescente de Monte-Carlo : échantillonnage et exploration guidée",
+    "section": "Prime d’exploration à une plus grande échelle",
+    "text": "Prime d’exploration à une plus grande échelle\n\n\nCode\nplot_exploration_bonus(100)\n\n\n\n\n\n\n\n\n\n\nLa région vide correspond à n&gt;N, ce qui n’est pas une relation possible entre les nombres de visites enfant/parent dans l’arbre simple. Comparez une coupe verticale, où N est fixe, à une coupe horizontale, où n est fixe. Les variations correspondantes de la prime sont de sens opposés."
+  },
+  {
+    "objectID": "lectures/23/slides.html#intégration-numérique-avec-davantage-déchantillons",
+    "href": "lectures/23/slides.html#intégration-numérique-avec-davantage-déchantillons",
+    "title": "Recherche arborescente de Monte-Carlo : échantillonnage et exploration guidée",
+    "section": "Intégration numérique avec davantage d’échantillons",
+    "text": "Intégration numérique avec davantage d’échantillons\n\n\nCode\ndef monte_carlo_integrate(f, a, b, n_samples, seed=None):\n    \"\"\"Estimer une intégrale à l’aide d’échantillons uniformes indépendants.\"\"\"\n    rng = random.Random(seed)\n    total = 0.0\n    for _ in range(n_samples):\n        total += f(rng.uniform(a, b))\n    return (b - a) * total / n_samples\n\n\nfor n in (100, 1_000, 10_000, 100_000):\n    estimate = monte_carlo_integrate(math.sin, 0.0, math.pi, n, seed=0)\n    print(\n        f\"n = {n:6d}; estimation = {estimate:.6f}; \"\n        f\"erreur absolue = {abs(2.0 - estimate):.6f}\"\n    )\n\n\nn =    100; estimation = 2.080957; erreur absolue = 0.080957\nn =   1000; estimation = 1.992136; erreur absolue = 0.007864\nn =  10000; estimation = 2.007041; erreur absolue = 0.007041\nn = 100000; estimation = 1.996149; erreur absolue = 0.003851\n\n\n\nIl s’agit d’estimations pour plusieurs nombres d’échantillons avec des échantillons reproductibles. L’erreur absolue ne diminue pas nécessairement à chaque nombre affiché. Davantage d’observations et l’amélioration monotone d’une estimation observée sont des affirmations différentes."
+  },
+  {
+    "objectID": "lectures/23/index.html#se-préparer",
+    "href": "lectures/23/index.html#se-préparer",
+    "title": "Recherche arborescente de Monte-Carlo : échantillonnage et exploration guidée",
+    "section": "Se préparer",
+    "text": "Se préparer\n\nRussell et Norvig (2020), pages 161-164"
+  },
+  {
+    "objectID": "lectures/23/index.html#sexercer",
+    "href": "lectures/23/index.html#sexercer",
+    "title": "Recherche arborescente de Monte-Carlo : échantillonnage et exploration guidée",
+    "section": "S’exercer",
+    "text": "S’exercer\n\nDistinguer la politique d’arbre, la politique de simulation et la valeur d’une position.\nPrédire quel enfant reçoit la prochaine simulation, puis mettre à jour les nombres de visites et les retours cumulés le long du chemin visité.\nExpliquer en quoi l’augmentation du nombre de visites d’un enfant diffère de celle de son parent dans le terme d’exploration de UCT.\nDistinguer la sélection d’un enfant pendant la recherche du choix du coup à jouer à l’expiration du budget.\nExpliquer pourquoi un retour moyen actuel est une estimation plutôt qu’une garantie minimax.\nDiscuter de la manière dont le bruit des simulations et un budget fixe peuvent favoriser différentes constantes d’exploration.\nConsulter l’annexe pour la discussion détaillée sur l’échelle des récompenses, l’analogie avec le recuit simulé et l’exemple de calibration de la température, ainsi que les exemples d’intégration numérique."
+  },
+  {
+    "objectID": "lectures/23/index.html#prochaine-présentation",
+    "href": "lectures/23/index.html#prochaine-présentation",
+    "title": "Recherche arborescente de Monte-Carlo : échantillonnage et exploration guidée",
+    "section": "Prochaine présentation",
+    "text": "Prochaine présentation\nLa présentation 24 relie les quatre étapes à une implémentation, à des expériences contrôlées et à des statistiques de recherche persistantes."
   }
 ]

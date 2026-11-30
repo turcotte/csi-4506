@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>Recherche arborescente de Monte-Carlo – CSI 4506 - Automne 2026</title>
+<title>Recherche arborescente de Monte-Carlo : échantillonnage et exploration guidée – CSI 4506 - Automne 2026</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -97,8 +97,8 @@ div.csl-indent {
 }</script>
 
 
-<meta property="og:title" content="Recherche arborescente de Monte-Carlo – CSI 4506 - Automne 2026">
-<meta property="og:description" content="CSI4506 Introduction à l’intelligence artificielle">
+<meta property="og:title" content="Recherche arborescente de Monte-Carlo : échantillonnage et exploration guidée – CSI 4506 - Automne 2026">
+<meta property="og:description" content="CSI 4506 Introduction à l’intelligence artificielle">
 <meta property="og:site_name" content="CSI 4506 - Automne 2026">
 </head>
 
@@ -421,8 +421,10 @@ div.csl-indent {
     <h2 id="toc-title">Sur cette page</h2>
    
   <ul>
-  <li><a href="#préparer" id="toc-préparer" class="nav-link active" data-scroll-target="#préparer">Préparer</a></li>
+  <li><a href="#se-préparer" id="toc-se-préparer" class="nav-link active" data-scroll-target="#se-préparer">Se préparer</a></li>
   <li><a href="#participer" id="toc-participer" class="nav-link" data-scroll-target="#participer">Participer</a></li>
+  <li><a href="#sexercer" id="toc-sexercer" class="nav-link" data-scroll-target="#sexercer">S’exercer</a></li>
+  <li><a href="#prochaine-présentation" id="toc-prochaine-présentation" class="nav-link" data-scroll-target="#prochaine-présentation">Prochaine présentation</a></li>
   </ul>
 </nav>
     </div>
@@ -432,8 +434,8 @@ div.csl-indent {
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title">Recherche arborescente de Monte-Carlo</h1>
-<p class="subtitle lead">CSI4506 Introduction à l’intelligence artificielle</p>
+<h1 class="title">Recherche arborescente de Monte-Carlo : échantillonnage et exploration guidée</h1>
+<p class="subtitle lead">CSI 4506 Introduction à l’intelligence artificielle</p>
 </div>
 
 
@@ -460,12 +462,12 @@ Important
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>Pour des informations détaillées concernant <strong>l’évaluation du cours CSI 4106</strong>, veuillez consulter la page <a href="../../course-eval">évaluation de cours</a>. La période d’évaluation pour le trimestre d’automne est prévue du <strong>23 novembre au 4 décembre 2026</strong>.</p>
-<p><strong>Échéance</strong> : Le devoir 4 doit être soumis au plus tard le 9 décembre 2026 à 23 heures. Veuillez consulter l’énoncé du devoir disponible sur Brightspace.</p>
+<p>Pour obtenir des renseignements détaillés sur l’<strong>évaluation du cours CSI 4506</strong>, consultez la page Web sur l’<a href="../../course-eval">évaluation du cours</a>. La période d’évaluation du trimestre d’automne est prévue du <strong>23 novembre au 4 décembre 2026</strong>.</p>
+<p><strong>Échéance :</strong> Le devoir 4 doit être remis individuellement au plus tard le 9 décembre 2026 à 23 h. Consultez l’énoncé publié et les instructions d’accès sur Brightspace.</p>
 </div>
 </div>
-<section id="préparer" class="level2">
-<h2 class="anchored" data-anchor-id="préparer">Préparer</h2>
+<section id="se-préparer" class="level2">
+<h2 class="anchored" data-anchor-id="se-préparer">Se préparer</h2>
 <ul>
 <li><span class="citation" data-cites="Russell:2020aa">Russell et Norvig (<a href="#ref-Russell:2020aa" role="doc-biblioref">2020</a>)</span>, pages 161-164</li>
 </ul>
@@ -473,8 +475,24 @@ Important
 <section id="participer" class="level2">
 <h2 class="anchored" data-anchor-id="participer">Participer</h2>
 <ul>
-<li><a href="slides.html">présentation</a> (<a href="slides.pdf">PDF</a>, <a href="slides.ipynb" download="csi4506_lecture-23.ipynb">Jupyter Notebook</a>)</li>
+<li><a href="slides.html">diapositives</a> (<a href="slides.pdf">PDF</a>, <a href="slides.ipynb" download="csi4506_slides-23.ipynb">carnet Jupyter</a>)</li>
 </ul>
+</section>
+<section id="sexercer" class="level2">
+<h2 class="anchored" data-anchor-id="sexercer">S’exercer</h2>
+<ul>
+<li>Distinguer la politique d’arbre, la politique de simulation et la valeur d’une position.</li>
+<li>Prédire quel enfant reçoit la prochaine simulation, puis mettre à jour les nombres de visites et les retours cumulés le long du chemin visité.</li>
+<li>Expliquer en quoi l’augmentation du nombre de visites d’un enfant diffère de celle de son parent dans le terme d’exploration de UCT.</li>
+<li>Distinguer la sélection d’un enfant pendant la recherche du choix du coup à jouer à l’expiration du budget.</li>
+<li>Expliquer pourquoi un retour moyen actuel est une estimation plutôt qu’une garantie minimax.</li>
+<li>Discuter de la manière dont le bruit des simulations et un budget fixe peuvent favoriser différentes constantes d’exploration.</li>
+<li>Consulter l’annexe pour la discussion détaillée sur l’échelle des récompenses, l’analogie avec le recuit simulé et l’exemple de calibration de la température, ainsi que les exemples d’intégration numérique.</li>
+</ul>
+</section>
+<section id="prochaine-présentation" class="level2">
+<h2 class="anchored" data-anchor-id="prochaine-présentation">Prochaine présentation</h2>
+<p>La <a href="../../lectures/24/index.html">présentation 24</a> relie les quatre étapes à une implémentation, à des expériences contrôlées et à des statistiques de recherche persistantes.</p>
 
 
 
