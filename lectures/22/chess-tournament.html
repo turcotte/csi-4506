@@ -4563,7 +4563,7 @@ window.Quarto = {
 <h2 class="anchored" data-anchor-id="préparation">Préparation</h2>
 <p>Ce carnet s’exécute indépendamment de celui de la présentation. Dans votre environnement Python, installez les dépendances une seule fois, puis sélectionnez le noyau de cet environnement. Le paquet nommé <code>chess</code> fournit la bibliothèque <code>python-chess</code>.</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="ex">python</span> <span class="at">-m</span> pip install chess resvg-py ipykernel</span></code></pre></div><button title="Copier vers le presse-papier" class="code-copy-button"><i class="bi"></i></button></div>
-<div id="imports" class="cell" data-execution_count="2">
+<div id="imports" class="cell" data-execution_count="1">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb2"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> dataclasses <span class="im">import</span> dataclass</span>
 <span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> itertools <span class="im">import</span> combinations</span>
 <span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> math</span>
@@ -4577,7 +4577,7 @@ window.Quarto = {
 <span id="cb2-11"><a href="#cb2-11" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb2-12"><a href="#cb2-12" aria-hidden="true" tabindex="-1"></a>SEED <span class="op">=</span> <span class="dv">4106</span></span></code></pre></div><button title="Copier vers le presse-papier" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
-<div id="display-helpers" class="cell" data-execution_count="3">
+<div id="display-helpers" class="cell" data-execution_count="2">
 <details class="code-fold">
 <summary>Affichage des échiquiers et des tableaux compacts</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb3"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> board_image(position, size<span class="op">=</span><span class="dv">360</span>, lastmove<span class="op">=</span><span class="va">None</span>):</span>
@@ -4680,7 +4680,7 @@ window.Quarto = {
 h_W(s)=\sum_p w_p\bigl(N_W(p,s)-N_B(p,s)\bigr).
 </span></p>
 <p>Ces poids constituent une référence simple, et non une mesure exacte de la force d’une position. Les rois sont omis : ils ne peuvent pas être capturés dans une partie légale, et l’échec et mat est traité comme une issue terminale.</p>
-<div id="material-evaluation" class="cell" data-execution_count="4">
+<div id="material-evaluation" class="cell" data-execution_count="3">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb4"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a>PIECE_VALUES <span class="op">=</span> {</span>
 <span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a>    chess.PAWN: <span class="dv">1</span>,</span>
 <span id="cb4-3"><a href="#cb4-3" aria-hidden="true" tabindex="-1"></a>    chess.KNIGHT: <span class="dv">3</span>,</span>
@@ -4741,8 +4741,8 @@ h_W(s)=\sum_p w_p\bigl(N_W(p,s)-N_B(p,s)\bigr).
 </table>
 <p>Les scores de victoire et de défaite dominent tout score matériel possible. Leur grandeur est une convention d’utilité, et non une prédiction du nombre de pièces qui seront gagnées. <strong>Vérifiez l’issue terminale avant d’appliquer la limite de profondeur.</strong> Un échec et mat à l’horizon reste un échec et mat.</p>
 <p>Nous utilisons <code>position.outcome()</code> pour demander à la bibliothèque si la partie est terminée. Les mêmes règles de fin de partie s’appliquent à la recherche et aux parties jouées. L’<a href="#game-ending-rules">annexe</a> précise les règles de partie nulle.</p>
-<p>La fonction auxiliaire ci-dessous propose trois <strong>ordres des coups</strong> : l’ordre généré par la bibliothèque, un mélange aléatoire avec une graine fixe et les prises avant les autres coups. Elle modifie le premier coup légal examiné, et non les coups autorisés. Nous comparerons ces ordres après le tournoi de référence.</p>
-<div id="move-ordering" class="cell" data-execution_count="5">
+<p>La fonction auxiliaire ci-dessous propose trois <strong>ordres des coups</strong> : l’ordre généré par la bibliothèque, un mélange aléatoire avec un germe fixe et les prises avant les autres coups. Elle modifie le premier coup légal examiné, et non les coups autorisés. Nous comparerons ces ordres après le tournoi de référence.</p>
+<div id="move-ordering" class="cell" data-execution_count="4">
 <details class="code-fold">
 <summary>Ordres généré, mélangé et avec priorité aux prises</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb5"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> ordered_moves(position, ordering, rng, shuffle<span class="op">=</span><span class="va">False</span>):</span>
@@ -4755,7 +4755,7 @@ h_W(s)=\sum_p w_p\bigl(N_W(p,s)-N_B(p,s)\bigr).
 <span id="cb5-8"><a href="#cb5-8" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> moves</span></code></pre></div><button title="Copier vers le presse-papier" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
 </div>
-<div id="alpha-beta" class="cell" data-execution_count="6">
+<div id="alpha-beta" class="cell" data-execution_count="5">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb6"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a>WIN_SCORE <span class="op">=</span> <span class="dv">1000</span></span>
 <span id="cb6-2"><a href="#cb6-2" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb6-3"><a href="#cb6-3" aria-hidden="true" tabindex="-1"></a></span>
@@ -4829,8 +4829,8 @@ h_W(s)=\sum_p w_p\bigl(N_W(p,s)-N_B(p,s)\bigr).
 <section id="deux-joueurs-une-interface-de-choix-de-coup" class="level2">
 <h2 class="anchored" data-anchor-id="deux-joueurs-une-interface-de-choix-de-coup">Deux joueurs, une interface de choix de coup</h2>
 <p>Les deux joueurs implémentent <code>select_move(position)</code>. Cette méthode retourne un coup et quelques statistiques sans modifier la position fournie.</p>
-<p>Le joueur aléatoire choisit uniformément parmi les coups légaux. Le joueur alpha–bêta évalue chaque coup à la racine, sauf lorsqu’une recherche prouve que certains de ses descendants ne sont pas pertinents. Dans les parties, il mélange les coups de la <strong>racine</strong> avec son propre générateur initialisé par une graine avant d’appliquer l’ordre choisi. Il conserve le premier coup strictement meilleur. Lorsque les prises sont prioritaires, le mélange fait varier les égalités dans les groupes de prises et d’autres coups. Les comparaisons contrôlées désactivent ce mélange supplémentaire à la racine.</p>
-<div id="players" class="cell" data-execution_count="7">
+<p>Le joueur aléatoire choisit uniformément parmi les coups légaux. Le joueur alpha–bêta évalue chaque coup à la racine, sauf lorsqu’une recherche prouve que certains de ses descendants ne sont pas pertinents. Dans les parties, il mélange les coups de la <strong>racine</strong> avec son propre générateur initialisé par un germe avant d’appliquer l’ordre choisi. Il conserve le premier coup strictement meilleur. Lorsque les prises sont prioritaires, le mélange fait varier les égalités dans les groupes de prises et d’autres coups. Les comparaisons contrôlées désactivent ce mélange supplémentaire à la racine.</p>
+<div id="players" class="cell" data-execution_count="6">
 <details class="code-fold">
 <summary>Joueurs aléatoire et alpha–bêta</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb7"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a><span class="at">@dataclass</span></span>
@@ -4908,7 +4908,7 @@ h_W(s)=\sum_p w_p\bigl(N_W(p,s)-N_B(p,s)\bigr).
 <section id="prédiction-les-blancs-doivent-ils-prendre-la-tour" class="level2">
 <h2 class="anchored" data-anchor-id="prédiction-les-blancs-doivent-ils-prendre-la-tour">Prédiction : les Blancs doivent-ils prendre la tour?</h2>
 <p>Cette position contient <strong>quatre pièces</strong> : la dame blanche en <code>d1</code> et le roi blanc en <code>e1</code>, ainsi que la tour noire en <code>d8</code> et le roi noir en <code>e8</code>. <strong>Que choisira une recherche à un demi-coup? Considérer une réponse de plus pourrait-il modifier ce choix?</strong></p>
-<div id="cell-lookahead-position" class="cell" data-execution_count="8">
+<div id="cell-lookahead-position" class="cell" data-execution_count="7">
 <details class="code-fold">
 <summary>Construire la position à quatre pièces</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb8"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a>trap <span class="op">=</span> chess.Board(<span class="st">&quot;3rk3/8/8/8/8/8/8/3QK3 w - - 0 1&quot;</span>)</span>
@@ -4922,7 +4922,7 @@ h_W(s)=\sum_p w_p\bigl(N_W(p,s)-N_B(p,s)\bigr).
 </div>
 </div>
 </div>
-<div id="lookahead-comparison" class="cell" data-execution_count="9">
+<div id="lookahead-comparison" class="cell" data-execution_count="8">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb9"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a>lookahead_results <span class="op">=</span> []</span>
 <span id="cb9-2"><a href="#cb9-2" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> depth <span class="kw">in</span> (<span class="dv">1</span>, <span class="dv">2</span>):</span>
 <span id="cb9-3"><a href="#cb9-3" aria-hidden="true" tabindex="-1"></a>    player <span class="op">=</span> AlphaBetaPlayer(seed<span class="op">=</span>SEED, depth<span class="op">=</span>depth)</span>
@@ -4945,7 +4945,7 @@ h_W(s)=\sum_p w_p\bigl(N_W(p,s)-N_B(p,s)\bigr).
 <p>À la profondeur 1, la dame blanche va directement de <code>d1</code> à <code>d8</code> et prend la tour noire. Les pièces restantes donnent aux Blancs un avantage apparent de 9. Considérer une réponse de plus révèle le problème : le roi noir peut passer de la case voisine <code>e8</code> à <code>d8</code> et prendre la dame blanche. Il ne reste que les rois, et la bibliothèque reconnaît une partie nulle. Garder à la fois la dame et la tour sur l’échiquier permet plutôt de conserver l’avantage des Blancs de <span class="math inline">9-5=4</span>.</p>
 <p>La recherche plus profonde n’a pas modifié l’heuristique. Elle l’applique après avoir considéré la réponse adverse. Un problème semblable peut survenir à tout horizon fixe lorsqu’une continuation importante se trouve juste au-delà.</p>
 <p>Les vérifications repliées utilisent aussi une position à <strong>neuf pièces</strong> où un coup gagne par échec et mat, dans les deux orientations de couleurs, ainsi qu’un pat à <strong>trois pièces</strong>. Ce sont des vérifications individuelles de correction, et non des parties de tournoi.</p>
-<div id="search-checks" class="cell" data-execution_count="10">
+<div id="search-checks" class="cell" data-execution_count="9">
 <details class="code-fold">
 <summary>Vérifier les signes, les issues et la restauration des états</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb11"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb11-1"><a href="#cb11-1" aria-hidden="true" tabindex="-1"></a><span class="cf">assert</span> material_score(trap) <span class="op">==</span> <span class="dv">4</span></span>
@@ -4985,7 +4985,7 @@ h_W(s)=\sum_p w_p\bigl(N_W(p,s)-N_B(p,s)\bigr).
 <h2 class="anchored" data-anchor-id="jouer-une-partie">Jouer une partie</h2>
 <p>Le gestionnaire alterne les tours et s’arrête à une issue automatique ou après <code>max_plies</code> <strong>demi-coups supplémentaires</strong> à partir de la position de départ. Atteindre cette limite expérimentale produit une partie <strong>inachevée</strong>, notée <code>*</code>. Un avantage matériel à ce moment n’est pas une victoire aux échecs.</p>
 <p>Nous comptons les appels récursifs de recherche, y compris les racines, les positions terminales et les états répétés. Les évaluations heuristiques comptent seulement les états non terminaux à la limite de profondeur. Le joueur aléatoire n’effectue aucune recherche récursive; ses compteurs de recherche sont donc nuls.</p>
-<div id="game-runner" class="cell" data-execution_count="11">
+<div id="game-runner" class="cell" data-execution_count="10">
 <details class="code-fold">
 <summary>Alterner les coups et consigner le résultat et le coût du calcul</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb13"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb13-1"><a href="#cb13-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> play_game(start, white, black, max_plies<span class="op">=</span><span class="dv">120</span>):</span>
@@ -5095,13 +5095,13 @@ h_W(s)=\sum_p w_p\bigl(N_W(p,s)-N_B(p,s)\bigr).
 </tr>
 </tbody>
 </table>
-<p>Chaque partie crée de nouveaux joueurs avec des graines aléatoires fixes et indépendantes. Ces graines déterminent les choix du joueur aléatoire et le départage des égalités du joueur effectuant une recherche. Réexécuter la même configuration reproduit les six mêmes parties et les mêmes décomptes de recherche; les temps écoulés varient.</p>
-<div id="tournament-configuration" class="cell" data-execution_count="12">
+<p>Chaque partie crée de nouveaux joueurs avec des germes aléatoires fixes et indépendants. Ces germes déterminent les choix du joueur aléatoire et le départage des égalités du joueur effectuant une recherche. Réexécuter la même configuration reproduit les six mêmes parties et les mêmes décomptes de recherche; les temps écoulés varient.</p>
+<div id="tournament-configuration" class="cell" data-execution_count="11">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb14"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb14-1"><a href="#cb14-1" aria-hidden="true" tabindex="-1"></a>SEARCH_DEPTH <span class="op">=</span> <span class="dv">2</span></span>
 <span id="cb14-2"><a href="#cb14-2" aria-hidden="true" tabindex="-1"></a>MAX_PLIES <span class="op">=</span> <span class="dv">120</span></span></code></pre></div><button title="Copier vers le presse-papier" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 <p>La préparation repliée crée les échiquiers de départ et les fonctions servant à créer de nouveaux joueurs. Les séquences d’ouverture préparent simplement les échiquiers affichés ci-dessous; les algorithmes choisissent les coups suivants.</p>
-<div id="tournament-setup" class="cell" data-execution_count="13">
+<div id="tournament-setup" class="cell" data-execution_count="12">
 <details class="code-fold">
 <summary>Positions de départ et fonctions de création de joueurs</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb15"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb15-1"><a href="#cb15-1" aria-hidden="true" tabindex="-1"></a>OPENINGS <span class="op">=</span> {</span>
@@ -5121,7 +5121,7 @@ h_W(s)=\sum_p w_p\bigl(N_W(p,s)-N_B(p,s)\bigr).
 <section id="nos-trois-échiquiers-de-départ" class="level3">
 <h3 class="anchored" data-anchor-id="nos-trois-échiquiers-de-départ">Nos trois échiquiers de départ</h3>
 <p>Les trois échiquiers possèdent <strong>32 pièces</strong>, et <strong>les Blancs ont le trait</strong>. Dans les deux derniers, chaque camp a déjà joué deux coups prédéterminés. Aucune pièce n’a été prise. Les joueurs informatiques prennent la relève à partir de ces positions.</p>
-<div id="cell-starting-boards" class="cell" data-execution_count="14">
+<div id="cell-starting-boards" class="cell" data-execution_count="13">
 <details class="code-fold">
 <summary>Construire et afficher les trois échiquiers de départ</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb16"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb16-1"><a href="#cb16-1" aria-hidden="true" tabindex="-1"></a>starting_positions <span class="op">=</span> {}</span>
@@ -5149,8 +5149,8 @@ h_W(s)=\sum_p w_p\bigl(N_W(p,s)-N_B(p,s)\bigr).
 <li><strong>Pion dame :</strong> le <strong>gambit dame refusé</strong> (<em>Queen’s Gambit Declined</em>). Chaque camp a avancé deux pions. <a href="https://github.com/lichess-org/chess-openings/blob/master/d.tsv" class="external" data-icon="true">Classification des ouvertures de Lichess</a>.</li>
 </ul>
 <p>Les noms des ouvertures servent d’étiquettes pour ces échiquiers de départ. Les comparaisons ne nécessitent aucune connaissance de la théorie des ouvertures.</p>
-<p>Le gestionnaire ci-dessous joue chaque paire avec échange des couleurs. Une fonction de création de joueur retourne un nouveau joueur avec sa propre graine pour chaque partie.</p>
-<div id="tournament-runner" class="cell" data-execution_count="15">
+<p>Le gestionnaire ci-dessous joue chaque paire avec échange des couleurs. Une fonction de création de joueur retourne un nouveau joueur avec son propre germe pour chaque partie.</p>
+<div id="tournament-runner" class="cell" data-execution_count="14">
 <details class="code-fold">
 <summary>Jouer chaque paire dans les deux couleurs depuis chaque position</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb17"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb17-1"><a href="#cb17-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> run_tournament(openings, factories, seed, max_plies):</span>
@@ -5217,7 +5217,7 @@ h_W(s)=\sum_p w_p\bigl(N_W(p,s)-N_B(p,s)\bigr).
 </table>
 <p>Par exemple, si les Blancs sont <code>Aléatoire</code>, les Noirs <code>AB-matériel</code> et le résultat <code>0-1</code>, <strong>alpha–bêta a gagné</strong>. Le motif <code>limite de coups</code> indique que la partie a atteint notre limite expérimentale : elle est inachevée, et non nulle.</p>
 <p>Les intitulés techniques des colonnes sont conservés dans le code : <code>opening</code> indique la position de départ, <code>white</code> et <code>black</code> les joueurs, <code>result</code> le résultat, <code>reason</code> le motif d’arrêt et <code>plies</code> le nombre de demi-coups.</p>
-<div id="run-tournament" class="cell" data-execution_count="16">
+<div id="run-tournament" class="cell" data-execution_count="15">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb18"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb18-1"><a href="#cb18-1" aria-hidden="true" tabindex="-1"></a>before <span class="op">=</span> perf_counter()</span>
 <span id="cb18-2"><a href="#cb18-2" aria-hidden="true" tabindex="-1"></a>records, final_positions <span class="op">=</span> run_tournament(</span>
 <span id="cb18-3"><a href="#cb18-3" aria-hidden="true" tabindex="-1"></a>    OPENINGS, PLAYER_FACTORIES, seed<span class="op">=</span>SEED, max_plies<span class="op">=</span>MAX_PLIES</span>
@@ -5243,7 +5243,7 @@ Durée du tournoi : 0.45 secondes</code></pre>
 <section id="résultats-et-travail-de-recherche" class="level3">
 <h3 class="anchored" data-anchor-id="résultats-et-travail-de-recherche">Résultats et travail de recherche</h3>
 <p>Une partie inachevée est comptée séparément et ne rapporte aucun point de partie terminée. Parmi les parties terminées, une victoire rapporte un point et une nulle un demi-point. Comparez le nombre de parties terminées ainsi que les points. Les colonnes <code>wins</code>, <code>draws</code>, <code>losses</code> et <code>unfinished</code> comptent respectivement les victoires, les nulles, les défaites et les parties inachevées.</p>
-<div id="tournament-summary-helper" class="cell" data-execution_count="17">
+<div id="tournament-summary-helper" class="cell" data-execution_count="16">
 <details class="code-fold">
 <summary>Résumer les résultats et le travail de recherche par joueur</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb20"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb20-1"><a href="#cb20-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> summarize_tournament(records, names):</span>
@@ -5285,7 +5285,7 @@ Durée du tournoi : 0.45 secondes</code></pre>
 <span id="cb20-37"><a href="#cb20-37" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> standings, effort</span></code></pre></div><button title="Copier vers le presse-papier" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
 </div>
-<div id="tournament-summary" class="cell" data-execution_count="18">
+<div id="tournament-summary" class="cell" data-execution_count="17">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb21"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb21-1"><a href="#cb21-1" aria-hidden="true" tabindex="-1"></a>standings, effort <span class="op">=</span> summarize_tournament(records, PLAYER_FACTORIES)</span>
 <span id="cb21-2"><a href="#cb21-2" aria-hidden="true" tabindex="-1"></a>print_table(</span>
 <span id="cb21-3"><a href="#cb21-3" aria-hidden="true" tabindex="-1"></a>    standings,</span>
@@ -5305,7 +5305,7 @@ AB-matériel | 6    | 0     | 0      | 0          | 6.0
 player      | moves | nodes | evals | seconds | ms/move
 ------------+-------+-------+-------+---------+--------
 Aléatoire   | 174   | 0     | 0     | 0.003   | 0.018  
-AB-matériel | 177   | 29729 | 23189 | 0.44    | 2.486  </code></pre>
+AB-matériel | 177   | 29729 | 23189 | 0.438   | 2.475  </code></pre>
 </div>
 </div>
 <p>Ici, <code>nodes</code> compte les appels récursifs de recherche et <code>evals</code> les évaluations non terminales à la limite de profondeur. <code>ms/move</code> est le temps moyen de choix d’un coup en millisecondes.</p>
@@ -5315,7 +5315,7 @@ AB-matériel | 177   | 29729 | 23189 | 0.44    | 2.486  </code></pre>
 <section id="examiner-la-première-partie" class="level2">
 <h2 class="anchored" data-anchor-id="examiner-la-première-partie">Examiner la première partie</h2>
 <p>Nous affichons les échiquiers initial et final de la première partie prévue, quelle que soit son issue. Cela réutilise une partie enregistrée, sans en jouer une nouvelle. Comparez les pièces restantes et lisez le résultat indiqué. L’<a href="#complete-game-record">annexe</a> conserve son relevé complet pour les personnes qui souhaitent examiner les coups individuels.</p>
-<div id="inspect-game" class="cell" data-execution_count="19">
+<div id="inspect-game" class="cell" data-execution_count="18">
 <details class="code-fold">
 <summary>Afficher les échiquiers initial et final de la première partie</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb23"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb23-1"><a href="#cb23-1" aria-hidden="true" tabindex="-1"></a>example <span class="op">=</span> records[<span class="dv">0</span>]</span>
@@ -5357,14 +5357,14 @@ Position de départ :</code></pre>
 <p>Les trois ordres sont :</p>
 <ul>
 <li><code>generated</code> : l’ordre des coups légaux de la bibliothèque;</li>
-<li><code>shuffled</code> : un mélange avec une graine fixe à chaque nœud développé;</li>
+<li><code>shuffled</code> : un mélange avec un germe fixe à chaque nœud développé;</li>
 <li><code>captures</code> : les prises avant les autres coups, en conservant l’ordre de la bibliothèque dans chaque groupe.</li>
 </ul>
 <p>Une recherche avec un ordre mélangé utilise toujours alpha–bêta pour choisir un coup. Elle diffère du joueur aléatoire, qui sélectionne un coup légal sans recherche. Pour cette comparaison, <code>shuffle_root=False</code> désactive le mélange supplémentaire à la racine utilisé dans les parties; chaque ordre nommé s’applique donc aussi à la racine.</p>
 <section id="mêmes-positions-même-profondeur" class="level3">
 <h3 class="anchored" data-anchor-id="mêmes-positions-même-profondeur">Mêmes positions, même profondeur</h3>
 <p><code>Initiale</code> possède les <strong>32 pièces</strong> sur leurs cases initiales habituelles. <code>Centre</code> possède aussi les <strong>32 pièces</strong>, après que chaque camp a avancé un pion et déplacé un cavalier et un fou. <code>Piège</code> réutilise l’exemple de la dame et de la tour à <strong>quatre pièces</strong>. Chaque ligne est une recherche, et non une partie jouée ou une moyenne de recherches répétées.</p>
-<div id="ordering-positions" class="cell" data-execution_count="20">
+<div id="ordering-positions" class="cell" data-execution_count="19">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb26"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb26-1"><a href="#cb26-1" aria-hidden="true" tabindex="-1"></a>centre <span class="op">=</span> chess.Board()</span>
 <span id="cb26-2"><a href="#cb26-2" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> uci <span class="kw">in</span> (<span class="st">&quot;e2e4&quot;</span>, <span class="st">&quot;e7e5&quot;</span>, <span class="st">&quot;g1f3&quot;</span>, <span class="st">&quot;b8c6&quot;</span>, <span class="st">&quot;f1c4&quot;</span>, <span class="st">&quot;f8c5&quot;</span>):</span>
 <span id="cb26-3"><a href="#cb26-3" aria-hidden="true" tabindex="-1"></a>    centre.push_uci(uci)</span>
@@ -5376,7 +5376,7 @@ Position de départ :</code></pre>
 <span id="cb26-9"><a href="#cb26-9" aria-hidden="true" tabindex="-1"></a>}</span>
 <span id="cb26-10"><a href="#cb26-10" aria-hidden="true" tabindex="-1"></a>ORDERING_DEPTH <span class="op">=</span> <span class="dv">3</span></span></code></pre></div><button title="Copier vers le presse-papier" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
-<div id="ordering-comparison" class="cell" data-execution_count="21">
+<div id="ordering-comparison" class="cell" data-execution_count="20">
 <details class="code-fold">
 <summary>Comparer trois ordres sur les mêmes positions</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb27"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb27-1"><a href="#cb27-1" aria-hidden="true" tabindex="-1"></a>ordering_rows <span class="op">=</span> []</span>
@@ -5410,14 +5410,14 @@ Position de départ :</code></pre>
 <div class="cell-output cell-output-stdout">
 <pre><code>position | order     | move                | value | nodes | evals | ms   
 ---------+-----------+---------------------+-------+-------+-------+------
-Initiale | generated | cavalier g1 vers h3 | 0     | 581   | 519   | 6.93 
-Initiale | shuffled  | pion b2 vers b3     | 0     | 545   | 484   | 6.86 
-Initiale | captures  | cavalier g1 vers h3 | 0     | 581   | 519   | 7.02 
-Centre   | generated | fou c4 vers d5      | 1     | 2500  | 2288  | 33.14
-Centre   | shuffled  | roi e1 vers f1      | 1     | 2432  | 2285  | 30.87
-Centre   | captures  | fou c4 vers d5      | 1     | 1495  | 1354  | 19.94
-Piège    | generated | dame d1 vers h5     | 4     | 913   | 816   | 11.85
-Piège    | shuffled  | dame d1 vers a4     | 4     | 706   | 648   | 9.95 
+Initiale | generated | cavalier g1 vers h3 | 0     | 581   | 519   | 7.14 
+Initiale | shuffled  | pion b2 vers b3     | 0     | 545   | 484   | 7.15 
+Initiale | captures  | cavalier g1 vers h3 | 0     | 581   | 519   | 7.13 
+Centre   | generated | fou c4 vers d5      | 1     | 2500  | 2288  | 33.5 
+Centre   | shuffled  | roi e1 vers f1      | 1     | 2432  | 2285  | 30.65
+Centre   | captures  | fou c4 vers d5      | 1     | 1495  | 1354  | 20.33
+Piège    | generated | dame d1 vers h5     | 4     | 913   | 816   | 11.82
+Piège    | shuffled  | dame d1 vers a4     | 4     | 706   | 648   | 9.21 
 Piège    | captures  | dame d1 vers h5     | 4     | 316   | 270   | 4.28 </code></pre>
 </div>
 </div>
@@ -5432,7 +5432,7 @@ Piège    | captures  | dame d1 vers h5     | 4     | 316   | 270   | 4.28 </cod
 <section id="examiner-une-décision-à-plusieurs-profondeurs" class="level3">
 <h3 class="anchored" data-anchor-id="examiner-une-décision-à-plusieurs-profondeurs">Examiner une décision à plusieurs profondeurs</h3>
 <p>Le tableau suivant effectue une recherche à chacune des profondeurs 2, 3 et 4 depuis chacune de nos trois positions de départ. Ce sont <strong>neuf recherches individuelles de coup</strong>, et non neuf parties. Les trois positions conservent les 32 pièces, avec les Blancs au trait.</p>
-<div id="depth-position-comparison" class="cell" data-execution_count="22">
+<div id="depth-position-comparison" class="cell" data-execution_count="21">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb29"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb29-1"><a href="#cb29-1" aria-hidden="true" tabindex="-1"></a>depth_rows <span class="op">=</span> []</span>
 <span id="cb29-2"><a href="#cb29-2" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> name, opening_moves <span class="kw">in</span> OPENINGS.items():</span>
 <span id="cb29-3"><a href="#cb29-3" aria-hidden="true" tabindex="-1"></a>    position <span class="op">=</span> chess.Board()</span>
@@ -5462,15 +5462,15 @@ Piège    | captures  | dame d1 vers h5     | 4     | 316   | 270   | 4.28 </cod
 <div class="cell-output cell-output-stdout">
 <pre><code>position   | plies | move             | value | nodes | evals | ms   
 -----------+-------+------------------+-------+-------+-------+------
-Initiale   | 2     | pion b2 vers b3  | 0     | 60    | 39    | 1.0  
-Initiale   | 3     | pion b2 vers b3  | 0     | 581   | 519   | 7.6  
+Initiale   | 2     | pion b2 vers b3  | 0     | 60    | 39    | 1.1  
+Initiale   | 3     | pion b2 vers b3  | 0     | 581   | 519   | 7.4  
 Initiale   | 4     | pion b2 vers b3  | 0     | 1470  | 944   | 24.3 
-Jeu ouvert | 2     | pion d2 vers d3  | 0     | 116   | 88    | 1.9  
-Jeu ouvert | 3     | pion g2 vers g3  | 1     | 1149  | 986   | 16.7 
-Jeu ouvert | 4     | fou f1 vers b5   | 0     | 6283  | 4697  | 103.2
+Jeu ouvert | 2     | pion d2 vers d3  | 0     | 116   | 88    | 2.0  
+Jeu ouvert | 3     | pion g2 vers g3  | 1     | 1149  | 986   | 16.2 
+Jeu ouvert | 4     | fou f1 vers b5   | 0     | 6283  | 4697  | 102.5
 Pion dame  | 2     | pion c4 prend d5 | 0     | 95    | 64    | 1.9  
-Pion dame  | 3     | dame d1 vers a4  | 1     | 1109  | 1005  | 15.1 
-Pion dame  | 4     | pion e2 vers e3  | -1    | 5006  | 3743  | 87.7 </code></pre>
+Pion dame  | 3     | dame d1 vers a4  | 1     | 1109  | 1005  | 14.9 
+Pion dame  | 4     | pion e2 vers e3  | -1    | 5006  | 3743  | 92.1 </code></pre>
 </div>
 </div>
 <p>Chaque profondeur évalue un arbre tronqué différent. La valeur indiquée n’est pas une mesure de précision du joueur. Augmenter la profondeur peut révéler une menace ou faire disparaître une occasion apparente; ni la valeur ni la force de jeu ne sont donc garanties de s’améliorer de façon monotone avec une heuristique imparfaite à la limite de profondeur.</p>
@@ -5479,13 +5479,13 @@ Pion dame  | 4     | pion e2 vers e3  | -1    | 5006  | 3743  | 87.7 </code></pr
 <section id="profondeur-2-contre-profondeur-3" class="level3">
 <h3 class="anchored" data-anchor-id="profondeur-2-contre-profondeur-3">Profondeur 2 contre profondeur 3</h3>
 <p>Le joueur aléatoire est une référence utile, mais discrimine peu les joueurs une fois que celui qui effectue une recherche gagne la plupart des parties. Nous comparons maintenant deux joueurs effectuant une recherche, avec <strong>la même heuristique et la même règle d’ordre des coups</strong>.</p>
-<p>Nous utilisons les trois échiquiers de départ à 32 pièces, échangeons les couleurs et répétons avec des graines distinctes. Avec les deux répétitions prévues par défaut, cela donne <strong>douze parties</strong>. Chaque joueur recherche jusqu’à sa profondeur configurée à chaque tour. Augmentez <code>DEPTH_REPEATS</code> pour une expérience plus grande; réexécuter la même configuration reproduit les mêmes parties.</p>
-<div id="depth-match-configuration" class="cell" data-execution_count="23">
+<p>Nous utilisons les trois échiquiers de départ à 32 pièces, échangeons les couleurs et répétons avec des germes distincts. Avec les deux répétitions prévues par défaut, cela donne <strong>douze parties</strong>. Chaque joueur recherche jusqu’à sa profondeur configurée à chaque tour. Augmentez <code>DEPTH_REPEATS</code> pour une expérience plus grande; réexécuter la même configuration reproduit les mêmes parties.</p>
+<div id="depth-match-configuration" class="cell" data-execution_count="22">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb31"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb31-1"><a href="#cb31-1" aria-hidden="true" tabindex="-1"></a>DEPTH_REPEATS <span class="op">=</span> <span class="dv">2</span></span></code></pre></div><button title="Copier vers le presse-papier" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
-<div id="depth-match-runner" class="cell" data-execution_count="24">
+<div id="depth-match-runner" class="cell" data-execution_count="23">
 <details class="code-fold">
-<summary>Comparer les profondeurs avec échange de couleurs et graines distinctes</summary>
+<summary>Comparer les profondeurs avec échange de couleurs et germes distincts</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb32"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb32-1"><a href="#cb32-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> compare_depths(shallow_depth, deep_depth, repeats):</span>
 <span id="cb32-2"><a href="#cb32-2" aria-hidden="true" tabindex="-1"></a>    factories <span class="op">=</span> {</span>
 <span id="cb32-3"><a href="#cb32-3" aria-hidden="true" tabindex="-1"></a>        <span class="ss">f&quot;AB-d</span><span class="sc">{</span>shallow_depth<span class="sc">}</span><span class="ss">&quot;</span>: <span class="kw">lambda</span> seed: AlphaBetaPlayer(</span>
@@ -5508,7 +5508,7 @@ Pion dame  | 4     | pion e2 vers e3  | -1    | 5006  | 3743  | 87.7 </code></pr
 <span id="cb32-20"><a href="#cb32-20" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> match_records, factories</span></code></pre></div><button title="Copier vers le presse-papier" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
 </div>
-<div id="depth-match-results" class="cell" data-execution_count="25">
+<div id="depth-match-results" class="cell" data-execution_count="24">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb33"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb33-1"><a href="#cb33-1" aria-hidden="true" tabindex="-1"></a>depth_records, depth_factories <span class="op">=</span> compare_depths(<span class="dv">2</span>, <span class="dv">3</span>, DEPTH_REPEATS)</span>
 <span id="cb33-2"><a href="#cb33-2" aria-hidden="true" tabindex="-1"></a>print_table(</span>
 <span id="cb33-3"><a href="#cb33-3" aria-hidden="true" tabindex="-1"></a>    depth_records,</span>
@@ -5552,8 +5552,8 @@ AB-d3  | 9    | 0     | 0      | 3          | 9.0
 
 player | moves | nodes  | evals  | seconds | ms/move
 -------+-------+--------+--------+---------+--------
-AB-d2  | 497   | 46797  | 37206  | 0.823   | 1.655  
-AB-d3  | 501   | 903958 | 820543 | 13.072  | 26.092 </code></pre>
+AB-d2  | 497   | 46797  | 37206  | 0.831   | 1.673  
+AB-d3  | 501   | 903958 | 820543 | 13.243  | 26.433 </code></pre>
 </div>
 </div>
 <p>Le joueur plus profond bénéficie d’un horizon de recherche plus grand, qui nécessite généralement davantage de calculs. Interprétez les résultats avec le travail de recherche et le temps écoulé. Une partie inachevée reste inachevée, même si un camp a gagné du matériel. Ces quelques parties illustrent le compromis; elles n’établissent pas une cote Elo et ne garantissent pas que le joueur plus profond gagnera toujours.</p>
@@ -5561,7 +5561,7 @@ AB-d3  | 501   | 903958 | 820543 | 13.072  | 26.092 </code></pre>
 <section id="expérience-supplémentaire-profondeur-2-contre-profondeur-4" class="level3">
 <h3 class="anchored" data-anchor-id="expérience-supplémentaire-profondeur-2-contre-profondeur-4">Expérience supplémentaire : profondeur 2 contre profondeur 4</h3>
 <p>L’interrupteur ci-dessous contrôle cette comparaison plus longue. Réglez <code>RUN_DEPTH_FOUR</code> sur <code>True</code> pour l’inclure, ou sur <code>False</code> pour la sauter. Les profondeurs 2 et 4 se terminent toutes deux après une réponse adverse. Le code complet de l’expérience reste disponible ci-dessous.</p>
-<div id="depth-four-extension" class="cell" data-execution_count="26">
+<div id="depth-four-extension" class="cell" data-execution_count="25">
 <details class="code-fold">
 <summary>Activer l’expérience profondeur 2 contre profondeur 4</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb35"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb35-1"><a href="#cb35-1" aria-hidden="true" tabindex="-1"></a>RUN_DEPTH_FOUR <span class="op">=</span> <span class="va">True</span></span>
@@ -5618,8 +5618,8 @@ AB-d4  | 6    | 0     | 0      | 6          | 6.0
 
 player | moves | nodes   | evals   | seconds | ms/move
 -------+-------+---------+---------+---------+--------
-AB-d2  | 568   | 49292   | 38726   | 0.878   | 1.545  
-AB-d4  | 571   | 3055395 | 1986283 | 58.358  | 102.204</code></pre>
+AB-d2  | 568   | 49292   | 38726   | 0.89    | 1.566  
+AB-d4  | 571   | 3055395 | 1986283 | 58.811  | 102.996</code></pre>
 </div>
 </div>
 </section>
@@ -5630,7 +5630,7 @@ AB-d4  | 571   | 3055395 | 1986283 | 58.358  | 102.204</code></pre>
 <p>Le budget couvre <strong>l’ensemble des itérations</strong>, et non 20 secondes à chaque profondeur. C’est un budget par décision de coup, et non une horloge pour une partie entière. Pour un exemple d’interface d’échecs proposant une limite de temps par coup, consultez la <a href="https://python-chess.readthedocs.io/en/latest/engine.html#playing" class="external" data-icon="true">documentation des moteurs dans python-chess</a>.</p>
 <p><strong>Prédiction :</strong> combien de temps supplémentaire nécessitera chaque demi-coup de plus? Un meilleur ordre des coups pourrait-il permettre une plus grande profondeur avec le même budget?</p>
 <p>L’implémentation ci-dessous réutilise notre recherche alpha–bêta. Son paramètre facultatif <code>deadline</code> est vérifié à chaque appel récursif. Une exception <code>SearchTimeout</code> arrête l’itération inachevée; <code>finally</code> annule chaque coup appliqué à mesure que les appels retournent. Vérifier le temps seulement <em>entre</em> les profondeurs pourrait dépasser le budget de toute la durée d’une recherche plus profonde. Nos vérifications permettent un léger dépassement pendant que l’opération en cours se termine et que les appels retournent.</p>
-<div id="iterative-deepening-helper" class="cell" data-execution_count="27">
+<div id="iterative-deepening-helper" class="cell" data-execution_count="26">
 <details class="code-fold">
 <summary>Garder la dernière recherche terminée avant l’échéance</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb37"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb37-1"><a href="#cb37-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> iterative_deepening(position, seconds):</span>
@@ -5669,11 +5669,11 @@ AB-d4  | 571   | 3055395 | 1986283 | 58.358  | 102.204</code></pre>
 </details>
 </div>
 <p>L’interrupteur ci-dessous active <strong>trois recherches individuelles de coup</strong>, et non trois parties : une depuis chacun de nos échiquiers de départ à 32 pièces, avec les Blancs au trait. À 20 secondes par échiquier, prévoyez environ <strong>une minute</strong>. Réglez <code>RUN_TIME_BUDGET</code> sur <code>True</code> pour mesurer votre machine, ou sur <code>False</code> pour sauter l’expérience et raccourcir une exécution ordinaire du carnet. Le budget reste visible lorsque le code auxiliaire est replié.</p>
-<div id="time-budget-configuration" class="cell" data-execution_count="28">
+<div id="time-budget-configuration" class="cell" data-execution_count="27">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb38"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb38-1"><a href="#cb38-1" aria-hidden="true" tabindex="-1"></a>RUN_TIME_BUDGET <span class="op">=</span> <span class="va">True</span></span>
 <span id="cb38-2"><a href="#cb38-2" aria-hidden="true" tabindex="-1"></a>BUDGET_SECONDS <span class="op">=</span> <span class="dv">20</span></span></code></pre></div><button title="Copier vers le presse-papier" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
-<div id="time-budget-experiment" class="cell" data-execution_count="29">
+<div id="time-budget-experiment" class="cell" data-execution_count="28">
 <details class="code-fold">
 <summary>Mesurer les profondeurs terminées avec un temps limité par position</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb39"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb39-1"><a href="#cb39-1" aria-hidden="true" tabindex="-1"></a><span class="cf">if</span> RUN_TIME_BUDGET:</span>
@@ -5715,49 +5715,49 @@ depth | status      | nodes  | evals  | seconds
 2     | complete    | 60     | 39     | 0.001  
 3     | complete    | 581    | 519    | 0.007  
 4     | complete    | 1495   | 966    | 0.025  
-5     | complete    | 21060  | 17978  | 0.281  
-6     | complete    | 208037 | 158634 | 3.109  
-7     | complete    | 797710 | 683105 | 11.851 
-8     | interrupted | 323132 | 249822 | 4.725  
+5     | complete    | 21060  | 17978  | 0.284  
+6     | complete    | 208037 | 158634 | 3.134  
+7     | complete    | 797710 | 683105 | 10.909 
+8     | interrupted | 380514 | 299028 | 5.639  
 Coup choisi : cavalier g1 vers f3
 Valeur du point de vue des Blancs : 1
 
 Jeu ouvert: 20 secondes pour une décision
-depth | status      | nodes  | evals  | seconds
-------+-------------+--------+--------+--------
-1     | complete    | 28     | 27     | 0.0    
-2     | complete    | 116    | 88     | 0.002  
-3     | complete    | 1143   | 980    | 0.017  
-4     | complete    | 4842   | 3726   | 0.077  
-5     | complete    | 33619  | 28353  | 0.482  
-6     | complete    | 250999 | 188519 | 4.113  
-7     | interrupted | 971601 | 792547 | 15.31  
+depth | status      | nodes   | evals  | seconds
+------+-------------+---------+--------+--------
+1     | complete    | 28      | 27     | 0.0    
+2     | complete    | 116     | 88     | 0.002  
+3     | complete    | 1143    | 980    | 0.016  
+4     | complete    | 4842    | 3726   | 0.075  
+5     | complete    | 33619   | 28353  | 0.485  
+6     | complete    | 250999  | 188519 | 4.165  
+7     | interrupted | 1014886 | 832301 | 15.256 
 Coup choisi : cavalier f3 vers g1
 Valeur du point de vue des Blancs : -1
 
 Pion dame: 20 secondes pour une décision
-depth | status      | nodes   | evals  | seconds
-------+-------------+---------+--------+--------
-1     | complete    | 31      | 30     | 0.0    
-2     | complete    | 95      | 64     | 0.002  
-3     | complete    | 1109    | 1005   | 0.015  
-4     | complete    | 5431    | 4130   | 0.099  
-5     | complete    | 46547   | 42502  | 0.609  
-6     | complete    | 159041  | 106706 | 3.388  
-7     | interrupted | 1109716 | 977872 | 15.886 
+depth | status      | nodes   | evals   | seconds
+------+-------------+---------+---------+--------
+1     | complete    | 31      | 30      | 0.0    
+2     | complete    | 95      | 64      | 0.002  
+3     | complete    | 1109    | 1005    | 0.015  
+4     | complete    | 5431    | 4130    | 0.095  
+5     | complete    | 46547   | 42502   | 0.609  
+6     | complete    | 159041  | 106706  | 3.287  
+7     | interrupted | 1140440 | 1005682 | 15.992 
 Coup choisi : pion c4 prend d5
 Valeur du point de vue des Blancs : -1
 
 Dernière profondeur terminée; travail interrompu inclus :
 position   | depth | seconds | nodes   | evals  
 -----------+-------+---------+---------+--------
-Initiale   | 7     | 20.0    | 1352096 | 1111083
-Jeu ouvert | 6     | 20.0    | 1262348 | 1014240
-Pion dame  | 6     | 20.0    | 1321970 | 1132309</code></pre>
+Initiale   | 7     | 20.0    | 1409478 | 1160289
+Jeu ouvert | 6     | 20.0    | 1305633 | 1053994
+Pion dame  | 6     | 20.0    | 1352694 | 1160119</code></pre>
 </div>
 </div>
 <p>Chaque ligne détaillée décrit une profondeur tentée; la dernière est interrompue (<code>interrupted</code>), les précédentes étant terminées (<code>complete</code>). Dans le résumé, <code>depth</code> est la <strong>dernière profondeur terminée</strong> (<code>0</code> indique qu’aucune n’a terminé). Le travail total comprend les recherches terminées précédentes et le travail rejeté de l’itération interrompue. Nous gardons volontairement la priorité aux prises et désactivons le mélange à la racine. Cette version simple recommence chaque itération à zéro; elle ne réutilise pas les résultats précédents pour ordonner les recherches suivantes.</p>
-<p>Il n’existe <strong>aucune profondeur maximale raisonnable universelle</strong>. Le résultat dépend de la position, de l’ordre des coups, du coût de l’évaluation, du matériel informatique et des autres tâches en cours. Une graine fixe ne peut pas rendre un résultat limité dans le temps identique d’une machine à l’autre, ni même d’une exécution à l’autre. De plus, terminer la profondeur <span class="math inline">d</span> ici ne montre pas qu’une recherche unique à la profondeur <span class="math inline">d+1</span>, lancée de zéro, ne pourrait jamais respecter le budget : l’approfondissement itératif a consacré une partie du temps aux recherches moins profondes.</p>
+<p>Il n’existe <strong>aucune profondeur maximale raisonnable universelle</strong>. Le résultat dépend de la position, de l’ordre des coups, du coût de l’évaluation, du matériel informatique et des autres tâches en cours. Un germe fixe ne peut pas rendre un résultat limité dans le temps identique d’une machine à l’autre, ni même d’une exécution à l’autre. De plus, terminer la profondeur <span class="math inline">d</span> ici ne montre pas qu’une recherche unique à la profondeur <span class="math inline">d+1</span>, lancée de zéro, ne pourrait jamais respecter le budget : l’approfondissement itératif a consacré une partie du temps aux recherches moins profondes.</p>
 <p><strong>Limites de ce carnet.</strong> Il s’agit d’une implémentation pédagogique lisible, et non d’un moteur d’échecs optimisé. La récursion Python, les opérations sur l’échiquier et les évaluations répétées ajoutent un coût. La conception compte aussi : nous utilisons un seul fil de recherche, une simple priorité aux prises et aucun cache de résultats de recherche antérieurs. Les moteurs optimisés combinent une implémentation efficace, des techniques de recherche supplémentaires et une évaluation plus forte. Les profondeurs qu’ils annoncent peuvent inclure des branches explorées à des profondeurs différentes; elles ne sont donc pas directement comparables à nos itérations à profondeur fixe. Consultez <a href="https://official-stockfish.github.io/docs/stockfish-wiki/Stockfish-FAQ.html#what-is-depth" class="external" data-icon="true">l’explication de la profondeur par Stockfish</a>. Nos temps caractérisent <strong>cette implémentation sur ces échiquiers</strong>; ils ne constituent ni une limite de la recherche alpha–bêta ni un banc d’essai de Python seul. Davantage de temps n’élimine pas non plus toutes les faiblesses de l’heuristique matérielle.</p>
 </section>
 </section>
@@ -5765,7 +5765,7 @@ Pion dame  | 6     | 20.0    | 1321970 | 1132309</code></pre>
 <h2 class="anchored" data-anchor-id="que-ne-distingue-pas-le-matériel">Que ne distingue pas le matériel?</h2>
 <p>Ce dernier exemple utilise <strong>trois pièces</strong> : le roi et la dame des Blancs, ainsi que le roi des Noirs. Il n’y a ni pions ni autres pièces. Les Blancs possèdent un avantage matériel de 9.</p>
 <p><strong>Prédiction :</strong> l’heuristique matérielle peut-elle distinguer un coup qui restreint le roi noir d’un coup qui lui laisse davantage de liberté?</p>
-<div id="cell-quiet-endgame" class="cell" data-execution_count="30">
+<div id="cell-quiet-endgame" class="cell" data-execution_count="29">
 <details class="code-fold">
 <summary>Construire la finale à trois pièces</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb41"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb41-1"><a href="#cb41-1" aria-hidden="true" tabindex="-1"></a>endgame <span class="op">=</span> chess.Board(<span class="st">&quot;4k3/8/8/8/8/8/8/3QK3 w - - 0 1&quot;</span>)</span>
@@ -5780,7 +5780,7 @@ Pion dame  | 6     | 20.0    | 1321970 | 1132309</code></pre>
 </div>
 </div>
 <p>Comparez trois coups légaux sans prise. Aucun ne donne échec ni ne termine la partie. Comme les Noirs n’ont que leur roi, le nombre de réponses légales mesure sa liberté de mouvement immédiate.</p>
-<div id="endgame-candidates" class="cell" data-execution_count="31">
+<div id="endgame-candidates" class="cell" data-execution_count="30">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb42"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb42-1"><a href="#cb42-1" aria-hidden="true" tabindex="-1"></a>endgame_rows <span class="op">=</span> []</span>
 <span id="cb42-2"><a href="#cb42-2" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> uci <span class="kw">in</span> (<span class="st">&quot;d1c2&quot;</span>, <span class="st">&quot;d1d5&quot;</span>, <span class="st">&quot;e1e2&quot;</span>):</span>
 <span id="cb42-3"><a href="#cb42-3" aria-hidden="true" tabindex="-1"></a>    move <span class="op">=</span> chess.Move.from_uci(uci)</span>
@@ -5806,8 +5806,8 @@ roi e1 vers e2  | 9        | 3              </code></pre>
 <p>L’utilité terminale distingue toujours l’échec et mat du pat. La recherche peut trouver un mat dans son horizon, mais le matériel guide peu la progression lorsque le mat se trouve au-delà de cet horizon.</p>
 <section id="une-courte-continuation" class="level3">
 <h3 class="anchored" data-anchor-id="une-courte-continuation">Une courte continuation</h3>
-<p><strong>Prédiction :</strong> la recherche à profondeur 2 gagnera-t-elle par échec et mat en 24 coups individuels? Utilisez la même graine qu’avant et jouez une courte continuation, et non un tournoi.</p>
-<div id="endgame-continuation" class="cell" data-execution_count="32">
+<p><strong>Prédiction :</strong> la recherche à profondeur 2 gagnera-t-elle par échec et mat en 24 coups individuels? Utilisez le même germe qu’avant et jouez une courte continuation, et non un tournoi.</p>
+<div id="endgame-continuation" class="cell" data-execution_count="31">
 <details class="code-fold">
 <summary>Jouer une continuation limitée depuis la finale à trois pièces</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb44"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb44-1"><a href="#cb44-1" aria-hidden="true" tabindex="-1"></a>endgame_record, endgame_final <span class="op">=</span> play_game(</span>
@@ -5828,7 +5828,7 @@ roi e1 vers e2  | 9        | 3              </code></pre>
 Score matériel final : 9</code></pre>
 </div>
 </div>
-<p>Avec ces paramètres, la continuation est inachevée à la limite, même si les Blancs conservent leur avantage matériel. C’est une observation reproductible; une autre graine ou une recherche plus profonde pourrait produire une continuation différente.</p>
+<p>Avec ces paramètres, la continuation est inachevée à la limite, même si les Blancs conservent leur avantage matériel. C’est une observation reproductible; un autre germe ou une recherche plus profonde pourrait produire une continuation différente.</p>
 <p><strong>Quelles informations supplémentaires pourraient aider le joueur à reconnaître des progrès utiles?</strong> On pourrait proposer la coopération entre les pièces ou l’espace accessible au roi adverse. Un évaluateur plus riche, incluant une correction apprise, peut exprimer des préférences que le matériel seul ne peut pas représenter.</p>
 </section>
 </section>
@@ -5838,7 +5838,7 @@ Score matériel final : 9</code></pre>
 <li>Le tournoi appuie-t-il votre prédiction? Distinguez les victoires, les nulles et les parties inachevées avant de tirer une conclusion.</li>
 <li>Dans la comparaison des ordres, quelles quantités sont restées fixes et lesquelles ont changé? Moins de nœuds visités a-t-il toujours réduit le temps écoulé?</li>
 <li>Comparez les valeurs aux profondeurs 2, 3 et 4. Repérez une prise et une reprise possibles. Pourquoi une valeur indiquée plus élevée ne prouve-t-elle pas une meilleure précision?</li>
-<li>Répétez la comparaison des profondeurs avec de nouvelles graines. L’avantage observé persiste-t-il? Gardez les positions de départ et les autres paramètres inchangés.</li>
+<li>Répétez la comparaison des profondeurs avec de nouveaux germes. L’avantage observé persiste-t-il? Gardez les positions de départ et les autres paramètres inchangés.</li>
 <li>Dans l’expérience facultative de budget de temps, la dernière profondeur terminée est-elle la même sur les trois échiquiers? Essayez l’ordre <code>generated</code> plutôt que <code>captures</code> dans la fonction auxiliaire, en gardant la position et le budget fixes.</li>
 <li>Dans la finale à trois pièces, quelles informations pourraient distinguer une progression au-delà du matériel? Un autre évaluateur peut être passé à <code>AlphaBetaPlayer</code> sans modifier la recherche ni le gestionnaire de tournoi.</li>
 </ol>
@@ -5850,7 +5850,7 @@ Score matériel final : 9</code></pre>
 <h3 class="anchored" data-anchor-id="complete-game-record">Relevé complet de la partie</h3>
 <p>Il s’agit de la première partie du tournoi, déjà montrée ci-dessus, et non d’une partie supplémentaire. Le format <strong>PGN</strong> (<em>Portable Game Notation</em>) conserve la séquence complète des coups. Il sert à rejouer ou à exporter une partie, mais n’est pas nécessaire pour interpréter les échiquiers et les tableaux expérimentaux.</p>
 <p>Le relevé comprend les coups d’ouverture prédéterminés. Le décompte des coups du tournoi commence après ces coups. Les codes de résultat ont le même sens que dans les tableaux principaux.</p>
-<div id="game-record" class="cell" data-execution_count="33">
+<div id="game-record" class="cell" data-execution_count="32">
 <details class="code-fold">
 <summary>Exporter la première partie enregistrée en PGN</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb46"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb46-1"><a href="#cb46-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> chess.pgn</span>

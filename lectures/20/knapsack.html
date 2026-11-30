@@ -536,7 +536,7 @@ window.Quarto = {
     <div>
     <div class="quarto-title-meta-heading">Date de publication</div>
     <div class="quarto-title-meta-contents">
-      <p class="date">24 novembre 2026</p>
+      <p class="date">29 novembre 2026</p>
     </div>
   </div>
   
@@ -566,7 +566,7 @@ window.Quarto = {
 <section id="données-et-préparation" class="level2">
 <h2 class="anchored" data-anchor-id="données-et-préparation">Données et préparation</h2>
 <p>L’instance suivante provient de <a href="https://developers.google.com/optimization/pack/knapsack" class="external" data-icon="true">Google OR-Tools</a>. Une solution candidate est un tableau binaire : l’entrée <code>i</code> indique si l’objet <code>i</code> est sélectionné.</p>
-<div id="3f687593" class="cell" data-execution_count="1">
+<div id="944499fd" class="cell" data-execution_count="1">
 <details class="code-fold">
 <summary>Code</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
@@ -597,7 +597,7 @@ window.Quarto = {
 <li><strong>Par rapport valeur/poids :</strong> les plus grands rapports en premier, en commençant par les objets de poids nul et de valeur positive.</li>
 </ul>
 <p>Ces méthodes constituent des références déterministes, sans garantir une solution optimale au problème 0/1. Écarter un objet qui ne tient pas laisse la possibilité d’inclure un objet examiné plus tard. Le tri par rapport valeur/poids résout la variante fractionnaire sous ses hypothèses habituelles ; le problème avec des objets indivisibles est différent.</p>
-<div id="fcdd7bc0" class="cell" data-execution_count="2">
+<div id="aa374f3d" class="cell" data-execution_count="2">
 <details class="code-fold">
 <summary>Code</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb2"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> greedy_knapsack_weight(weights, values, capacity):</span>
@@ -641,7 +641,7 @@ window.Quarto = {
 <span id="cb2-39"><a href="#cb2-39" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> solution, total_value, total_weight</span></code></pre></div><button title="Copier vers le presse-papier" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
 </div>
-<div id="a8e64261" class="cell" data-execution_count="3">
+<div id="0e5165cf" class="cell" data-execution_count="3">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb3"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a>greedy_methods <span class="op">=</span> {</span>
 <span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a>    <span class="st">"Glouton par poids"</span>: greedy_knapsack_weight,</span>
 <span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a>    <span class="st">"Glouton par valeur"</span>: greedy_knapsack_value,</span>
@@ -699,7 +699,7 @@ window.Quarto = {
 <p>L’implémentation ci-dessous utilise les mêmes composants que les présentations. La représentation binaire n’impose pas la contrainte de capacité. Une pénalité attribue un score de sélection aux candidats trop lourds, tandis qu’un enregistrement distinct conserve la <strong>meilleure solution réalisable rencontrée</strong>. Le sac vide fournit une première solution réalisable de référence.</p>
 <p>La valeur et le poids retournés décrivent cette meilleure solution réalisable. Les historiques des valeurs d’adaptation (<em>fitness</em>) décrivent les <strong>scores de sélection</strong> de la population, qui peut comprendre des candidats pénalisés non réalisables. Ils contiennent la population initiale à la génération 0 et chaque génération terminée, y compris la dernière.</p>
 <p>Toutes les opérations stochastiques reçoivent le même objet <code>numpy.random.Generator</code> au cours d’une exécution. Créez un nouveau générateur pour chaque exécution indépendante.</p>
-<div id="51deafb7" class="cell" data-execution_count="4">
+<div id="8ec05fe1" class="cell" data-execution_count="4">
 <details class="code-fold">
 <summary>Code</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb4"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> initialize_population(pop_size, num_items, rng):</span>
@@ -781,7 +781,7 @@ window.Quarto = {
 <span id="cb4-77"><a href="#cb4-77" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> population[elite_indices].copy()</span></code></pre></div><button title="Copier vers le presse-papier" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
 </div>
-<div id="eccf3012" class="cell" data-execution_count="5">
+<div id="83d1fa11" class="cell" data-execution_count="5">
 <details class="code-fold">
 <summary>Code</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb5"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> genetic_algorithm(weights, values, capacity, <span class="op">*</span>, rng, pop_size<span class="op">=</span><span class="dv">100</span>,</span>
@@ -848,7 +848,7 @@ window.Quarto = {
 <h2 class="anchored" data-anchor-id="une-exécution-reproductible">Une exécution reproductible</h2>
 <p>Cette exécution utilise la sélection par tournoi et le croisement à un point (<em>single-point crossover</em>). Pour les chromosomes binaires, <code>mutation_rate</code> est une probabilité <strong>par bit</strong>. Dans le devoir 4, la probabilité d’appliquer une inversion est plutôt définie <strong>par descendant</strong>.</p>
 <p>Avec une population de taille <span class="math inline">P</span> et <span class="math inline">G</span> générations, l’implémentation évalue <span class="math inline">P(G+1)</span> candidats, y compris la population initiale. Conserver la meilleure solution réalisable et enregistrer les traces ne crée pas de recherches indépendantes supplémentaires.</p>
-<div id="a1218b95" class="cell" data-execution_count="6">
+<div id="874afb16" class="cell" data-execution_count="6">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb6"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a>pop_size <span class="op">=</span> <span class="dv">100</span></span>
 <span id="cb6-2"><a href="#cb6-2" aria-hidden="true" tabindex="-1"></a>num_generations <span class="op">=</span> <span class="dv">100</span></span>
 <span id="cb6-3"><a href="#cb6-3" aria-hidden="true" tabindex="-1"></a>run_settings <span class="op">=</span> <span class="bu">dict</span>(</span>
@@ -873,7 +873,7 @@ Poids : 841 / 850
 Évaluations de la fonction d’adaptation : 10100</code></pre>
 </div>
 </div>
-<div id="0260fd4b" class="cell" data-execution_count="7">
+<div id="d73bae70" class="cell" data-execution_count="7">
 <details class="code-fold">
 <summary>Code</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb8"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> plot_fitness_over_generations(avg_fitness_history, best_fitness_history):</span>
@@ -903,8 +903,8 @@ Poids : 841 / 850
 </section>
 <section id="exécutions-répétées" class="level2">
 <h2 class="anchored" data-anchor-id="exécutions-répétées">Exécutions répétées</h2>
-<p>Une graine aléatoire produit une trajectoire. Les cinq exécutions indépendantes suivantes gardent fixes l’instance, les paramètres et le budget d’évaluations par exécution. Le premier résultat provient de l’exécution déjà illustrée ; seules quatre recherches supplémentaires sont donc nécessaires. Les méthodes gloutonnes sont déterministes et ne sont exécutées qu’une fois par instance.</p>
-<div id="6ae8a10c" class="cell" data-execution_count="8">
+<p>Un germe aléatoire produit une trajectoire. Les cinq exécutions indépendantes suivantes gardent fixes l’instance, les paramètres et le budget d’évaluations par exécution. Le premier résultat provient de l’exécution déjà illustrée ; seules quatre recherches supplémentaires sont donc nécessaires. Les méthodes gloutonnes sont déterministes et ne sont exécutées qu’une fois par instance.</p>
+<div id="6a87a5b1" class="cell" data-execution_count="8">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb9"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a>seeds <span class="op">=</span> [<span class="dv">4106</span>, <span class="dv">4107</span>, <span class="dv">4108</span>, <span class="dv">4109</span>, <span class="dv">4110</span>]</span>
 <span id="cb9-2"><a href="#cb9-2" aria-hidden="true" tabindex="-1"></a>solution, value, weight, average_history, best_history <span class="op">=</span> example_result</span>
 <span id="cb9-3"><a href="#cb9-3" aria-hidden="true" tabindex="-1"></a>run_rows <span class="op">=</span> [{</span>
@@ -920,7 +920,7 @@ Poids : 841 / 850
 <span id="cb9-13"><a href="#cb9-13" aria-hidden="true" tabindex="-1"></a>    })</span>
 <span id="cb9-14"><a href="#cb9-14" aria-hidden="true" tabindex="-1"></a>run_results <span class="op">=</span> pd.DataFrame(run_rows)</span>
 <span id="cb9-15"><a href="#cb9-15" aria-hidden="true" tabindex="-1"></a>run_results.rename(columns<span class="op">=</span>{</span>
-<span id="cb9-16"><a href="#cb9-16" aria-hidden="true" tabindex="-1"></a>    <span class="st">"Seed"</span>: <span class="st">"Graine"</span>, <span class="st">"Value"</span>: <span class="st">"Valeur"</span>, <span class="st">"Weight"</span>: <span class="st">"Poids"</span>,</span>
+<span id="cb9-16"><a href="#cb9-16" aria-hidden="true" tabindex="-1"></a>    <span class="st">"Seed"</span>: <span class="st">"Germe"</span>, <span class="st">"Value"</span>: <span class="st">"Valeur"</span>, <span class="st">"Weight"</span>: <span class="st">"Poids"</span>,</span>
 <span id="cb9-17"><a href="#cb9-17" aria-hidden="true" tabindex="-1"></a>    <span class="st">"Fitness evaluations"</span>: <span class="st">"Évaluations de la fonction d’adaptation"</span>,</span>
 <span id="cb9-18"><a href="#cb9-18" aria-hidden="true" tabindex="-1"></a>})</span></code></pre></div><button title="Copier vers le presse-papier" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-display" data-execution_count="8">
@@ -931,7 +931,7 @@ Poids : 841 / 850
 <thead>
 <tr class="header">
 <th data-quarto-table-cell-role="th"></th>
-<th data-quarto-table-cell-role="th">Graine</th>
+<th data-quarto-table-cell-role="th">Germe</th>
 <th data-quarto-table-cell-role="th">Valeur</th>
 <th data-quarto-table-cell-role="th">Poids</th>
 <th data-quarto-table-cell-role="th">Évaluations de la fonction d’adaptation</th>
@@ -979,7 +979,7 @@ Poids : 841 / 850
 </div>
 </div>
 </div>
-<div id="90c6334d" class="cell" data-execution_count="9">
+<div id="2579931f" class="cell" data-execution_count="9">
 <details class="code-fold">
 <summary>Code</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb10"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb10-1"><a href="#cb10-1" aria-hidden="true" tabindex="-1"></a>run_values <span class="op">=</span> run_results[<span class="st">"Value"</span>].to_numpy()</span>
@@ -995,7 +995,7 @@ Poids : 841 / 850
 <span id="cb10-11"><a href="#cb10-11" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> row <span class="kw">in</span> greedy_rows:</span>
 <span id="cb10-12"><a href="#cb10-12" aria-hidden="true" tabindex="-1"></a>    ax.axhline(row[<span class="st">"Value"</span>], linestyle<span class="op">=</span><span class="st">"--"</span>, label<span class="op">=</span>row[<span class="st">"Method"</span>])</span>
 <span id="cb10-13"><a href="#cb10-13" aria-hidden="true" tabindex="-1"></a>ax.set_xticks(np.arange(<span class="dv">1</span>, <span class="bu">len</span>(seeds) <span class="op">+</span> <span class="dv">1</span>), labels<span class="op">=</span>seeds)</span>
-<span id="cb10-14"><a href="#cb10-14" aria-hidden="true" tabindex="-1"></a>ax.set_xlabel(<span class="st">"Graine de l’exécution"</span>)</span>
+<span id="cb10-14"><a href="#cb10-14" aria-hidden="true" tabindex="-1"></a>ax.set_xlabel(<span class="st">"Germe de l’exécution"</span>)</span>
 <span id="cb10-15"><a href="#cb10-15" aria-hidden="true" tabindex="-1"></a>ax.set_ylabel(<span class="st">"Valeur réalisable du sac à dos"</span>)</span>
 <span id="cb10-16"><a href="#cb10-16" aria-hidden="true" tabindex="-1"></a>ax.set_title(<span class="st">"Cinq exécutions de l’AG et références gloutonnes déterministes"</span>)</span>
 <span id="cb10-17"><a href="#cb10-17" aria-hidden="true" tabindex="-1"></a>ax.legend()</span>
@@ -1022,11 +1022,11 @@ Total des évaluations de la fonction d’adaptation pour ces exécutions : 5050
 <h2 class="anchored" data-anchor-id="questions-à-explorer">Questions à explorer</h2>
 <ol type="1">
 <li>Une valeur d’adaptation élevée garantit-elle la faisabilité ? Quel résultat l’algorithme retourne-t-il réellement ?</li>
-<li>Quelle variation observe-t-on entre les graines ? Présenter uniquement la meilleure exécution changerait-il l’impression donnée par les résultats ?</li>
+<li>Quelle variation observe-t-on entre les germes ? Présenter uniquement la meilleure exécution changerait-il l’impression donnée par les résultats ?</li>
 <li>Si la population double et que le budget d’évaluations reste fixe, comment faut-il modifier le nombre de générations ?</li>
 <li>L’ordre utilisé par une méthode gloutonne de référence explique-t-il les objets qu’elle omet ?</li>
 </ol>
-<p>Pour comparer des configurations, utilisez la même liste de graines et modifiez un seul paramètre à la fois. Choisissez les paramètres sur des instances de développement avant d’évaluer leur transfert à d’autres instances.</p>
+<p>Pour comparer des configurations, utilisez la même liste de germes et modifiez un seul paramètre à la fois. Choisissez les paramètres sur des instances de développement avant d’évaluer leur transfert à d’autres instances.</p>
 </section>
 <section id="ressources" class="level2">
 <h2 class="anchored" data-anchor-id="ressources">Ressources</h2>
@@ -1040,9 +1040,9 @@ Total des évaluations de la fonction d’adaptation pour ces exécutions : 5050
 <h1>Annexe</h1>
 <section id="additional-instances" class="level2">
 <h2 class="anchored" data-anchor-id="additional-instances">Instances de référence supplémentaires</h2>
-<p>La collection initiale de la <a href="https://pages.mtu.edu/~kreher/cages/data/knapsack/" class="external" data-icon="true">page de données du sac à dos de Donald Kreher</a> contient 25 instances de tailles différentes. Le code ci-dessous télécharge une instance uniquement en l’absence de copie locale, exécute chaque méthode gloutonne une fois et enregistre un résultat d’AG distinct pour chaque graine.</p>
+<p>La collection initiale de la <a href="https://pages.mtu.edu/~kreher/cages/data/knapsack/" class="external" data-icon="true">page de données du sac à dos de Donald Kreher</a> contient 25 instances de tailles différentes. Le code ci-dessous télécharge une instance uniquement en l’absence de copie locale, exécute chaque méthode gloutonne une fois et enregistre un résultat d’AG distinct pour chaque germe.</p>
 <p>L’étude comparative s’exécute <strong>manuellement</strong>, car elle combine des téléchargements et de nombreuses exécutions. Définissez <code>RUN_BENCHMARK</code> à <code>True</code> pour la lancer. Les fichiers des instances sont mis en cache dans <code>knapsack-data</code> et les résultats sont écrits dans un nouveau fichier <code>knapsack_benchmark_seeded.csv</code>, en conservant les anciens fichiers de sortie. Une exécution ordinaire de toutes les cellules lance l’exemple principal sans télécharger cette collection.</p>
-<div id="fda5365f" class="cell" data-execution_count="10">
+<div id="02e682cd" class="cell" data-execution_count="10">
 <details class="code-fold">
 <summary>Code</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb12"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb12-1"><a href="#cb12-1" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> pathlib <span class="im">import</span> Path</span>
@@ -1069,7 +1069,7 @@ Total des évaluations de la fonction d’adaptation pour ces exécutions : 5050
 <span id="cb12-22"><a href="#cb12-22" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb12-23"><a href="#cb12-23" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb12-24"><a href="#cb12-24" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> benchmark_instances(filenames, seeds, run_settings):</span>
-<span id="cb12-25"><a href="#cb12-25" aria-hidden="true" tabindex="-1"></a>    <span class="co">"""Retourner les références déterministes et les exécutions individuelles d’AG avec graines."""</span></span>
+<span id="cb12-25"><a href="#cb12-25" aria-hidden="true" tabindex="-1"></a>    <span class="co">"""Retourner les références déterministes et les exécutions individuelles d’AG avec germes."""</span></span>
 <span id="cb12-26"><a href="#cb12-26" aria-hidden="true" tabindex="-1"></a>    rows <span class="op">=</span> []</span>
 <span id="cb12-27"><a href="#cb12-27" aria-hidden="true" tabindex="-1"></a>    evaluations <span class="op">=</span> run_settings[<span class="st">"pop_size"</span>] <span class="op">*</span> (run_settings[<span class="st">"num_generations"</span>] <span class="op">+</span> <span class="dv">1</span>)</span>
 <span id="cb12-28"><a href="#cb12-28" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> filename <span class="kw">in</span> filenames:</span>
@@ -1092,7 +1092,7 @@ Total des évaluations de la fonction d’adaptation pour ces exécutions : 5050
 <span id="cb12-45"><a href="#cb12-45" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> pd.DataFrame(rows)</span></code></pre></div><button title="Copier vers le presse-papier" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
 </div>
-<div id="d29f76d7" class="cell" data-execution_count="11">
+<div id="1e75cff9" class="cell" data-execution_count="11">
 <details class="code-fold">
 <summary>Code</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb13"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb13-1"><a href="#cb13-1" aria-hidden="true" tabindex="-1"></a>datasets <span class="op">=</span> [</span>

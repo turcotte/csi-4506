@@ -14,7 +14,7 @@ Université d’Ottawa
 
 Date de publication
 
-24 novembre 2026
+29 novembre 2026
 
 Ce carnet d’autoapprentissage accompagne la [présentation 20](slides.llms.md) et la [présentation 21](../21/slides.llms.md). Il contient les implémentations complètes des algorithmes gloutons et génétiques (AG) utilisées dans ces présentations, suivies d’une petite comparaison reproductible. Il s’exécute indépendamment des carnets des présentations.
 
@@ -337,7 +337,7 @@ La valeur d’adaptation maximale n’est pas nécessairement égale à la meill
 
 ## Exécutions répétées
 
-Une graine aléatoire produit une trajectoire. Les cinq exécutions indépendantes suivantes gardent fixes l’instance, les paramètres et le budget d’évaluations par exécution. Le premier résultat provient de l’exécution déjà illustrée ; seules quatre recherches supplémentaires sont donc nécessaires. Les méthodes gloutonnes sont déterministes et ne sont exécutées qu’une fois par instance.
+Un germe aléatoire produit une trajectoire. Les cinq exécutions indépendantes suivantes gardent fixes l’instance, les paramètres et le budget d’évaluations par exécution. Le premier résultat provient de l’exécution déjà illustrée ; seules quatre recherches supplémentaires sont donc nécessaires. Les méthodes gloutonnes sont déterministes et ne sont exécutées qu’une fois par instance.
 
 ``` python
 seeds = [4106, 4107, 4108, 4109, 4110]
@@ -355,18 +355,18 @@ for seed in seeds[1:]:
     })
 run_results = pd.DataFrame(run_rows)
 run_results.rename(columns={
-    "Seed": "Graine", "Value": "Valeur", "Weight": "Poids",
+    "Seed": "Germe", "Value": "Valeur", "Weight": "Poids",
     "Fitness evaluations": "Évaluations de la fonction d’adaptation",
 })
 ```
 
-|     | Graine | Valeur | Poids | Évaluations de la fonction d’adaptation |
-|-----|--------|--------|-------|-----------------------------------------|
-| 0   | 4106   | 7497   | 841   | 10100                                   |
-| 1   | 4107   | 7434   | 850   | 10100                                   |
-| 2   | 4108   | 7526   | 848   | 10100                                   |
-| 3   | 4109   | 7496   | 850   | 10100                                   |
-| 4   | 4110   | 7493   | 847   | 10100                                   |
+|     | Germe | Valeur | Poids | Évaluations de la fonction d’adaptation |
+|-----|-------|--------|-------|-----------------------------------------|
+| 0   | 4106  | 7497   | 841   | 10100                                   |
+| 1   | 4107  | 7434   | 850   | 10100                                   |
+| 2   | 4108  | 7526   | 848   | 10100                                   |
+| 3   | 4109  | 7496   | 850   | 10100                                   |
+| 4   | 4110  | 7493   | 847   | 10100                                   |
 
 Code
 
@@ -384,7 +384,7 @@ ax.scatter(np.arange(1, len(seeds) + 1), run_values, label="Exécutions de l’A
 for row in greedy_rows:
     ax.axhline(row["Value"], linestyle="--", label=row["Method"])
 ax.set_xticks(np.arange(1, len(seeds) + 1), labels=seeds)
-ax.set_xlabel("Graine de l’exécution")
+ax.set_xlabel("Germe de l’exécution")
 ax.set_ylabel("Valeur réalisable du sac à dos")
 ax.set_title("Cinq exécutions de l’AG et références gloutonnes déterministes")
 ax.legend()
@@ -404,11 +404,11 @@ La meilleure valeur parmi cinq exécutions consomme cinq budgets d’exécution.
 ## Questions à explorer
 
 1.  Une valeur d’adaptation élevée garantit-elle la faisabilité ? Quel résultat l’algorithme retourne-t-il réellement ?
-2.  Quelle variation observe-t-on entre les graines ? Présenter uniquement la meilleure exécution changerait-il l’impression donnée par les résultats ?
+2.  Quelle variation observe-t-on entre les germes ? Présenter uniquement la meilleure exécution changerait-il l’impression donnée par les résultats ?
 3.  Si la population double et que le budget d’évaluations reste fixe, comment faut-il modifier le nombre de générations ?
 4.  L’ordre utilisé par une méthode gloutonne de référence explique-t-il les objets qu’elle omet ?
 
-Pour comparer des configurations, utilisez la même liste de graines et modifiez un seul paramètre à la fois. Choisissez les paramètres sur des instances de développement avant d’évaluer leur transfert à d’autres instances.
+Pour comparer des configurations, utilisez la même liste de germes et modifiez un seul paramètre à la fois. Choisissez les paramètres sur des instances de développement avant d’évaluer leur transfert à d’autres instances.
 
 ## Ressources
 
@@ -420,7 +420,7 @@ Pour comparer des configurations, utilisez la même liste de graines et modifiez
 
 ## Instances de référence supplémentaires
 
-La collection initiale de la [page de données du sac à dos de Donald Kreher](https://pages.mtu.edu/~kreher/cages/data/knapsack/) contient 25 instances de tailles différentes. Le code ci-dessous télécharge une instance uniquement en l’absence de copie locale, exécute chaque méthode gloutonne une fois et enregistre un résultat d’AG distinct pour chaque graine.
+La collection initiale de la [page de données du sac à dos de Donald Kreher](https://pages.mtu.edu/~kreher/cages/data/knapsack/) contient 25 instances de tailles différentes. Le code ci-dessous télécharge une instance uniquement en l’absence de copie locale, exécute chaque méthode gloutonne une fois et enregistre un résultat d’AG distinct pour chaque germe.
 
 L’étude comparative s’exécute **manuellement**, car elle combine des téléchargements et de nombreuses exécutions. Définissez `RUN_BENCHMARK` à `True` pour la lancer. Les fichiers des instances sont mis en cache dans `knapsack-data` et les résultats sont écrits dans un nouveau fichier `knapsack_benchmark_seeded.csv`, en conservant les anciens fichiers de sortie. Une exécution ordinaire de toutes les cellules lance l’exemple principal sans télécharger cette collection.
 
@@ -451,7 +451,7 @@ def read_knapsack_data(filename, cache_dir=Path("knapsack-data")):
 
 
 def benchmark_instances(filenames, seeds, run_settings):
-    """Retourner les références déterministes et les exécutions individuelles d’AG avec graines."""
+    """Retourner les références déterministes et les exécutions individuelles d’AG avec germes."""
     rows = []
     evaluations = run_settings["pop_size"] * (run_settings["num_generations"] + 1)
     for filename in filenames:

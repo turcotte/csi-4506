@@ -256,7 +256,7 @@ Marcel Turcotte
 </div>
 </div>
 
-  <p class="date">Version: nov. 28, 2026 13h29</p>
+  <p class="date">Version: nov. 29, 2026 21h25</p>
 </section>
 <section>
 <section id="préambule" class="title-slide slide level1 center">
@@ -323,7 +323,7 @@ Marcel Turcotte
 </section>
 <section id="fonctions-python-de-la-présentation-20" class="slide level2 scrollable">
 <h2>Fonctions Python de la présentation 20</h2>
-<div id="0ffa479c" class="cell" data-execution_count="2">
+<div id="30a18636" class="cell" data-execution_count="1">
 <details class="code-fold">
 <summary>Code</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode numberSource python number-lines code-with-copy"><code class="sourceCode python"><span id="cb1-1"><a aria-label="1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
@@ -626,7 +626,7 @@ Marcel Turcotte
 </div></aside></section>
 <section id="discussion" class="slide level2 hide-code-toggle">
 <h2>Discussion</h2>
-<div id="49d780b5" class="cell" data-execution_count="3">
+<div id="73fc24cc" class="cell" data-execution_count="2">
 <details class="code-fold">
 <summary>Code</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb3"><pre class="sourceCode numberSource python number-lines code-with-copy"><code class="sourceCode python"><span id="cb3-1"><a aria-label="1"></a>rng <span class="op">=</span> np.random.default_rng(<span class="dv">27</span>)</span>
@@ -696,12 +696,12 @@ Taille du tournoi 100 : adaptation du gagnant 5332</code></pre>
 <h2>Taille du tournoi : prédire, puis comparer</h2>
 <p>Un plus grand tournoi produira-t-il nécessairement un <strong>meilleur sac à dos réalisable</strong> ?</p>
 <div class="fragment">
-<p>Comparer <strong>la même instance, la même liste de graines, les mêmes opérateurs et le même budget d’évaluations</strong>.</p>
+<p>Comparer <strong>la même instance, la même liste de germes, les mêmes opérateurs et le même budget d’évaluations</strong>.</p>
 </div>
 </section>
 <section id="taille-du-tournoi-exécutions-répétées" class="slide level2 hide-code-toggle">
 <h2>Taille du tournoi : exécutions répétées</h2>
-<div id="667d5bfb" class="cell" data-execution_count="4">
+<div id="cc7f1133" class="cell" data-execution_count="3">
 <details class="code-fold">
 <summary>Code</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb6"><pre class="sourceCode numberSource python number-lines code-with-copy"><code class="sourceCode python"><span id="cb6-1"><a aria-label="1"></a>comparison_seeds <span class="op">=</span> [<span class="dv">4106</span>, <span class="dv">4107</span>, <span class="dv">4108</span>, <span class="dv">4109</span>, <span class="dv">4110</span>]</span>
@@ -729,7 +729,7 @@ Taille du tournoi 100 : adaptation du gagnant 5332</code></pre>
 <span id="cb6-23"><a aria-label="23"></a>plt.xticks([<span class="dv">1</span>, <span class="dv">2</span>, <span class="dv">3</span>], [<span class="st">'k=2'</span>, <span class="st">'k=4'</span>, <span class="st">'k=8'</span>])</span>
 <span id="cb6-24"><a aria-label="24"></a>plt.xlabel(<span class="st">'Taille du tournoi'</span>)</span>
 <span id="cb6-25"><a aria-label="25"></a>plt.ylabel(<span class="st">'Meilleure valeur réalisable conservée par exécution'</span>)</span>
-<span id="cb6-26"><a aria-label="26"></a>plt.title(<span class="st">'Taille du tournoi : cinq graines appariées'</span>)</span>
+<span id="cb6-26"><a aria-label="26"></a>plt.title(<span class="st">'Taille du tournoi : cinq germes appariés'</span>)</span>
 <span id="cb6-27"><a aria-label="27"></a>plt.tight_layout()</span>
 <span id="cb6-28"><a aria-label="28"></a>plt.show()</span>
 <span id="cb6-29"><a aria-label="29"></a><span class="bu">print</span>(<span class="ss">f"Chaque exécution : </span><span class="sc">{</span>comparison_population <span class="op">*</span> (comparison_generations <span class="op">+</span> <span class="dv">1</span>)<span class="sc">}</span><span class="ss"> évaluations d’adaptation"</span>)</span></code></pre></div><button title="Copier vers le presse-papier" class="code-copy-button"><i class="bi"></i></button></div>
@@ -751,8 +751,8 @@ k=8 : médiane=7525, IQR=22, meilleure=7534</code></pre>
 </div>
 </div>
 <aside class="notes">
-<p>Chaque configuration utilise cinq exécutions, chacune comprenant 10 000 évaluations individuelles de la valeur d’adaptation, y compris la population initiale. La boîte à moustaches résume les cinq valeurs réalisables conservées pour chaque configuration. L’écart interquartile (IQR) est la différence entre les quartiles supérieur et inférieur ; la médiane est la valeur centrale. Avec seulement cinq graines, les conclusions doivent rester modestes.</p>
-<p>Les mêmes graines forment des comparaisons appariées et rendent les résultats reproductibles. Modifier la taille du tournoi change la consommation du flux aléatoire ; les algorithmes n’examinent donc pas nécessairement des populations identiques. Une proximité entre la moyenne et le maximum de la valeur d’adaptation pour la sélection peut indiquer une convergence de la population, sans établir que la solution réalisable conservée est meilleure.</p>
+<p>Chaque configuration utilise cinq exécutions, chacune comprenant 10 000 évaluations individuelles de la valeur d’adaptation, y compris la population initiale. La boîte à moustaches résume les cinq valeurs réalisables conservées pour chaque configuration. L’écart interquartile (IQR) est la différence entre les quartiles supérieur et inférieur ; la médiane est la valeur centrale. Avec seulement cinq germes, les conclusions doivent rester modestes.</p>
+<p>Les mêmes germes forment des comparaisons appariées et rendent les résultats reproductibles. Modifier la taille du tournoi change la consommation du flux aléatoire ; les algorithmes n’examinent donc pas nécessairement des populations identiques. Une proximité entre la moyenne et le maximum de la valeur d’adaptation pour la sélection peut indiquer une convergence de la population, sans établir que la solution réalisable conservée est meilleure.</p>
 <style type="text/css">
         span.MJX_Assistive_MathML {
           position:absolute!important;
@@ -810,7 +810,7 @@ k=8 : médiane=7525, IQR=22, meilleure=7534</code></pre>
 </section>
 <section id="comparer-les-choix-de-croisement" class="slide level2 hide-code-toggle">
 <h2>Comparer les choix de croisement</h2>
-<div id="05dacbed" class="cell" data-execution_count="5">
+<div id="eaf08a49" class="cell" data-execution_count="4">
 <details class="code-fold">
 <summary>Code</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb10"><pre class="sourceCode numberSource python number-lines code-with-copy"><code class="sourceCode python"><span id="cb10-1"><a aria-label="1"></a>crossover_results <span class="op">=</span> {}</span>
@@ -832,7 +832,7 @@ k=8 : médiane=7525, IQR=22, meilleure=7534</code></pre>
 <span id="cb10-17"><a aria-label="17"></a>plt.boxplot(<span class="bu">list</span>(crossover_results.values()))</span>
 <span id="cb10-18"><a aria-label="18"></a>plt.xticks([<span class="dv">1</span>, <span class="dv">2</span>], [<span class="st">'Un point'</span>, <span class="st">'Uniforme'</span>])</span>
 <span id="cb10-19"><a aria-label="19"></a>plt.ylabel(<span class="st">'Meilleure valeur réalisable conservée par exécution'</span>)</span>
-<span id="cb10-20"><a aria-label="20"></a>plt.title(<span class="st">'Croisement : même budget et cinq graines appariées'</span>)</span>
+<span id="cb10-20"><a aria-label="20"></a>plt.title(<span class="st">'Croisement : même budget et cinq germes appariés'</span>)</span>
 <span id="cb10-21"><a aria-label="21"></a>plt.tight_layout()</span>
 <span id="cb10-22"><a aria-label="22"></a>plt.show()</span></code></pre></div><button title="Copier vers le presse-papier" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
@@ -850,7 +850,7 @@ uniform : médiane=7491, IQR=35, meilleure=7512</code></pre>
 </div>
 
 <aside class="notes">
-<p>Seul le croisement change entre ces deux configurations. La taille du tournoi est fixée à 3 ; la taille de population, les taux de mutation et de croisement, la fraction d’élites, la liste de graines et le budget sont communs. Un résultat sur cette instance n’établit pas un classement général des opérateurs. Ces expériences portent sur le sac à dos binaire ; l’AG à permutations du devoir 4 utilise d’autres opérateurs.</p>
+<p>Seul le croisement change entre ces deux configurations. La taille du tournoi est fixée à 3 ; la taille de population, les taux de mutation et de croisement, la fraction d’élites, la liste de germes et le budget sont communs. Un résultat sur cette instance n’établit pas un classement général des opérateurs. Ces expériences portent sur le sac à dos binaire ; l’AG à permutations du devoir 4 utilise d’autres opérateurs.</p>
 <style type="text/css">
         span.MJX_Assistive_MathML {
           position:absolute!important;
@@ -1172,7 +1172,7 @@ G=\left\lfloor\frac{B}{P}\right\rfloor-1.
 <h2>Comparaisons contrôlées</h2>
 <ol type="1">
 <li>Modifier <strong>un seul paramètre</strong> par rapport à une configuration de référence.</li>
-<li>Utiliser les <strong>mêmes instances et la même liste de graines</strong> ; garder le budget fixe, sauf si <strong>le budget est le facteur étudié</strong>.</li>
+<li>Utiliser les <strong>mêmes instances et la même liste de germes</strong> ; garder le budget fixe, sauf si <strong>le budget est le facteur étudié</strong>.</li>
 <li>Rapporter les <strong>résultats typiques et leur variabilité</strong>, ainsi que le meilleur résultat.</li>
 <li>Interpréter l’amélioration conjointement avec la <strong>diversité de la population</strong>.</li>
 <li>Choisir les paramètres sur une <strong>instance de développement</strong> avant d’évaluer leur transfert.</li>
@@ -1263,7 +1263,7 @@ G=\left\lfloor\frac{B}{P}\right\rfloor-1.
 </section>
 <section id="greedy_knapsack_ratio" class="slide level2">
 <h2><code>greedy_knapsack_ratio</code></h2>
-<div id="0cbdab5b" class="cell" data-execution_count="6">
+<div id="c2050af7" class="cell" data-execution_count="5">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb16"><pre class="sourceCode numberSource python number-lines code-with-copy"><code class="sourceCode python"><span id="cb16-1"><a aria-label="1"></a>solution, total_value, total_weight <span class="op">=</span> greedy_knapsack_ratio(weights, values, capacity)</span>
 <span id="cb16-2"><a aria-label="2"></a><span class="bu">print</span>(<span class="ss">f"Solution : </span><span class="sc">{</span>solution<span class="sc">}</span><span class="ss">"</span>)</span>
 <span id="cb16-3"><a aria-label="3"></a><span class="bu">print</span>(<span class="ss">f"Valeur : </span><span class="sc">{</span>total_value<span class="sc">}</span><span class="ss">"</span>)</span>
@@ -1366,7 +1366,7 @@ Poids : 850</code></pre>
 <li>La taille du tournoi contrôle la pression de sélection ; une pression plus forte n’est pas toujours préférable.</li>
 <li>OX1 et l’inversion préservent les permutations selon des conventions explicites.</li>
 <li>La probabilité de mutation doit préciser son événement : un gène ou un descendant.</li>
-<li>Des budgets fixes, des graines répétées et des méthodes de référence permettent des comparaisons interprétables.</li>
+<li>Des budgets fixes, des germes répétés et des méthodes de référence permettent des comparaisons interprétables.</li>
 <li>Les conclusions doivent se limiter aux instances et aux paramètres étudiés.</li>
 </ul>
 </section>
@@ -1475,7 +1475,7 @@ Skiena, Steven S. 2008. <em>The Algorithm Design Manual</em>. Springer. <a href=
 <h2>Exemple complet : sac à dos</h2>
 <p>Le <a href="../../lectures/20/knapsack.html">carnet complémentaire sur le sac à dos</a> propose une comparaison reproductible et une annexe pour exécuter la collection originale de 25 instances supplémentaires.</p>
 <aside class="notes">
-<p>Utiliser sa configuration et son budget consignés pour interpréter les résultats. Une affirmation sur la fréquence des victoires d’un algorithme dépend des instances, des graines et de l’effort testés. Les résultats agrégés historiques ne doivent pas être transférés à une implémentation révisée sans reproduire la comparaison.</p>
+<p>Utiliser sa configuration et son budget consignés pour interpréter les résultats. Une affirmation sur la fréquence des victoires d’un algorithme dépend des instances, des germes et de l’effort testés. Les résultats agrégés historiques ne doivent pas être transférés à une implémentation révisée sans reproduire la comparaison.</p>
 <style type="text/css">
         span.MJX_Assistive_MathML {
           position:absolute!important;

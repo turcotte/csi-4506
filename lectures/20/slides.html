@@ -256,7 +256,7 @@ Marcel Turcotte
 </div>
 </div>
 
-  <p class="date">Version: nov. 24, 2026 14h41</p>
+  <p class="date">Version: nov. 29, 2026 21h25</p>
 </section>
 <section>
 <section id="préambule" class="title-slide slide level1 center">
@@ -306,7 +306,7 @@ Marcel Turcotte
 <li><strong>Identifier</strong> les rôles de la représentation, de l’adaptation, de la sélection, du croisement, de la mutation et de l’élitisme.</li>
 <li><strong>Construire</strong> un algorithme génétique binaire pour le problème du sac à dos 0/1.</li>
 <li><strong>Distinguer</strong> la valeur d’adaptation utilisée pour la sélection, la faisabilité et la valeur de la meilleure solution réalisable.</li>
-<li><strong>Interpréter</strong> une exécution avec graine fixée et la trace des valeurs d’adaptation de sa population, sans y voir une garantie de performance.</li>
+<li><strong>Interpréter</strong> une exécution avec germe fixé et la trace des valeurs d’adaptation de sa population, sans y voir une garantie de performance.</li>
 </ul>
 
 <aside class="notes">
@@ -332,7 +332,7 @@ Marcel Turcotte
 </section>
 <section id="tendances-en-ia" class="slide level2">
 <h2>Tendances en IA</h2>
-<p></p><div id="tweet-36717"></div><script>tweet={"url":"https:\/\/x.com\/fchollet\/status\/1854246566753890733","author_name":"François Chollet","author_url":"https:\/\/x.com\/fchollet","html":"\u003Cblockquote class=\"twitter-tweet\" align=\"center\"\u003E\u003Cp lang=\"en\" dir=\"ltr\"\u003ESimilarly, there are several research directions today seen as long-abandoned failures, that are only waiting for the right amount of attention and the right level of compute scale to shine. Genetic algorithms are one of them.\u003C\/p\u003E&mdash; François Chollet (@fchollet) \u003Ca href=\"https:\/\/x.com\/fchollet\/status\/1854246566753890733?ref_src=twsrc%5Etfw\"\u003ENovember 6, 2024\u003C\/a\u003E\u003C\/blockquote\u003E\n\u003Cscript async src=\"https:\/\/platform.x.com\/widgets.js\" charset=\"utf-8\"\u003E\u003C\/script\u003E\n\n","width":550,"height":null,"type":"rich","cache_age":"3153600000","provider_name":"X","provider_url":"https:\/\/x.com","version":"1.0"};document.getElementById("tweet-36717").innerHTML = tweet["html"];</script><p></p>
+<p></p><div id="tweet-16123"></div><script>tweet={"url":"https:\/\/x.com\/fchollet\/status\/1854246566753890733","author_name":"François Chollet","author_url":"https:\/\/x.com\/fchollet","html":"\u003Cblockquote class=\"twitter-tweet\" align=\"center\"\u003E\u003Cp lang=\"en\" dir=\"ltr\"\u003ESimilarly, there are several research directions today seen as long-abandoned failures, that are only waiting for the right amount of attention and the right level of compute scale to shine. Genetic algorithms are one of them.\u003C\/p\u003E&mdash; François Chollet (@fchollet) \u003Ca href=\"https:\/\/x.com\/fchollet\/status\/1854246566753890733?ref_src=twsrc%5Etfw\"\u003ENovember 6, 2024\u003C\/a\u003E\u003C\/blockquote\u003E\n\u003Cscript async src=\"https:\/\/platform.x.com\/widgets.js\" charset=\"utf-8\"\u003E\u003C\/script\u003E\n\n","width":550,"height":null,"type":"rich","cache_age":"3153600000","provider_name":"X","provider_url":"https:\/\/x.com","version":"1.0"};document.getElementById("tweet-16123").innerHTML = tweet["html"];</script><p></p>
 </section>
 <section id="métaheuristiques" class="slide level2">
 <h2>Métaheuristiques</h2>
@@ -1392,8 +1392,8 @@ Voici les chromosomes répétés et leur nombre de répétitions :</code></pre>
           display:block!important;
       }</style></aside>
 </section>
-<section id="une-exécution-avec-graine-fixée" class="slide level2 smaller">
-<h2>Une exécution avec graine fixée</h2>
+<section id="une-exécution-avec-germe-fixé" class="slide level2 smaller">
+<h2>Une exécution avec germe fixé</h2>
 <div id="94ada1de" class="cell" data-execution_count="11">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb26"><pre class="sourceCode numberSource python number-lines code-with-copy"><code class="sourceCode python"><span id="cb26-1"><a aria-label="1"></a>rng <span class="op">=</span> np.random.default_rng(<span class="dv">13</span>)</span>
 <span id="cb26-2"><a aria-label="2"></a>solution, total_value, total_weight, avg_fitness_history, best_fitness_history <span class="op">=</span> genetic_algorithm(</span>
@@ -1484,7 +1484,7 @@ Poids : 847 / capacité 850</code></pre>
 <li>La sélection, le croisement et la mutation ont des rôles distincts ; l’élitisme préserve des individus choisis.</li>
 <li>L’adaptation guide la sélection, tandis que la faisabilité détermine si un sac à dos constitue une réponse acceptable.</li>
 <li>L’algorithme conserve la meilleure solution réalisable rencontrée et enregistre les générations de 0 jusqu’à la génération finale.</li>
-<li>Un exemple avec graine fixée favorise la compréhension et la validation ; les conclusions sur les performances exigent des comparaisons contrôlées.</li>
+<li>Un exemple avec germe fixé favorise la compréhension et la validation ; les conclusions sur les performances exigent des comparaisons contrôlées.</li>
 </ul>
 </section>
 <section id="présentation-suivante" class="slide level2">

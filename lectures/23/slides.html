@@ -254,7 +254,7 @@ Marcel Turcotte
 </div>
 </div>
 
-  <p class="date">Version: nov. 29, 2026 21:10</p>
+  <p class="date">Version: nov. 29, 2026 21:21</p>
 </section>
 <section>
 <section id="préambule" class="title-slide slide level1 center">
@@ -413,14 +413,14 @@ Marcel Turcotte
 <p>Pour chaque <strong>simulation</strong> terminée :</p>
 <ol type="1">
 <li><strong>Sélection :</strong> suivre un chemin dans l’arbre mémorisé.</li>
-<li><strong>Expansion :</strong> ajouter un prolongement non essayé lorsque c’est approprié.</li>
+<li><strong>Développement</strong> (<em>expansion</em>) <strong>:</strong> ajouter un prolongement non essayé lorsque c’est approprié.</li>
 <li><strong>Simulation</strong> (<em>rollout</em>) <strong>:</strong> simuler d’autres coups jusqu’à un état terminal.</li>
 <li><strong>Rétropropagation :</strong> mettre à jour les statistiques le long du chemin sélectionné.</li>
 </ol>
 
 <aside class="notes">
 <p>La rétropropagation signifie ici la remontée du retour d’une simulation dans l’arbre de recherche. Elle ne calcule pas de dérivées et n’entraîne pas les poids d’un réseau de neurones.</p>
-<p>MCTS admet différentes règles d’expansion, de simulation et de remontée des retours. Notre exemple visuel développe les enfants d’une feuille après sa première simulation. L’implémentation de la présentation 24 ajoute plutôt un enfant non essayé par simulation. Les deux illustrent les mêmes quatre étapes; le moment de l’expansion est un choix de conception. Les états terminaux sont évalués directement.</p>
+<p>MCTS admet différentes règles de développement, de simulation et de remontée des retours. Notre exemple visuel développe les enfants d’une feuille après sa première simulation. L’implémentation de la présentation 24 ajoute plutôt un enfant non essayé par simulation. Les deux illustrent les mêmes quatre étapes; le moment du développement est un choix de conception. Les états terminaux sont évalués directement.</p>
 <style type="text/css">
         span.MJX_Assistive_MathML {
           position:absolute!important;
@@ -452,7 +452,7 @@ Marcel Turcotte
 <tbody>
 <tr class="odd">
 <td><strong>Politique d’arbre</strong> (<em>tree policy</em>)</td>
-<td>Guide le parcours de l’arbre mémorisé et détermine où l’expansion a lieu.</td>
+<td>Guide le parcours de l’arbre mémorisé et détermine où le développement a lieu.</td>
 </tr>
 <tr class="even">
 <td><strong>Politique de simulation</strong> (<em>rollout policy</em>, ou <em>default policy</em>)</td>
@@ -524,12 +524,12 @@ Marcel Turcotte
 <p>Comme <strong>BFS</strong>, <strong>DFS</strong> et <span class="math inline">A^\star</span>, <strong>MCTS</strong> explore progressivement un espace de recherche.</p>
 <ul>
 <li>BFS, DFS et <span class="math inline">A^\star</span> sélectionnent un nœud dans une <strong>frontière</strong>.</li>
-<li>MCTS suit un <strong>chemin dans son arbre mémorisé</strong> pour déterminer où effectuer la prochaine expansion.</li>
+<li>MCTS suit un <strong>chemin dans son arbre mémorisé</strong> pour déterminer où effectuer le prochain développement.</li>
 </ul>
 
 <aside class="notes">
-<p>BFS sélectionne l’entrée la plus ancienne de la frontière, DFS la plus récente, et A* une entrée de valeur <span class="math inline">g+h</span> minimale. Leur frontière contient des nœuds générés en attente d’expansion.</p>
-<p>MCTS n’a pas nécessairement besoin d’une structure distincte pour la frontière. Dans l’implémentation de la présentation 24, la sélection descend dans l’arbre mémorisé jusqu’à atteindre une position terminale ou un nœud avec une action non essayée. Un tel nœud peut déjà avoir des enfants : l’expansion n’est pas limitée aux feuilles mémorisées. Un nœud non terminal avec une action non essayée peut acquérir un enfant supplémentaire.</p>
+<p>BFS sélectionne l’entrée la plus ancienne de la frontière, DFS la plus récente, et A* une entrée de valeur <span class="math inline">g+h</span> minimale. Leur frontière contient des nœuds générés en attente de développement.</p>
+<p>MCTS n’a pas nécessairement besoin d’une structure distincte pour la frontière. Dans l’implémentation de la présentation 24, la sélection descend dans l’arbre mémorisé jusqu’à atteindre une position terminale ou un nœud avec une action non essayée. Un tel nœud peut déjà avoir des enfants : le développement n’est pas limité aux feuilles mémorisées. Un nœud non terminal avec une action non essayée peut acquérir un enfant supplémentaire.</p>
 <p>Le lien utile est la limite entre les suites explorées et inexplorées. Les algorithmes diffèrent dans leur manière de choisir où étendre la recherche.</p>
 <style type="text/css">
         span.MJX_Assistive_MathML {
@@ -599,7 +599,7 @@ Marcel Turcotte
 </ul>
 
 <aside class="notes">
-<p>Les deux méthodes conservent de l’information issue de la recherche antérieure. Notre implémentation de A* enregistre les meilleurs coûts de chemin connus et conserve les chemins dans les entrées de la frontière. Sa prochaine expansion est sélectionnée dans la frontière, mais ce choix dépend de l’information accumulée lors des expansions précédentes.</p>
+<p>Les deux méthodes conservent de l’information issue de la recherche antérieure. Notre implémentation de A* enregistre les meilleurs coûts de chemin connus et conserve les chemins dans les entrées de la frontière. Le prochain nœud à développer est choisi dans la frontière, mais ce choix dépend de l’information accumulée lors des développements précédents.</p>
 <p>MCTS conserve les nombres de visites et les retours cumulés. Dans notre implémentation, chaque simulation terminée met à jour le chemin sélectionné dans l’arbre mémorisé, et non tous les nœuds mémorisés. Le retour terminal résume la continuation échantillonnée; ses états intermédiaires ne sont pas tous conservés comme nœuds de l’arbre.</p>
 <p>Davantage de simulations fournissent des observations supplémentaires et aident généralement à identifier les actions prometteuses, mais une estimation ou une recommandation particulière ne s’améliore pas nécessairement après chaque simulation. Un nombre fini de simulations ne prouve pas que le coup recommandé est optimal.</p>
 <style type="text/css">
@@ -624,7 +624,7 @@ Marcel Turcotte
 <li>Les <strong>simulations</strong> explorent des suites au-delà de cet arbre sans conserver ces états comme nœuds de l’arbre.</li>
 </ul>
 <aside class="notes">
-<p>Les règles du jeu définissent un espace de recherche implicite : les successeurs peuvent être générés au besoin, sans énumérer à l’avance l’arbre de jeu entier. MCTS mémorise un arbre partiel dans cet espace. L’expansion ajoute des nœuds explicites; la simulation génère des suites temporaires au-delà de l’arbre mémorisé.</p>
+<p>Les règles du jeu définissent un espace de recherche implicite : les successeurs peuvent être générés au besoin, sans énumérer à l’avance l’arbre de jeu entier. MCTS mémorise un arbre partiel dans cet espace. Le développement ajoute des nœuds explicites; la simulation génère des suites temporaires au-delà de l’arbre mémorisé.</p>
 <p>BFS, DFS et A* peuvent aussi utiliser des objets nœuds explicites et des liens vers les parents. Nos implémentations précédentes mémorisent les entrées de la frontière, les chemins et l’information sur les états atteints. L’utilisation de structures de données explicites n’est donc pas propre à MCTS.</p>
 <p>Ce qui distingue notre arbre MCTS, ce sont les statistiques de recherche conservées dans ses nœuds. Elles résument les issues des simulations et guident les visites répétées <span class="citation" data-cites="Browne:2012aa">(<a href="#/références" role="doc-biblioref" onclick="">Browne et al. 2012</a>)</span>.</p>
 <style type="text/css">
@@ -737,7 +737,7 @@ Marcel Turcotte
           display:block!important;
       }</style></aside>
 <aside><div>
-<p>Adapté de : <a href="https://youtu.be/UXW2yZndl7U">Monte Carlo Tree Search</a> de John Levine, publié sur YouTube le 2017-03-06.</p>
+<p>Adapté de : <a href="https://youtu.be/UXW2yZndl7U" class="external" data-icon="true">Monte Carlo Tree Search</a> de John Levine, publié sur YouTube le 2017-03-06.</p>
 </div></aside></section>
 <section id="exemple-détaillé-1" class="slide level2">
 <h2>Exemple détaillé</h2>
@@ -818,7 +818,7 @@ Marcel Turcotte
           display:block!important;
       }</style></aside>
 <aside><div>
-<p>1.2 <strong>Expansion</strong>. Selon la convention de cette illustration, cette feuille non visitée est échantillonnée avant l’ajout de ses enfants.</p>
+<p>1.2 <strong>Développement</strong>. Selon la convention de cette illustration, cette feuille non visitée est échantillonnée avant l’ajout de ses enfants.</p>
 </div></aside></section>
 <section id="exemple-détaillé-1.3" class="slide level2">
 <h2>Exemple détaillé (1.3)</h2>
@@ -901,7 +901,7 @@ Marcel Turcotte
 </div>
 
 <aside><div>
-<p>2.2 <strong>Expansion</strong>. Cette feuille non visitée est échantillonnée avant l’ajout de ses enfants.</p>
+<p>2.2 <strong>Développement</strong>. Cette feuille non visitée est échantillonnée avant l’ajout de ses enfants.</p>
 </div></aside></section>
 <section id="exemple-détaillé-2.3" class="slide level2">
 <h2>Exemple détaillé (2.3)</h2>
@@ -969,7 +969,7 @@ Marcel Turcotte
 </div>
 
 <aside><div>
-<p>3.2 <strong>Expansion</strong> du nœud.</p>
+<p>3.2 <strong>Développement</strong> du nœud.</p>
 </div></aside></section>
 <section id="exemple-détaillé-3.2-1" class="slide level2">
 <h2>Exemple détaillé (3.2)</h2>
@@ -980,7 +980,7 @@ Marcel Turcotte
 </div>
 
 <aside><div>
-<p>3.2 <strong>Expansion</strong> du nœud. Selon la convention de cette illustration, la feuille déjà visitée est maintenant développée.</p>
+<p>3.2 <strong>Développement</strong> du nœud. Selon la convention de cette illustration, la feuille déjà visitée est maintenant développée.</p>
 </div></aside></section>
 <section id="exemple-détaillé-3.3" class="slide level2">
 <h2>Exemple détaillé (3.3)</h2>
@@ -1047,7 +1047,7 @@ Marcel Turcotte
 </div>
 
 <aside><div>
-<p>4.2 <strong>Expansion</strong>.</p>
+<p>4.2 <strong>Développement</strong>.</p>
 </div></aside></section>
 <section id="exemple-détaillé-4.2-1" class="slide level2">
 <h2>Exemple détaillé (4.2)</h2>
@@ -1058,7 +1058,7 @@ Marcel Turcotte
 </div>
 
 <aside><div>
-<p>4.2 <strong>Expansion</strong>. Les deux nœuds non visités ont la même priorité UCT, <span class="math inline">\infty</span>.</p>
+<p>4.2 <strong>Développement</strong>. Les deux nœuds non visités ont la même priorité UCT, <span class="math inline">\infty</span>.</p>
 <p>Sélection de <span class="math inline">S_5</span>.</p>
 </div></aside></section>
 <section id="exemple-détaillé-4.3" class="slide level2">
@@ -1151,14 +1151,14 @@ Marcel Turcotte
 <section id="résumé-quatre-étapes" class="slide level2">
 <h2>Résumé : quatre étapes</h2>
 <ol type="1">
-<li><strong>Sélection :</strong> descendre dans l’arbre mémorisé à l’aide de UCT.</li>
-<li><strong>Expansion :</strong> ajouter un prolongement légal non essayé lorsque c’est possible.</li>
+<li><strong>Sélection :</strong> descendre dans l’arbre mémorisé à l’aide d’UCT.</li>
+<li><strong>Développement :</strong> ajouter un prolongement légal non essayé lorsque c’est possible.</li>
 <li><strong>Simulation :</strong> échantillonner une suite de coups ou évaluer directement un état terminal.</li>
 <li><strong>Rétropropagation :</strong> mettre à jour les nombres de visites et les retours du chemin visité.</li>
 </ol>
 
 <aside class="notes">
-<p>Le chemin de sélection appartient à l’arbre explicite; la simulation peut se prolonger au-delà. L’implémentation de base enregistre le retour le long du chemin mémorisé, et non un nœud distinct pour chaque état de la simulation. La convention d’expansion de l’exemple diffère de celle de l’implémentation par son moment d’exécution, comme précisé avant le déroulement détaillé.</p>
+<p>Le chemin de sélection appartient à l’arbre explicite; la simulation peut se prolonger au-delà. L’implémentation de base enregistre le retour le long du chemin mémorisé, et non un nœud distinct pour chaque état de la simulation. La convention de développement de l’exemple diffère de celle de l’implémentation par son moment d’exécution, comme précisé avant le déroulement détaillé.</p>
 <style type="text/css">
         span.MJX_Assistive_MathML {
           position:absolute!important;
@@ -1477,7 +1477,7 @@ T_0=-\frac{\Delta E}{\ln p_0}.
 </span></p>
 <p>Pour <span class="math inline">\Delta E=10</span> et <span class="math inline">p_0=0.80</span>, cela donne <span class="math inline">T_0\approx44.8</span> dans les unités de l’objectif. Doubler l’augmentation du coût exige de doubler la température pour préserver cette probabilité d’acceptation. La cible exprime une quantité souhaitée d’exploration initiale; le pourcentage n’est pas une recommandation universelle.</p>
 <p><strong>Calibrer un échantillon.</strong> Donner à un déplacement représentatif une probabilité d’acceptation de 80 % diffère du fait de fixer à 80 % la probabilité moyenne sur un ensemble de propositions qui dégradent l’objectif. Le devoir 4 utilise cette seconde approche avec un échantillon pilote d’augmentations du coût; suivez sa procédure publiée. Cette cible ne concerne que les déplacements qui dégradent l’objectif. Ceux qui améliorent l’objectif ou préservent le coût sont toujours acceptés.</p>
-<p>Le <span class="math inline">C</span> de UCT a lui aussi un sens relatif à l’échelle des récompenses : il détermine dans quelle mesure une prime peut compenser une différence entre les moyennes actuelles. La ressemblance concerne l’échelle et l’exploration, et non une équivalence entre les algorithmes.</p>
+<p>Le <span class="math inline">C</span> d’UCT a lui aussi un sens relatif à l’échelle des récompenses : il détermine dans quelle mesure une prime peut compenser une différence entre les moyennes actuelles. La ressemblance concerne l’échelle et l’exploration, et non une équivalence entre les algorithmes.</p>
 <style type="text/css">
         span.MJX_Assistive_MathML {
           position:absolute!important;
@@ -1562,14 +1562,14 @@ C\left(\sqrt{\frac{\ln N}{n_1}}-
 <section id="small-and-large-c" class="slide level2">
 <h2>Petites et grandes valeurs de C</h2>
 <ul>
-<li><strong><span class="math inline">C=0</span> :</strong> après l’expansion initiale des coups non essayés, la sélection est gloutonne selon les moyennes actuelles.</li>
+<li><strong><span class="math inline">C=0</span> :</strong> après le développement initial des coups non essayés, la sélection est gloutonne selon les moyennes actuelles.</li>
 <li><strong>Grand <span class="math inline">C</span> :</strong> le déséquilibre des visites a plus d’influence par rapport aux moyennes actuelles.</li>
 <li><strong>Valeurs intermédiaires :</strong> étudier le compromis avec un budget précisé.</li>
 </ul>
 <aside class="notes">
 <p><strong>Petit <span class="math inline">C</span>.</strong> Des simulations initiales chanceuses ou malchanceuses peuvent avoir une influence durable, car la sélection revisite les branches actuellement favorisées. Lorsque les estimations des simulations sont relativement peu bruitées et que les bonnes actions sont faciles à distinguer, une constante plus petite peut concentrer un budget limité sur ces actions. Si les estimations initiales sont peu fiables, le même engagement précoce peut laisser une action réellement forte insuffisamment étudiée.</p>
 <p><strong>Grand <span class="math inline">C</span>.</strong> La recherche tend à répartir davantage de simulations entre les possibilités. Cela peut recueillir de l’information utile lorsque les simulations sont bruitées, tout en consacrant davantage d’un budget limité à des actions dont les moyennes semblent actuellement faibles. La forme de l’arbre et le niveau de jeu dépendent toujours de la position et du budget.</p>
-<p><strong>Expansion initiale.</strong> L’implémentation de la présentation 24 essaie chaque action légale non essayée avant de choisir parmi les enfants avec UCT. Même <span class="math inline">C=0</span> ne supprime pas cette expansion initiale. Un petit budget de simulations peut être consacré presque entièrement aux premières visites.</p>
+<p><strong>Développement initial.</strong> L’implémentation de la présentation 24 essaie chaque action légale non essayée avant de choisir parmi les enfants avec UCT. Même <span class="math inline">C=0</span> ne supprime pas ce développement initial. Un petit budget de simulations peut être consacré presque entièrement aux premières visites.</p>
 <p><strong>Un compromis intermédiaire.</strong> Si un engagement précoce manque de bonnes possibilités tandis qu’un échantillonnage très large laisse les branches prometteuses insuffisamment étudiées, une valeur intermédiaire peut donner un taux de victoire supérieur à ceux des deux extrêmes. Ce sommet éventuel est une question empirique, et non une courbe garantie. Une bonne valeur peut changer avec le bruit des simulations et le budget de calcul.</p>
 <p><strong>Quoi observer.</strong> Gardez fixes la position, l’échelle des récompenses, l’adversaire et le budget de simulations. Comparez les nombres de visites à la racine, la largeur et la profondeur de l’arbre, ainsi que les victoires, parties nulles et défaites avec différents germes. Ces observations montrent à la fois où le calcul est consacré et si cette répartition améliore le jeu. Les constantes numériques sont des réglages à étudier, et non des recommandations universelles.</p>
 <style type="text/css">

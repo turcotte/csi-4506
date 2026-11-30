@@ -14,13 +14,13 @@ CSI 4506 Introduction à l’intelligence artificielle
 
 ## Participer
 
-- [diapositives](slides.llms.md) ([PDF](slides.pdf), [carnet Jupyter](slides.ipynb))
+- [présentation](slides.llms.md) ([PDF](slides.pdf), [carnet Jupyter](slides.ipynb))
 
 ## S’exercer
 
 - Distinguer la politique d’arbre, la politique de simulation et la valeur d’une position.
 - Prédire quel enfant reçoit la prochaine simulation, puis mettre à jour les nombres de visites et les retours cumulés le long du chemin visité.
-- Expliquer en quoi l’augmentation du nombre de visites d’un enfant diffère de celle de son parent dans le terme d’exploration de UCT.
+- Expliquer en quoi l’augmentation du nombre de visites d’un enfant diffère de celle de son parent dans le terme d’exploration d’UCT.
 - Distinguer la sélection d’un enfant pendant la recherche du choix du coup à jouer à l’expiration du budget.
 - Expliquer pourquoi un retour moyen actuel est une estimation plutôt qu’une garantie minimax.
 - Discuter de la manière dont le bruit des simulations et un budget fixe peuvent favoriser différentes constantes d’exploration.

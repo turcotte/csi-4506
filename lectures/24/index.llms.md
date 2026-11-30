@@ -14,11 +14,11 @@ CSI 4506 Introduction à l’intelligence artificielle
 
 ## Participer
 
-- [Diapositives](slides.llms.md) ([PDF](slides.pdf), [carnet Jupyter](slides.ipynb))
+- [présentation](slides.llms.md) ([PDF](slides.pdf), [carnet Jupyter](slides.ipynb))
 
 ## S’exercer
 
-- Relier la sélection, l’expansion, la simulation et la remontée du résultat aux quatre méthodes de l’implémentation fournie.
+- Relier la sélection, le développement, la simulation et la remontée du résultat aux quatre méthodes de l’implémentation fournie.
 - Mettre à jour les nombres de visites et les retours cumulés le long d’un chemin mémorisé après une victoire de X, une victoire de O ou une partie nulle.
 - Prédire comment le budget de simulations et la constante d’exploration modifient la répartition des visites à la racine.
 - Comparer MCTS aux joueurs aléatoire et Minimax dans les deux rôles. Distinguer les observations stochastiques des garanties de Minimax.

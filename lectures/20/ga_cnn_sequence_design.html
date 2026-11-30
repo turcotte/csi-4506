@@ -549,7 +549,7 @@ window.Quarto = {
     <div>
     <div class="quarto-title-meta-heading">Date de publication</div>
     <div class="quarto-title-meta-contents">
-      <p class="date">Version: nov. 24, 2026 11h42</p>
+      <p class="date">Version: nov. 29, 2026 21h25</p>
     </div>
   </div>
   
@@ -593,7 +593,7 @@ window.Quarto = {
 <p>La première exécution télécharge les données et entraîne le CNN. Les suivantes réutilisent le modèle local et sa transformation de la cible lorsque les paramètres et la standardisation de la cible correspondent. Définissez <code>FORCE_RETRAIN = True</code> pour entraîner de nouveau le modèle. Le cache local est stocké dans <code>.ga_cnn_cache</code>, dans le répertoire de travail ; il ne contient aucun résultat de l’AG.</p>
 <section id="importations-et-paramètres-reproductibles" class="level2" data-number="2.1">
 <h2 data-number="2.1" class="anchored" data-anchor-id="importations-et-paramètres-reproductibles"><span class="header-section-number">2.1</span> Importations et paramètres reproductibles</h2>
-<p>Utilisez un environnement Python avec TensorFlow, pandas, NumPy et scikit-learn. L’entraînement sur 220 000 séquences constitue l’étape coûteuse ; un GPU est utile, mais n’est pas requis. La graine fixe la partition des données et initialise les générateurs de nombres aléatoires. Les résultats numériques peuvent néanmoins varier selon le matériel.</p>
+<p>Utilisez un environnement Python avec TensorFlow, pandas, NumPy et scikit-learn. L’entraînement sur 220 000 séquences constitue l’étape coûteuse ; un GPU est utile, mais n’est pas requis. Le germe fixe la partition des données et initialise les générateurs de nombres aléatoires. Les résultats numériques peuvent néanmoins varier selon le matériel.</p>
 <div id="cnn-setup" class="cell" data-execution_count="1">
 <details class="code-fold">
 <summary>Importations, paramètres d’entraînement et chemins du cache local</summary>
@@ -1045,7 +1045,7 @@ F(s) = \widehat{\operatorname{MRL}}(s)
 <h2 data-number="4.1" class="anchored" data-anchor-id="représentation-des-séquences-candidates"><span class="header-section-number">4.1</span> Représentation des séquences candidates</h2>
 <p>Un chromosome est un tableau de longueur 50 contenant des valeurs catégorielles : <code>0</code>, <code>1</code>, <code>2</code> et <code>3</code> représentent A, C, G et T. Les répétitions de nucléotides sont valides. Contrairement à une tournée du voyageur de commerce, une séquence <strong>n’est pas une permutation</strong> : le croisement uniforme et les substitutions de nucléotides préservent sa représentation sans étape de réparation.</p>
 <p>Les fonctions de conversion suivantes relient les tableaux d’entiers de l’AG aux chaînes acceptées par la fonction de prédiction du CNN.</p>
-<div id="bf5e10c1" class="cell" data-execution_count="7">
+<div id="5b0da0a1" class="cell" data-execution_count="7">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb10"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb10-1"><a href="#cb10-1" aria-hidden="true" tabindex="-1"></a>GA_ALPHABET <span class="op">=</span> np.array(<span class="bu">list</span>(<span class="st">"ACGT"</span>))</span>
 <span id="cb10-2"><a href="#cb10-2" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb10-3"><a href="#cb10-3" aria-hidden="true" tabindex="-1"></a></span>
@@ -1064,7 +1064,7 @@ F(s) = \widehat{\operatorname{MRL}}(s)
 <section id="évaluation-dune-population" class="level2" data-number="4.2">
 <h2 data-number="4.2" class="anchored" data-anchor-id="évaluation-dune-population"><span class="header-section-number">4.2</span> Évaluation d’une population</h2>
 <p>Le prédicteur renvoie la MRL dans ses unités originales. Pour chaque candidate, nous soustrayons la prédiction de référence et la pénalité associée au nombre de positions modifiées. La prédiction du CNN est une composante de la valeur d’adaptation ; avec une pénalité positive, la candidate ayant la plus grande MRL prédite n’a pas nécessairement la plus grande valeur d’adaptation.</p>
-<div id="a9cffdaf" class="cell" data-execution_count="8">
+<div id="4e4ff926" class="cell" data-execution_count="8">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb11"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb11-1"><a href="#cb11-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> evaluate_sequence_population(population, reference, reference_prediction,</span>
 <span id="cb11-2"><a href="#cb11-2" aria-hidden="true" tabindex="-1"></a>                                 predict_fn, fitness_lambda):</span>
 <span id="cb11-3"><a href="#cb11-3" aria-hidden="true" tabindex="-1"></a>    <span class="co">"""Renvoyer la valeur d’adaptation, la MRL prédite et la distance de Hamming de chaque ligne."""</span></span>
@@ -1083,7 +1083,7 @@ F(s) = \widehat{\operatorname{MRL}}(s)
 <p><strong>Prédisez avant d’exécuter :</strong> si la probabilité de mutation est de 0.02 par position, combien de substitutions attend-on chez un descendant de longueur 50 ? L’espérance est <span class="math inline">50 \times 0.02 = 1</span> ; un descendant peut subir zéro, une ou plusieurs substitutions.</p>
 <p>La sélection par tournoi fonctionne avec des valeurs d’adaptation positives, nulles ou négatives. Chaque tournoi échantillonne des participants distincts et choisit sa candidate ayant le score le plus élevé. Le croisement uniforme échange les positions correspondantes d’une paire sélectionnée. La mutation remplace un nucléotide sélectionné par l’un des trois autres nucléotides : un événement de mutation modifie donc toujours cette position.</p>
 <p>L’élitisme copie un petit nombre de chromosomes distincts ayant une grande valeur d’adaptation dans la population suivante. Éviter les élites en double laisse davantage de places aux descendants ; cela ne garantit pas une population diversifiée. En cas d’égalité des valeurs d’adaptation, nous privilégions moins de positions modifiées pour ordonner les élites et retenir la réponse.</p>
-<div id="e9995694" class="cell" data-execution_count="9">
+<div id="04c87705" class="cell" data-execution_count="9">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb12"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb12-1"><a href="#cb12-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> select_sequence_parents(population, fitness, tournament_size, rng):</span>
 <span id="cb12-2"><a href="#cb12-2" aria-hidden="true" tabindex="-1"></a>    <span class="co">"""Sélectionner un parent par membre de la population, avec remise entre les tournois."""</span></span>
 <span id="cb12-3"><a href="#cb12-3" aria-hidden="true" tabindex="-1"></a>    selected <span class="op">=</span> []</span>
@@ -1140,7 +1140,7 @@ F(s) = \widehat{\operatorname{MRL}}(s)
 </span></p>
 <p>évaluations individuelles de séquences. Un appel au CNN par lot évalue plusieurs séquences ; nous comptons les séquences, et non les appels. Les chromosomes répétés sont réévalués dans cette implémentation simple. Supprimer les doublons du tableau final ne réduit pas ce budget.</p>
 <p>L’historique enregistre la <strong>meilleure valeur d’adaptation rencontrée</strong>, la MRL prédite et le nombre de modifications de la candidate retenue, ainsi que la valeur d’adaptation moyenne de la population courante. La prédiction de la candidate retenue n’augmente pas nécessairement de façon monotone lorsque la pénalité de modification est positive.</p>
-<div id="7f493b1d" class="cell" data-execution_count="10">
+<div id="31326cbe" class="cell" data-execution_count="10">
 <details class="code-fold">
 <summary>Afficher l’AG complet pour les séquences</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb13"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb13-1"><a href="#cb13-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> run_sequence_ga(predict_fn, reference_sequence, <span class="op">*</span>, rng,</span>
@@ -1238,7 +1238,7 @@ F(s) = \widehat{\operatorname{MRL}}(s)
 <h2 data-number="5.1" class="anchored" data-anchor-id="choisir-une-référence-et-fixer-le-budget-de-recherche"><span class="header-section-number">5.1</span> Choisir une référence et fixer le budget de recherche</h2>
 <p>Nous prenons la première séquence composée uniquement de A/C/G/T dans la partition d’apprentissage. Cette règle choisit un point de départ sans rechercher une valeur mesurée ou prédite favorable. Ce choix convient à une démonstration d’optimisation ; il ne constitue pas un test indépendant de la précision prédictive du CNN. La partition de test reste réservée et ne sert ni à choisir la référence ni à ajuster l’AG.</p>
 <p>Les données utilisent <code>T</code> dans leurs chaînes de nucléotides, et nous conservons cette convention ; le nucléotide correspondant dans l’ARN s’écrit habituellement <code>U</code>. Bien que l’encodeur d’apprentissage accepte aussi le symbole inconnu <code>N</code>, l’AG utilise uniquement les quatre symboles non ambigus A/C/G/T.</p>
-<p>Nous comparons <span class="math inline">\lambda=0</span> à <span class="math inline">\lambda=0.10</span>. La valeur positive sert d’illustration ; ce n’est pas un seuil biologique étalonné. Les deux exécutions utilisent la même taille de population, le même nombre de générations et la même graine aléatoire initiale. Elles commencent ainsi avec la même population ; la sélection peut faire diverger les populations suivantes.</p>
+<p>Nous comparons <span class="math inline">\lambda=0</span> à <span class="math inline">\lambda=0.10</span>. La valeur positive sert d’illustration ; ce n’est pas un seuil biologique étalonné. Les deux exécutions utilisent la même taille de population, le même nombre de générations et le même germe aléatoire initial. Elles commencent ainsi avec la même population ; la sélection peut faire diverger les populations suivantes.</p>
 <div id="sequence-ga-experiment" class="cell" data-execution_count="11">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb14"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb14-1"><a href="#cb14-1" aria-hidden="true" tabindex="-1"></a>reference_sequence <span class="op">=</span> <span class="bu">next</span>(</span>
 <span id="cb14-2"><a href="#cb14-2" aria-hidden="true" tabindex="-1"></a>    sequence</span>
@@ -1434,7 +1434,7 @@ Modifiées:     ^              ^                           ^  </code></pre>
 <p>Ces prolongements utilisent le CNN déjà entraîné ; ils ne nécessitent pas de nouvel entraînement.</p>
 <ul>
 <li><strong>Pénalité :</strong> essayez quelques valeurs de <span class="math inline">\lambda</span> déclarées à l’avance. Comparez le gain prédit et les positions modifiées à budgets d’évaluation égaux. Une pénalité plus forte produit-elle toujours moins de modifications dans une exécution stochastique finie ? Expliquez pourquoi la pénalité exprime une préférence plutôt qu’une contrainte stricte.</li>
-<li><strong>Aléa :</strong> répétez les deux configurations avec une courte liste de graines appariées. Gardez la référence et tous les autres paramètres fixes. Résumez la variabilité au lieu de tirer une conclusion générale d’une seule paire de trajectoires.</li>
+<li><strong>Aléa :</strong> répétez les deux configurations avec une courte liste de germes appariés. Gardez la référence et tous les autres paramètres fixes. Résumez la variabilité au lieu de tirer une conclusion générale d’une seule paire de trajectoires.</li>
 <li><strong>Une méthode de référence :</strong> comparez l’AG à une recherche aléatoire qui inclut la référence et utilise le même nombre d’évaluations individuelles de séquences. Que révélerait cette comparaison sur l’apport de la sélection et de la variation ?</li>
 </ul>
 <p>N’ajustez pas ces choix à partir des étiquettes de test réservées. L’évaluation de la précision du modèle de substitution sur les données originales est une expérience différente du test des séquences générées.</p>

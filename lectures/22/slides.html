@@ -254,7 +254,7 @@ Marcel Turcotte
 </div>
 </div>
 
-  <p class="date">Version: nov. 28, 2026 13:50</p>
+  <p class="date">Version: nov. 29, 2026 21:26</p>
 </section>
 <section>
 <section id="préambule" class="title-slide slide level1 center">
@@ -343,7 +343,7 @@ Marcel Turcotte
 </div></aside></section>
 <section id="game" class="slide level2 scrollable">
 <h2><code>Game</code></h2>
-<div id="88b81dbd" class="cell" data-execution_count="2">
+<div id="7df711d7" class="cell" data-execution_count="1">
 <details class="code-fold">
 <summary>Code</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode numberSource python number-lines code-with-copy"><code class="sourceCode python"><span id="cb1-1"><a aria-label="1"></a><span class="kw">class</span> Game:</span>
@@ -444,7 +444,7 @@ Marcel Turcotte
 </section>
 <section id="bibliothèques-requises" class="slide level2">
 <h2>Bibliothèques requises</h2>
-<div id="3c8c7861" class="cell" data-execution_count="3">
+<div id="30dd7f45" class="cell" data-execution_count="2">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb3"><pre class="sourceCode numberSource python number-lines code-with-copy"><code class="sourceCode python"><span id="cb3-1"><a aria-label="1"></a><span class="im">import</span> math</span>
 <span id="cb3-2"><a aria-label="2"></a><span class="im">import</span> random</span>
 <span id="cb3-3"><a aria-label="3"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
@@ -453,7 +453,7 @@ Marcel Turcotte
 </section>
 <section id="tictactoe" class="slide level2">
 <h2><code>TicTacToe</code></h2>
-<div id="3c1cc725" class="cell" data-execution_count="4">
+<div id="9c1910a0" class="cell" data-execution_count="3">
 <details class="code-fold">
 <summary>Code</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb4"><pre class="sourceCode numberSource python number-lines code-with-copy"><code class="sourceCode python"><span id="cb4-1"><a aria-label="1"></a><span class="kw">class</span> TicTacToe(Game):</span>
@@ -743,7 +743,7 @@ Marcel Turcotte
 </section>
 <section id="solver" class="slide level2">
 <h2><code>Solver</code></h2>
-<div id="8adfd8d8" class="cell" data-execution_count="5">
+<div id="ce193e0f" class="cell" data-execution_count="4">
 <details class="code-fold">
 <summary>Code</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb13"><pre class="sourceCode numberSource python number-lines code-with-copy"><code class="sourceCode python"><span id="cb13-1"><a aria-label="1"></a><span class="kw">class</span> Solver:</span>
@@ -826,7 +826,7 @@ Marcel Turcotte
 </section>
 <section id="randomsolver" class="slide level2">
 <h2><code>RandomSolver</code></h2>
-<div id="fb27fb26" class="cell" data-execution_count="6">
+<div id="84074654" class="cell" data-execution_count="5">
 <details class="code-fold">
 <summary>Code</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb15"><pre class="sourceCode numberSource python number-lines code-with-copy"><code class="sourceCode python"><span id="cb15-1"><a aria-label="1"></a><span class="kw">class</span> RandomSolver(Solver):</span>
@@ -870,7 +870,7 @@ Marcel Turcotte
 </div></aside></section>
 <section id="gamerunner" class="slide level2">
 <h2><code>GameRunner</code></h2>
-<div id="1f74e2f1" class="cell" data-execution_count="7">
+<div id="0cd29b7b" class="cell" data-execution_count="6">
 <details class="code-fold">
 <summary>Code</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb17"><pre class="sourceCode numberSource python number-lines code-with-copy"><code class="sourceCode python"><span id="cb17-1"><a aria-label="1"></a><span class="kw">class</span> GameRunner:</span>
@@ -961,7 +961,7 @@ Marcel Turcotte
 </section>
 <section id="framework-example" class="slide level2 scrollable">
 <h2>Exemple</h2>
-<div id="49e9f336" class="cell" data-execution_count="8">
+<div id="c4a26df8" class="cell" data-execution_count="7">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb19"><pre class="sourceCode numberSource python number-lines code-with-copy"><code class="sourceCode python"><span id="cb19-1"><a aria-label="1"></a>game <span class="op">=</span> TicTacToe()</span>
 <span id="cb19-2"><a aria-label="2"></a>runner <span class="op">=</span> GameRunner(game)</span>
 <span id="cb19-3"><a aria-label="3"></a></span>
@@ -975,7 +975,7 @@ Marcel Turcotte
 </div>
 
 <aside class="notes">
-<p>Le premier plateau est la position initiale; le second est la position terminale atteinte après une partie complète. Le gestionnaire alterne les appels aux deux solveurs, applique chaque coup légal au moyen de l’interface du jeu et s’arrête lorsqu’un joueur gagne ou que la partie est nulle. Les graines rendent cette démonstration reproductible; elles ne donnent pas de stratégie aux solveurs. Définissez <code>verbose=True</code> lors de la construction du gestionnaire pour examiner chaque plateau intermédiaire séparément.</p>
+<p>Le premier plateau est la position initiale; le second est la position terminale atteinte après une partie complète. Le gestionnaire alterne les appels aux deux solveurs, applique chaque coup légal au moyen de l’interface du jeu et s’arrête lorsqu’un joueur gagne ou que la partie est nulle. Les germes rendent cette démonstration reproductible; ils ne donnent pas de stratégie aux solveurs. Définissez <code>verbose=True</code> lors de la construction du gestionnaire pour examiner chaque plateau intermédiaire séparément.</p>
 <style type="text/css">
         span.MJX_Assistive_MathML {
           position:absolute!important;
@@ -988,7 +988,7 @@ Marcel Turcotte
           display:block!important;
       }</style></aside>
 </section>
-<section id="framework-example-output" class="slide level2 scrollable output-location-slide"><h2>Exemple</h2><div class="cell output-location-slide" data-execution_count="8">
+<section id="framework-example-output" class="slide level2 scrollable output-location-slide"><h2>Exemple</h2><div class="cell output-location-slide" data-execution_count="7">
 <div class="cell-output cell-output-display">
 <div>
 <figure>
@@ -1008,7 +1008,7 @@ Marcel Turcotte
 </div>
 </div></section><section id="evaluate_solvers" class="slide level2">
 <h2><code>evaluate_solvers</code></h2>
-<div id="6572265e" class="cell" data-execution_count="9">
+<div id="55f9078d" class="cell" data-execution_count="8">
 <details class="code-fold">
 <summary>Code</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb21"><pre class="sourceCode numberSource python number-lines code-with-copy"><code class="sourceCode python"><span id="cb21-1"><a aria-label="1"></a><span class="kw">def</span> evaluate_solvers(game, solver_X, solver_O, num_games, verbose<span class="op">=</span><span class="va">False</span>):</span>
@@ -1033,7 +1033,7 @@ Marcel Turcotte
 <span id="cb21-20"><a aria-label="20"></a><span class="co">      GameRunner appelle reset() au début de chaque partie. Chaque solveur</span></span>
 <span id="cb21-21"><a aria-label="21"></a><span class="co">      décide quel état propre à la partie effacer et quelle analyse réutiliser.</span></span>
 <span id="cb21-22"><a aria-label="22"></a><span class="co">    - RandomSolver conserve son flux aléatoire : les parties successives ne</span></span>
-<span id="cb21-23"><a aria-label="23"></a><span class="co">      recommencent donc pas la même partie issue de la graine initiale.</span></span>
+<span id="cb21-23"><a aria-label="23"></a><span class="co">      recommencent donc pas la même partie issue du germe initial.</span></span>
 <span id="cb21-24"><a aria-label="24"></a><span class="co">    - Les résultats sont interprétés du point de vue de X :</span></span>
 <span id="cb21-25"><a aria-label="25"></a><span class="co">        +1 -&gt; X gagne</span></span>
 <span id="cb21-26"><a aria-label="26"></a><span class="co">        -1 -&gt; O gagne</span></span>
@@ -1078,7 +1078,7 @@ Marcel Turcotte
 </details>
 </div>
 <aside class="notes">
-<p>Chaque partie commence dans une nouvelle position initiale, avec des rôles X/O fixes. La méthode comptabilise les victoires et les parties nulles sur le nombre de parties demandé. Réinitialiser l’état propre à une partie est différent de réinitialiser la graine d’un générateur aléatoire ou d’effacer délibérément une analyse réutilisable. Ces comptes décrivent les résultats des solveurs et des graines choisis; ils ne sont pas la valeur d’une position au sens de la théorie des jeux.</p>
+<p>Chaque partie commence dans une nouvelle position initiale, avec des rôles X/O fixes. La méthode comptabilise les victoires et les parties nulles sur le nombre de parties demandé. Réinitialiser l’état propre à une partie est différent de réinitialiser le germe d’un générateur aléatoire ou d’effacer délibérément une analyse réutilisable. Ces comptes décrivent les résultats des solveurs et des germes choisis; ils ne sont pas la valeur d’une position au sens de la théorie des jeux.</p>
 <style type="text/css">
         span.MJX_Assistive_MathML {
           position:absolute!important;
@@ -1093,7 +1093,7 @@ Marcel Turcotte
 </section>
 <section id="pouvez-vous-prédire-le-résultat" class="slide level2">
 <h2>Pouvez-vous prédire le résultat?</h2>
-<div id="ca8a7bfa" class="cell" data-execution_count="10">
+<div id="50855c13" class="cell" data-execution_count="9">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb22"><pre class="sourceCode numberSource python number-lines code-with-copy"><code class="sourceCode python"><span id="cb22-1"><a aria-label="1"></a>game <span class="op">=</span> TicTacToe()</span>
 <span id="cb22-2"><a aria-label="2"></a></span>
 <span id="cb22-3"><a aria-label="3"></a>a <span class="op">=</span> RandomSolver(<span class="dv">7</span>)</span>
@@ -1106,7 +1106,7 @@ Marcel Turcotte
 
 
 <aside class="notes">
-<p>Prédisez les nombres relatifs de victoires de X, de victoires de O et de parties nulles avant de révéler les résultats. Des choix aléatoires ne rendent pas ces trois issues équiprobables : X joue en premier et différentes séquences de coups peuvent mener à la même issue. Le résultat est une observation empirique sur 1 000 parties, et non une garantie pour chaque graine ou une affirmation de jeu optimal.</p>
+<p>Prédisez les nombres relatifs de victoires de X, de victoires de O et de parties nulles avant de révéler les résultats. Des choix aléatoires ne rendent pas ces trois issues équiprobables : X joue en premier et différentes séquences de coups peuvent mener à la même issue. Le résultat est une observation empirique sur 1 000 parties, et non une garantie pour chaque germe ou une affirmation de jeu optimal.</p>
 <style type="text/css">
         span.MJX_Assistive_MathML {
           position:absolute!important;
@@ -1120,7 +1120,7 @@ Marcel Turcotte
       }</style></aside>
 <aside><div>
 <p>X_wins : <span class="math inline">\frac{1}{3}</span>, O_wins : <span class="math inline">\frac{1}{3}</span>, draws : <span class="math inline">\frac{1}{3}</span> ou X_wins : <span class="math inline">\frac{2}{5}</span>, O_wins : <span class="math inline">\frac{2}{5}</span>, draws : <span class="math inline">\frac{1}{5}</span>, ou autre chose?</p>
-</div></aside></section><section id="pouvez-vous-prédire-le-résultat-output" class="slide level2 output-location-slide"><h2>Pouvez-vous prédire le résultat?</h2><div class="cell output-location-slide" data-execution_count="10">
+</div></aside></section><section id="pouvez-vous-prédire-le-résultat-output" class="slide level2 output-location-slide"><h2>Pouvez-vous prédire le résultat?</h2><div class="cell output-location-slide" data-execution_count="9">
 <div class="cell-output cell-output-display" data-execution_count="9">
 <pre><code>{'X_wins': 581, 'O_wins': 290, 'draws': 129}</code></pre>
 </div>
@@ -1507,7 +1507,7 @@ u_X(s), &amp; \text{si }s\text{ est terminal},\\
 </section>
 <section id="minimax-reference" class="slide level2 scrollable">
 <h2>Implémentation exécutable de minimax</h2>
-<div id="minimax-code" class="cell" data-execution_count="11">
+<div id="minimax-code" class="cell" data-execution_count="10">
 <details class="code-fold">
 <summary>Afficher le solveur minimax complet et la conversion en plateau hachable</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb24"><pre class="sourceCode numberSource python number-lines code-with-copy"><code class="sourceCode python"><span id="cb24-1"><a aria-label="1"></a><span class="im">from</span> functools <span class="im">import</span> lru_cache</span>
@@ -1665,7 +1665,7 @@ u_X(s), &amp; \text{si }s\text{ est terminal},\\
 </div></aside></section>
 <section id="comparer-les-prédictions-aux-exécutions-reproductibles" class="slide level2 hide-code-toggle">
 <h2>Comparer les prédictions aux exécutions reproductibles</h2>
-<div id="minimax-outcomes" class="cell" data-execution_count="12">
+<div id="minimax-outcomes" class="cell" data-execution_count="11">
 <details class="code-fold">
 <summary>Exécuter les trois comparaisons de résultats</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb26"><pre class="sourceCode numberSource python number-lines code-with-copy"><code class="sourceCode python"><span id="cb26-1"><a aria-label="1"></a>game <span class="op">=</span> TicTacToe()</span>
@@ -1688,7 +1688,7 @@ Aléatoire   Minimax   1000       0     793    207
 </div>
 </div>
 <aside class="notes">
-<p>Les deux comparaisons contre un adversaire aléatoire utilisent chacune 1 000 parties avec la graine 7. Une graine rend une exécution reproductible; elle n’établit pas un taux de victoire universel. Une seule partie suffit pour afficher le résultat déterministe de minimax contre minimax avec ces règles de départage. Répéter cette partie identique 1 000 fois n’apporterait aucune information sur la variabilité. L’impossibilité des défaites découle de l’analyse exacte du jeu, plutôt que de l’absence de défaite dans un échantillon fini.</p>
+<p>Les deux comparaisons contre un adversaire aléatoire utilisent chacune 1 000 parties avec le germe 7. Un germe rend une exécution reproductible; il n’établit pas un taux de victoire universel. Une seule partie suffit pour afficher le résultat déterministe de minimax contre minimax avec ces règles de départage. Répéter cette partie identique 1 000 fois n’apporterait aucune information sur la variabilité. L’impossibilité des défaites découle de l’analyse exacte du jeu, plutôt que de l’absence de défaite dans un échantillon fini.</p>
 <style type="text/css">
         span.MJX_Assistive_MathML {
           position:absolute!important;
@@ -2224,7 +2224,7 @@ Aléatoire   Minimax   1000       0     793    207
 <section id="fonctions-complètes-de-recherche-et-de-comptage" class="slide level2 scrollable">
 <h2>Fonctions complètes de recherche et de comptage</h2>
 <p>Les définitions complètes permettent d’exécuter le carnet de manière autonome. La version alpha-bêta avec comptage réutilise le même algorithme récursif.</p>
-<div id="27aa0887" class="cell" data-execution_count="13">
+<div id="fec40422" class="cell" data-execution_count="12">
 <details class="code-fold">
 <summary>Alpha-bêta et les deux solveurs instrumentés</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb29"><pre class="sourceCode numberSource python number-lines code-with-copy"><code class="sourceCode python"><span id="cb29-1"><a aria-label="1"></a><span class="kw">class</span> MinimaxAlphaBetaSolverV1(Solver):</span>
@@ -2436,7 +2436,7 @@ Aléatoire   Minimax   1000       0     793    207
 <section id="lélagage-change-t-il-le-jeu-optimal" class="slide level2">
 <h2>L’élagage change-t-il le jeu optimal ?</h2>
 <p><strong>Prédire :</strong> que se passe-t-il si alpha-bêta remplace l’un des joueurs minimax, ou les deux ?</p>
-<div id="232708bf" class="cell" data-execution_count="14">
+<div id="3df2f2bb" class="cell" data-execution_count="13">
 <details class="code-fold">
 <summary>Code</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb30"><pre class="sourceCode numberSource python number-lines code-with-copy"><code class="sourceCode python"><span id="cb30-1"><a aria-label="1"></a>sanity_game <span class="op">=</span> TicTacToe()</span>
@@ -2467,7 +2467,7 @@ Aléatoire   Minimax   1000       0     793    207
           display:block!important;
       }</style></aside>
 </section>
-<section id="lélagage-change-t-il-le-jeu-optimal-output" class="slide level2 output-location-slide"><h2>L’élagage change-t-il le jeu optimal ?</h2><div class="cell output-location-slide" data-execution_count="14">
+<section id="lélagage-change-t-il-le-jeu-optimal-output" class="slide level2 output-location-slide"><h2>L’élagage change-t-il le jeu optimal ?</h2><div class="cell output-location-slide" data-execution_count="13">
 <div class="cell-output cell-output-stdout">
 <pre><code>                  X contre O  X_wins  O_wins  draws
    Alpha-bêta contre minimax       0       0      1
@@ -2494,7 +2494,7 @@ Alpha-bêta contre alpha-bêta       0       0      1</code></pre>
 </section>
 <section id="une-comparaison-contrôlée-sur-la-même-position" class="slide level2 smaller">
 <h2>Une comparaison contrôlée sur la même position</h2>
-<div id="9b17ab3f" class="cell" data-execution_count="15">
+<div id="89a97861" class="cell" data-execution_count="14">
 <details class="code-fold">
 <summary>Code</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb32"><pre class="sourceCode numberSource python number-lines code-with-copy"><code class="sourceCode python"><span id="cb32-1"><a aria-label="1"></a>comparison_game <span class="op">=</span> TicTacToe()</span>
@@ -2536,7 +2536,7 @@ Alpha-bêta contre alpha-bêta       0       0      1</code></pre>
           display:block!important;
       }</style></aside>
 </section>
-<section id="une-comparaison-contrôlée-sur-la-même-position-output" class="slide level2 smaller output-location-slide"><h2>Une comparaison contrôlée sur la même position</h2><div class="cell output-location-slide" data-execution_count="15">
+<section id="une-comparaison-contrôlée-sur-la-même-position-output" class="slide level2 smaller output-location-slide"><h2>Une comparaison contrôlée sur la même position</h2><div class="cell output-location-slide" data-execution_count="14">
 <div class="cell-output cell-output-stdout">
 <pre><code> Recherche  Valeur à la racine   Coup  Appels récursifs
    Minimax                   0 (0, 0)            549946
@@ -2715,7 +2715,7 @@ Russell, Stuart, et Peter Norvig. 2020. <em>Artificial Intelligence: <span>A</sp
 </section>
 <section id="uncached-minimax" class="slide level2 scrollable">
 <h2>Implémentation de référence de minimax sans cache</h2>
-<div id="uncached-minimax-reference" class="cell" data-execution_count="16">
+<div id="uncached-minimax-reference" class="cell" data-execution_count="15">
 <details class="code-fold">
 <summary>Afficher l’implémentation minimax complète sans cache</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb34"><pre class="sourceCode numberSource python number-lines code-with-copy"><code class="sourceCode python"><span id="cb34-1"><a aria-label="1"></a><span class="kw">class</span> MinimaxSolverV1(Solver):</span>
@@ -2758,7 +2758,7 @@ Russell, Stuart, et Peter Norvig. 2020. <em>Artificial Intelligence: <span>A</sp
 </section>
 <section id="chronométrer-une-position-fixe" class="slide level2 hide-code-toggle">
 <h2>Chronométrer une position fixe</h2>
-<div id="minimax-cache-timing" class="cell" data-execution_count="17">
+<div id="minimax-cache-timing" class="cell" data-execution_count="16">
 <details class="code-fold">
 <summary>Comparer les appels sans cache, avec cache vide et avec cache rempli</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb35"><pre class="sourceCode numberSource python number-lines code-with-copy"><code class="sourceCode python"><span id="cb35-1"><a aria-label="1"></a><span class="im">import</span> time</span>
@@ -2786,8 +2786,8 @@ Russell, Stuart, et Peter Norvig. 2020. <em>Artificial Intelligence: <span>A</sp
 </details>
 <div class="cell-output cell-output-stdout">
 <pre><code>                 Recherche   Coup  Secondes
-                Sans cache (1, 0)  0.001938
-Avec cache : premier appel (1, 0)  0.002659
+                Sans cache (1, 0)  0.001857
+Avec cache : premier appel (1, 0)  0.003308
  Avec cache : appel répété (1, 0)  0.000003</code></pre>
 </div>
 </div>
@@ -2818,7 +2818,7 @@ Avec cache : premier appel (1, 0)  0.002659
 <span id="cb37-8"><a aria-label="8"></a>    random.shuffle(moves)</span>
 <span id="cb37-9"><a aria-label="9"></a>    <span class="cf">return</span> moves</span></code></pre></div><button title="Copier vers le presse-papier" class="code-copy-button"><i class="bi"></i></button></div>
 <aside class="notes">
-<p><code>random.shuffle</code> modifie la liste sur place et retourne <code>None</code>. Il faut donc retourner la liste séparément. Cet extrait montre la modification de la méthode ; il ne redéfinit pas la classe exécutable <code>TicTacToe</code>. Pour des expériences reproductibles, utiliser un générateur aléatoire dont la graine est explicitement fixée. Un ordre aléatoire peut sélectionner un autre coup également bon, mais ne change pas la valeur minimax exacte. Le solveur avec cache continue de retourner un coup déjà mémorisé tant que son cache n’est pas vidé.</p>
+<p><code>random.shuffle</code> modifie la liste sur place et retourne <code>None</code>. Il faut donc retourner la liste séparément. Cet extrait montre la modification de la méthode ; il ne redéfinit pas la classe exécutable <code>TicTacToe</code>. Pour des expériences reproductibles, utiliser un générateur aléatoire dont le germe est explicitement fixé. Un ordre aléatoire peut sélectionner un autre coup également bon, mais ne change pas la valeur minimax exacte. Le solveur avec cache continue de retourner un coup déjà mémorisé tant que son cache n’est pas vidé.</p>
 <style type="text/css">
         span.MJX_Assistive_MathML {
           position:absolute!important;
@@ -2834,7 +2834,7 @@ Avec cache : premier appel (1, 0)  0.002659
 <section id="game-counts" class="slide level2 smaller">
 <h2>Compter les parties complètes</h2>
 <p>Il existe <strong>255,168 séquences complètes de coups légaux</strong> à partir d’un plateau vide de tic-tac-toe. La partie s’arrête dès qu’un joueur gagne ou que le plateau est plein.</p>
-<div id="count-valid-sequences" class="cell" data-execution_count="18">
+<div id="count-valid-sequences" class="cell" data-execution_count="17">
 <details class="code-fold">
 <summary>Compter les historiques terminaux en réutilisant les comptes des positions répétées</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb38"><pre class="sourceCode numberSource python number-lines code-with-copy"><code class="sourceCode python"><span id="cb38-1"><a aria-label="1"></a><span class="kw">def</span> count_valid_sequences(game, state, player):</span>
@@ -2922,7 +2922,7 @@ Avec cache : premier appel (1, 0)  0.002659
 </section>
 <section id="vérifier-les-comptages-avec-réduction-par-symétrie" class="slide level2 scrollable">
 <h2>Vérifier les comptages avec réduction par symétrie</h2>
-<div id="symmetry-counts" class="cell" data-execution_count="19">
+<div id="symmetry-counts" class="cell" data-execution_count="18">
 <details class="code-fold">
 <summary>Compter les chemins en dédoublonnant les successeurs symétriques à chaque position</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb40"><pre class="sourceCode numberSource python number-lines code-with-copy"><code class="sourceCode python"><span id="cb40-1"><a aria-label="1"></a><span class="kw">def</span> symmetry_key(board):</span>
@@ -3036,7 +3036,7 @@ Classes de symétrie des plateaux atteignables : 765</code></pre>
 <section id="alpha-bêta-avec-mémoïsation" class="slide level2 scrollable">
 <h2>Alpha-bêta avec mémoïsation</h2>
 <p>La valeur retournée lors d’une coupure peut être une borne inférieure ou supérieure plutôt qu’une valeur exacte. Cette implémentation conserve la fenêtre de recherche dans sa clé de cache.</p>
-<div id="f30327d9" class="cell" data-execution_count="20">
+<div id="89b34f17" class="cell" data-execution_count="19">
 <details class="code-fold">
 <summary>Mémoïsation alpha-bêta propre à chaque fenêtre de recherche</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb43"><pre class="sourceCode numberSource python number-lines code-with-copy"><code class="sourceCode python"><span id="cb43-1"><a aria-label="1"></a><span class="kw">class</span> AlphaBetaSolver(Solver):</span>

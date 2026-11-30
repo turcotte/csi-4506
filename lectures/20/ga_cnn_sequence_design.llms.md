@@ -8,7 +8,7 @@ Marcel Turcotte
 
 Date de publication
 
-Version: nov. 24, 2026 11h42
+Version: nov. 29, 2026 21h25
 
 # 1 De la prédiction à la conception de séquences
 
@@ -47,7 +47,7 @@ La première exécution télécharge les données et entraîne le CNN. Les suiva
 
 ## 2.1 Importations et paramètres reproductibles
 
-Utilisez un environnement Python avec TensorFlow, pandas, NumPy et scikit-learn. L’entraînement sur 220 000 séquences constitue l’étape coûteuse ; un GPU est utile, mais n’est pas requis. La graine fixe la partition des données et initialise les générateurs de nombres aléatoires. Les résultats numériques peuvent néanmoins varier selon le matériel.
+Utilisez un environnement Python avec TensorFlow, pandas, NumPy et scikit-learn. L’entraînement sur 220 000 séquences constitue l’étape coûteuse ; un GPU est utile, mais n’est pas requis. Le germe fixe la partition des données et initialise les générateurs de nombres aléatoires. Les résultats numériques peuvent néanmoins varier selon le matériel.
 
 Importations, paramètres d’entraînement et chemins du cache local
 
@@ -678,7 +678,7 @@ Nous prenons la première séquence composée uniquement de A/C/G/T dans la part
 
 Les données utilisent `T` dans leurs chaînes de nucléotides, et nous conservons cette convention ; le nucléotide correspondant dans l’ARN s’écrit habituellement `U`. Bien que l’encodeur d’apprentissage accepte aussi le symbole inconnu `N`, l’AG utilise uniquement les quatre symboles non ambigus A/C/G/T.
 
-Nous comparons \lambda=0 à \lambda=0.10. La valeur positive sert d’illustration ; ce n’est pas un seuil biologique étalonné. Les deux exécutions utilisent la même taille de population, le même nombre de générations et la même graine aléatoire initiale. Elles commencent ainsi avec la même population ; la sélection peut faire diverger les populations suivantes.
+Nous comparons \lambda=0 à \lambda=0.10. La valeur positive sert d’illustration ; ce n’est pas un seuil biologique étalonné. Les deux exécutions utilisent la même taille de population, le même nombre de générations et le même germe aléatoire initial. Elles commencent ainsi avec la même population ; la sélection peut faire diverger les populations suivantes.
 
 ``` python
 reference_sequence = next(
@@ -835,7 +835,7 @@ Le lien principal est maintenant établi : un CNN peut fournir l’objectif num�
 Ces prolongements utilisent le CNN déjà entraîné ; ils ne nécessitent pas de nouvel entraînement.
 
 - **Pénalité :** essayez quelques valeurs de \lambda déclarées à l’avance. Comparez le gain prédit et les positions modifiées à budgets d’évaluation égaux. Une pénalité plus forte produit-elle toujours moins de modifications dans une exécution stochastique finie ? Expliquez pourquoi la pénalité exprime une préférence plutôt qu’une contrainte stricte.
-- **Aléa :** répétez les deux configurations avec une courte liste de graines appariées. Gardez la référence et tous les autres paramètres fixes. Résumez la variabilité au lieu de tirer une conclusion générale d’une seule paire de trajectoires.
+- **Aléa :** répétez les deux configurations avec une courte liste de germes appariés. Gardez la référence et tous les autres paramètres fixes. Résumez la variabilité au lieu de tirer une conclusion générale d’une seule paire de trajectoires.
 - **Une méthode de référence :** comparez l’AG à une recherche aléatoire qui inclut la référence et utilise le même nombre d’évaluations individuelles de séquences. Que révélerait cette comparaison sur l’apport de la sélection et de la variation ?
 
 N’ajustez pas ces choix à partir des étiquettes de test réservées. L’évaluation de la précision du modèle de substitution sur les données originales est une expérience différente du test des séquences générées.

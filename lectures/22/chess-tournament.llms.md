@@ -187,7 +187,7 @@ Les scores de victoire et de défaite dominent tout score matériel possible. Le
 
 Nous utilisons `position.outcome()` pour demander à la bibliothèque si la partie est terminée. Les mêmes règles de fin de partie s’appliquent à la recherche et aux parties jouées. L’[annexe](#game-ending-rules) précise les règles de partie nulle.
 
-La fonction auxiliaire ci-dessous propose trois **ordres des coups** : l’ordre généré par la bibliothèque, un mélange aléatoire avec une graine fixe et les prises avant les autres coups. Elle modifie le premier coup légal examiné, et non les coups autorisés. Nous comparerons ces ordres après le tournoi de référence.
+La fonction auxiliaire ci-dessous propose trois **ordres des coups** : l’ordre généré par la bibliothèque, un mélange aléatoire avec un germe fixe et les prises avant les autres coups. Elle modifie le premier coup légal examiné, et non les coups autorisés. Nous comparerons ces ordres après le tournoi de référence.
 
 Ordres généré, mélangé et avec priorité aux prises
 
@@ -279,7 +279,7 @@ Alpha et bêta sont transmis aux appels récursifs. Seule la racine commence ave
 
 Les deux joueurs implémentent `select_move(position)`. Cette méthode retourne un coup et quelques statistiques sans modifier la position fournie.
 
-Le joueur aléatoire choisit uniformément parmi les coups légaux. Le joueur alpha–bêta évalue chaque coup à la racine, sauf lorsqu’une recherche prouve que certains de ses descendants ne sont pas pertinents. Dans les parties, il mélange les coups de la **racine** avec son propre générateur initialisé par une graine avant d’appliquer l’ordre choisi. Il conserve le premier coup strictement meilleur. Lorsque les prises sont prioritaires, le mélange fait varier les égalités dans les groupes de prises et d’autres coups. Les comparaisons contrôlées désactivent ce mélange supplémentaire à la racine.
+Le joueur aléatoire choisit uniformément parmi les coups légaux. Le joueur alpha–bêta évalue chaque coup à la racine, sauf lorsqu’une recherche prouve que certains de ses descendants ne sont pas pertinents. Dans les parties, il mélange les coups de la **racine** avec son propre générateur initialisé par un germe avant d’appliquer l’ordre choisi. Il conserve le premier coup strictement meilleur. Lorsque les prises sont prioritaires, le mélange fait varier les égalités dans les groupes de prises et d’autres coups. Les comparaisons contrôlées désactivent ce mélange supplémentaire à la racine.
 
 Joueurs aléatoire et alpha–bêta
 
@@ -506,7 +506,7 @@ Cela produit **six parties**, soit une partie pour chaque attribution échiquier
 | `SEARCH_DEPTH = 2` | Considérer un coup candidat et une réponse adverse. |
 | `MAX_PLIES = 120` | Autoriser au plus 120 coups individuels supplémentaires au total, en comptant les deux joueurs. |
 
-Chaque partie crée de nouveaux joueurs avec des graines aléatoires fixes et indépendantes. Ces graines déterminent les choix du joueur aléatoire et le départage des égalités du joueur effectuant une recherche. Réexécuter la même configuration reproduit les six mêmes parties et les mêmes décomptes de recherche; les temps écoulés varient.
+Chaque partie crée de nouveaux joueurs avec des germes aléatoires fixes et indépendants. Ces germes déterminent les choix du joueur aléatoire et le départage des égalités du joueur effectuant une recherche. Réexécuter la même configuration reproduit les six mêmes parties et les mêmes décomptes de recherche; les temps écoulés varient.
 
 ``` python
 SEARCH_DEPTH = 2
@@ -559,7 +559,7 @@ display(boards_image(starting_positions))
 
 Les noms des ouvertures servent d’étiquettes pour ces échiquiers de départ. Les comparaisons ne nécessitent aucune connaissance de la théorie des ouvertures.
 
-Le gestionnaire ci-dessous joue chaque paire avec échange des couleurs. Une fonction de création de joueur retourne un nouveau joueur avec sa propre graine pour chaque partie.
+Le gestionnaire ci-dessous joue chaque paire avec échange des couleurs. Une fonction de création de joueur retourne un nouveau joueur avec son propre germe pour chaque partie.
 
 Jouer chaque paire dans les deux couleurs depuis chaque position
 
@@ -700,7 +700,7 @@ print_table(
     player      | moves | nodes | evals | seconds | ms/move
     ------------+-------+-------+-------+---------+--------
     Aléatoire   | 174   | 0     | 0     | 0.003   | 0.018  
-    AB-matériel | 177   | 29729 | 23189 | 0.44    | 2.486  
+    AB-matériel | 177   | 29729 | 23189 | 0.438   | 2.475  
 
 Ici, `nodes` compte les appels récursifs de recherche et `evals` les évaluations non terminales à la limite de profondeur. `ms/move` est le temps moyen de choix d’un coup en millisecondes.
 
@@ -741,7 +741,7 @@ Nous gardons maintenant **la position, la profondeur et la fonction d’évaluat
 Les trois ordres sont :
 
 - `generated` : l’ordre des coups légaux de la bibliothèque;
-- `shuffled` : un mélange avec une graine fixe à chaque nœud développé;
+- `shuffled` : un mélange avec un germe fixe à chaque nœud développé;
 - `captures` : les prises avant les autres coups, en conservant l’ordre de la bibliothèque dans chaque groupe.
 
 Une recherche avec un ordre mélangé utilise toujours alpha–bêta pour choisir un coup. Elle diffère du joueur aléatoire, qui sélectionne un coup légal sans recherche. Pour cette comparaison, `shuffle_root=False` désactive le mélange supplémentaire à la racine utilisé dans les parties; chaque ordre nommé s’applique donc aussi à la racine.
@@ -797,14 +797,14 @@ print_table(
 
     position | order     | move                | value | nodes | evals | ms   
     ---------+-----------+---------------------+-------+-------+-------+------
-    Initiale | generated | cavalier g1 vers h3 | 0     | 581   | 519   | 6.93 
-    Initiale | shuffled  | pion b2 vers b3     | 0     | 545   | 484   | 6.86 
-    Initiale | captures  | cavalier g1 vers h3 | 0     | 581   | 519   | 7.02 
-    Centre   | generated | fou c4 vers d5      | 1     | 2500  | 2288  | 33.14
-    Centre   | shuffled  | roi e1 vers f1      | 1     | 2432  | 2285  | 30.87
-    Centre   | captures  | fou c4 vers d5      | 1     | 1495  | 1354  | 19.94
-    Piège    | generated | dame d1 vers h5     | 4     | 913   | 816   | 11.85
-    Piège    | shuffled  | dame d1 vers a4     | 4     | 706   | 648   | 9.95 
+    Initiale | generated | cavalier g1 vers h3 | 0     | 581   | 519   | 7.14 
+    Initiale | shuffled  | pion b2 vers b3     | 0     | 545   | 484   | 7.15 
+    Initiale | captures  | cavalier g1 vers h3 | 0     | 581   | 519   | 7.13 
+    Centre   | generated | fou c4 vers d5      | 1     | 2500  | 2288  | 33.5 
+    Centre   | shuffled  | roi e1 vers f1      | 1     | 2432  | 2285  | 30.65
+    Centre   | captures  | fou c4 vers d5      | 1     | 1495  | 1354  | 20.33
+    Piège    | generated | dame d1 vers h5     | 4     | 913   | 816   | 11.82
+    Piège    | shuffled  | dame d1 vers a4     | 4     | 706   | 648   | 9.21 
     Piège    | captures  | dame d1 vers h5     | 4     | 316   | 270   | 4.28 
 
 La **valeur remontée est identique** pour les trois ordres dans chaque position. Plusieurs coups peuvent partager cette valeur, de sorte que le premier meilleur coup retourné peut changer. Le travail de recherche peut varier, car les options examinées plus tôt établissent des bornes qui permettent des coupures différentes.
@@ -852,15 +852,15 @@ print_table(
 
     position   | plies | move             | value | nodes | evals | ms   
     -----------+-------+------------------+-------+-------+-------+------
-    Initiale   | 2     | pion b2 vers b3  | 0     | 60    | 39    | 1.0  
-    Initiale   | 3     | pion b2 vers b3  | 0     | 581   | 519   | 7.6  
+    Initiale   | 2     | pion b2 vers b3  | 0     | 60    | 39    | 1.1  
+    Initiale   | 3     | pion b2 vers b3  | 0     | 581   | 519   | 7.4  
     Initiale   | 4     | pion b2 vers b3  | 0     | 1470  | 944   | 24.3 
-    Jeu ouvert | 2     | pion d2 vers d3  | 0     | 116   | 88    | 1.9  
-    Jeu ouvert | 3     | pion g2 vers g3  | 1     | 1149  | 986   | 16.7 
-    Jeu ouvert | 4     | fou f1 vers b5   | 0     | 6283  | 4697  | 103.2
+    Jeu ouvert | 2     | pion d2 vers d3  | 0     | 116   | 88    | 2.0  
+    Jeu ouvert | 3     | pion g2 vers g3  | 1     | 1149  | 986   | 16.2 
+    Jeu ouvert | 4     | fou f1 vers b5   | 0     | 6283  | 4697  | 102.5
     Pion dame  | 2     | pion c4 prend d5 | 0     | 95    | 64    | 1.9  
-    Pion dame  | 3     | dame d1 vers a4  | 1     | 1109  | 1005  | 15.1 
-    Pion dame  | 4     | pion e2 vers e3  | -1    | 5006  | 3743  | 87.7 
+    Pion dame  | 3     | dame d1 vers a4  | 1     | 1109  | 1005  | 14.9 
+    Pion dame  | 4     | pion e2 vers e3  | -1    | 5006  | 3743  | 92.1 
 
 Chaque profondeur évalue un arbre tronqué différent. La valeur indiquée n’est pas une mesure de précision du joueur. Augmenter la profondeur peut révéler une menace ou faire disparaître une occasion apparente; ni la valeur ni la force de jeu ne sont donc garanties de s’améliorer de façon monotone avec une heuristique imparfaite à la limite de profondeur.
 
@@ -870,13 +870,13 @@ Il existe aussi un **effet d’horizon pair/impair**. Du point de vue du joueur 
 
 Le joueur aléatoire est une référence utile, mais discrimine peu les joueurs une fois que celui qui effectue une recherche gagne la plupart des parties. Nous comparons maintenant deux joueurs effectuant une recherche, avec **la même heuristique et la même règle d’ordre des coups**.
 
-Nous utilisons les trois échiquiers de départ à 32 pièces, échangeons les couleurs et répétons avec des graines distinctes. Avec les deux répétitions prévues par défaut, cela donne **douze parties**. Chaque joueur recherche jusqu’à sa profondeur configurée à chaque tour. Augmentez `DEPTH_REPEATS` pour une expérience plus grande; réexécuter la même configuration reproduit les mêmes parties.
+Nous utilisons les trois échiquiers de départ à 32 pièces, échangeons les couleurs et répétons avec des germes distincts. Avec les deux répétitions prévues par défaut, cela donne **douze parties**. Chaque joueur recherche jusqu’à sa profondeur configurée à chaque tour. Augmentez `DEPTH_REPEATS` pour une expérience plus grande; réexécuter la même configuration reproduit les mêmes parties.
 
 ``` python
 DEPTH_REPEATS = 2
 ```
 
-Comparer les profondeurs avec échange de couleurs et graines distinctes
+Comparer les profondeurs avec échange de couleurs et germes distincts
 
 ``` python
 def compare_depths(shallow_depth, deep_depth, repeats):
@@ -946,8 +946,8 @@ print_table(
 
     player | moves | nodes  | evals  | seconds | ms/move
     -------+-------+--------+--------+---------+--------
-    AB-d2  | 497   | 46797  | 37206  | 0.823   | 1.655  
-    AB-d3  | 501   | 903958 | 820543 | 13.072  | 26.092 
+    AB-d2  | 497   | 46797  | 37206  | 0.831   | 1.673  
+    AB-d3  | 501   | 903958 | 820543 | 13.243  | 26.433 
 
 Le joueur plus profond bénéficie d’un horizon de recherche plus grand, qui nécessite généralement davantage de calculs. Interprétez les résultats avec le travail de recherche et le temps écoulé. Une partie inachevée reste inachevée, même si un camp a gagné du matériel. Ces quelques parties illustrent le compromis; elles n’établissent pas une cote Elo et ne garantissent pas que le joueur plus profond gagnera toujours.
 
@@ -1012,8 +1012,8 @@ else:
 
     player | moves | nodes   | evals   | seconds | ms/move
     -------+-------+---------+---------+---------+--------
-    AB-d2  | 568   | 49292   | 38726   | 0.878   | 1.545  
-    AB-d4  | 571   | 3055395 | 1986283 | 58.358  | 102.204
+    AB-d2  | 568   | 49292   | 38726   | 0.89    | 1.566  
+    AB-d4  | 571   | 3055395 | 1986283 | 58.811  | 102.996
 
 ### Expérience supplémentaire : jusqu’où chercher en 20 secondes?
 
@@ -1113,49 +1113,49 @@ else:
     2     | complete    | 60     | 39     | 0.001  
     3     | complete    | 581    | 519    | 0.007  
     4     | complete    | 1495   | 966    | 0.025  
-    5     | complete    | 21060  | 17978  | 0.281  
-    6     | complete    | 208037 | 158634 | 3.109  
-    7     | complete    | 797710 | 683105 | 11.851 
-    8     | interrupted | 323132 | 249822 | 4.725  
+    5     | complete    | 21060  | 17978  | 0.284  
+    6     | complete    | 208037 | 158634 | 3.134  
+    7     | complete    | 797710 | 683105 | 10.909 
+    8     | interrupted | 380514 | 299028 | 5.639  
     Coup choisi : cavalier g1 vers f3
     Valeur du point de vue des Blancs : 1
 
     Jeu ouvert: 20 secondes pour une décision
-    depth | status      | nodes  | evals  | seconds
-    ------+-------------+--------+--------+--------
-    1     | complete    | 28     | 27     | 0.0    
-    2     | complete    | 116    | 88     | 0.002  
-    3     | complete    | 1143   | 980    | 0.017  
-    4     | complete    | 4842   | 3726   | 0.077  
-    5     | complete    | 33619  | 28353  | 0.482  
-    6     | complete    | 250999 | 188519 | 4.113  
-    7     | interrupted | 971601 | 792547 | 15.31  
+    depth | status      | nodes   | evals  | seconds
+    ------+-------------+---------+--------+--------
+    1     | complete    | 28      | 27     | 0.0    
+    2     | complete    | 116     | 88     | 0.002  
+    3     | complete    | 1143    | 980    | 0.016  
+    4     | complete    | 4842    | 3726   | 0.075  
+    5     | complete    | 33619   | 28353  | 0.485  
+    6     | complete    | 250999  | 188519 | 4.165  
+    7     | interrupted | 1014886 | 832301 | 15.256 
     Coup choisi : cavalier f3 vers g1
     Valeur du point de vue des Blancs : -1
 
     Pion dame: 20 secondes pour une décision
-    depth | status      | nodes   | evals  | seconds
-    ------+-------------+---------+--------+--------
-    1     | complete    | 31      | 30     | 0.0    
-    2     | complete    | 95      | 64     | 0.002  
-    3     | complete    | 1109    | 1005   | 0.015  
-    4     | complete    | 5431    | 4130   | 0.099  
-    5     | complete    | 46547   | 42502  | 0.609  
-    6     | complete    | 159041  | 106706 | 3.388  
-    7     | interrupted | 1109716 | 977872 | 15.886 
+    depth | status      | nodes   | evals   | seconds
+    ------+-------------+---------+---------+--------
+    1     | complete    | 31      | 30      | 0.0    
+    2     | complete    | 95      | 64      | 0.002  
+    3     | complete    | 1109    | 1005    | 0.015  
+    4     | complete    | 5431    | 4130    | 0.095  
+    5     | complete    | 46547   | 42502   | 0.609  
+    6     | complete    | 159041  | 106706  | 3.287  
+    7     | interrupted | 1140440 | 1005682 | 15.992 
     Coup choisi : pion c4 prend d5
     Valeur du point de vue des Blancs : -1
 
     Dernière profondeur terminée; travail interrompu inclus :
     position   | depth | seconds | nodes   | evals  
     -----------+-------+---------+---------+--------
-    Initiale   | 7     | 20.0    | 1352096 | 1111083
-    Jeu ouvert | 6     | 20.0    | 1262348 | 1014240
-    Pion dame  | 6     | 20.0    | 1321970 | 1132309
+    Initiale   | 7     | 20.0    | 1409478 | 1160289
+    Jeu ouvert | 6     | 20.0    | 1305633 | 1053994
+    Pion dame  | 6     | 20.0    | 1352694 | 1160119
 
 Chaque ligne détaillée décrit une profondeur tentée; la dernière est interrompue (`interrupted`), les précédentes étant terminées (`complete`). Dans le résumé, `depth` est la **dernière profondeur terminée** (`0` indique qu’aucune n’a terminé). Le travail total comprend les recherches terminées précédentes et le travail rejeté de l’itération interrompue. Nous gardons volontairement la priorité aux prises et désactivons le mélange à la racine. Cette version simple recommence chaque itération à zéro; elle ne réutilise pas les résultats précédents pour ordonner les recherches suivantes.
 
-Il n’existe **aucune profondeur maximale raisonnable universelle**. Le résultat dépend de la position, de l’ordre des coups, du coût de l’évaluation, du matériel informatique et des autres tâches en cours. Une graine fixe ne peut pas rendre un résultat limité dans le temps identique d’une machine à l’autre, ni même d’une exécution à l’autre. De plus, terminer la profondeur d ici ne montre pas qu’une recherche unique à la profondeur d+1, lancée de zéro, ne pourrait jamais respecter le budget : l’approfondissement itératif a consacré une partie du temps aux recherches moins profondes.
+Il n’existe **aucune profondeur maximale raisonnable universelle**. Le résultat dépend de la position, de l’ordre des coups, du coût de l’évaluation, du matériel informatique et des autres tâches en cours. Un germe fixe ne peut pas rendre un résultat limité dans le temps identique d’une machine à l’autre, ni même d’une exécution à l’autre. De plus, terminer la profondeur d ici ne montre pas qu’une recherche unique à la profondeur d+1, lancée de zéro, ne pourrait jamais respecter le budget : l’approfondissement itératif a consacré une partie du temps aux recherches moins profondes.
 
 **Limites de ce carnet.** Il s’agit d’une implémentation pédagogique lisible, et non d’un moteur d’échecs optimisé. La récursion Python, les opérations sur l’échiquier et les évaluations répétées ajoutent un coût. La conception compte aussi : nous utilisons un seul fil de recherche, une simple priorité aux prises et aucun cache de résultats de recherche antérieurs. Les moteurs optimisés combinent une implémentation efficace, des techniques de recherche supplémentaires et une évaluation plus forte. Les profondeurs qu’ils annoncent peuvent inclure des branches explorées à des profondeurs différentes; elles ne sont donc pas directement comparables à nos itérations à profondeur fixe. Consultez [l’explication de la profondeur par Stockfish](https://official-stockfish.github.io/docs/stockfish-wiki/Stockfish-FAQ.html#what-is-depth). Nos temps caractérisent **cette implémentation sur ces échiquiers**; ils ne constituent ni une limite de la recherche alpha–bêta ni un banc d’essai de Python seul. Davantage de temps n’élimine pas non plus toutes les faiblesses de l’heuristique matérielle.
 
@@ -1204,7 +1204,7 @@ L’utilité terminale distingue toujours l’échec et mat du pat. La recherche
 
 ### Une courte continuation
 
-**Prédiction :** la recherche à profondeur 2 gagnera-t-elle par échec et mat en 24 coups individuels? Utilisez la même graine qu’avant et jouez une courte continuation, et non un tournoi.
+**Prédiction :** la recherche à profondeur 2 gagnera-t-elle par échec et mat en 24 coups individuels? Utilisez le même germe qu’avant et jouez une courte continuation, et non un tournoi.
 
 Jouer une continuation limitée depuis la finale à trois pièces
 
@@ -1226,7 +1226,7 @@ print("Score matériel final :", material_score(endgame_final))
     *      | limite de coups | 24   
     Score matériel final : 9
 
-Avec ces paramètres, la continuation est inachevée à la limite, même si les Blancs conservent leur avantage matériel. C’est une observation reproductible; une autre graine ou une recherche plus profonde pourrait produire une continuation différente.
+Avec ces paramètres, la continuation est inachevée à la limite, même si les Blancs conservent leur avantage matériel. C’est une observation reproductible; un autre germe ou une recherche plus profonde pourrait produire une continuation différente.
 
 **Quelles informations supplémentaires pourraient aider le joueur à reconnaître des progrès utiles?** On pourrait proposer la coopération entre les pièces ou l’espace accessible au roi adverse. Un évaluateur plus riche, incluant une correction apprise, peut exprimer des préférences que le matériel seul ne peut pas représenter.
 
@@ -1235,7 +1235,7 @@ Avec ces paramètres, la continuation est inachevée à la limite, même si les 
 1.  Le tournoi appuie-t-il votre prédiction? Distinguez les victoires, les nulles et les parties inachevées avant de tirer une conclusion.
 2.  Dans la comparaison des ordres, quelles quantités sont restées fixes et lesquelles ont changé? Moins de nœuds visités a-t-il toujours réduit le temps écoulé?
 3.  Comparez les valeurs aux profondeurs 2, 3 et 4. Repérez une prise et une reprise possibles. Pourquoi une valeur indiquée plus élevée ne prouve-t-elle pas une meilleure précision?
-4.  Répétez la comparaison des profondeurs avec de nouvelles graines. L’avantage observé persiste-t-il? Gardez les positions de départ et les autres paramètres inchangés.
+4.  Répétez la comparaison des profondeurs avec de nouveaux germes. L’avantage observé persiste-t-il? Gardez les positions de départ et les autres paramètres inchangés.
 5.  Dans l’expérience facultative de budget de temps, la dernière profondeur terminée est-elle la même sur les trois échiquiers? Essayez l’ordre `generated` plutôt que `captures` dans la fonction auxiliaire, en gardant la position et le budget fixes.
 6.  Dans la finale à trois pièces, quelles informations pourraient distinguer une progression au-delà du matériel? Un autre évaluateur peut être passé à `AlphaBetaPlayer` sans modifier la recherche ni le gestionnaire de tournoi.
 
