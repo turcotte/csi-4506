@@ -19222,8 +19222,8 @@
     "objectID": "lectures/22/slides.html#comparer-les-prédictions-aux-exécutions-reproductibles",
     "href": "lectures/22/slides.html#comparer-les-prédictions-aux-exécutions-reproductibles",
     "title": "Recherche adversariale",
-    "section": "Comparer les prédictions aux exécutions reproductibles",
-    "text": "Comparer les prédictions aux exécutions reproductibles\n\n\nExécuter les trois comparaisons de résultats\ngame = TicTacToe()\noutcome_cases = [\n    (\"Minimax\", \"Aléatoire\", MinimaxSolver(), RandomSolver(7), 1000),\n    (\"Aléatoire\", \"Minimax\", RandomSolver(7), MinimaxSolver(), 1000),\n    (\"Minimax\", \"Minimax\", MinimaxSolver(), MinimaxSolver(), 1),\n]\noutcome_rows = []\nfor x_name, o_name, solver_x, solver_o, games in outcome_cases:\n    result = evaluate_solvers(game, solver_x, solver_o, num_games=games)\n    outcome_rows.append({\"X\": x_name, \"O\": o_name, \"Games\": games, **result})\nprint(pd.DataFrame(outcome_rows).to_string(index=False))\n\n\n        X         O  Games  X_wins  O_wins  draws\n  Minimax Aléatoire   1000     998       0      2\nAléatoire   Minimax   1000       0     793    207\n  Minimax   Minimax      1       0       0      1\n\n\n\nLes deux comparaisons contre un adversaire aléatoire utilisent chacune 1 000 parties avec le germe 7. Un germe rend une exécution reproductible; il n’établit pas un taux de victoire universel. Une seule partie suffit pour afficher le résultat déterministe de minimax contre minimax avec ces règles de départage. Répéter cette partie identique 1 000 fois n’apporterait aucune information sur la variabilité. L’impossibilité des défaites découle de l’analyse exacte du jeu, plutôt que de l’absence de défaite dans un échantillon fini."
+    "section": "Minimax (X) contre aléatoire (O)",
+    "text": "Minimax (X) contre aléatoire (O)\nQuelles issues prévoyez-vous sur 1 000 parties ?\n\n\n\nExécuter Minimax en X contre le joueur aléatoire en O\ngame = TicTacToe()\nresult = evaluate_solvers(game, MinimaxSolver(), RandomSolver(7), num_games=1000)\nprint(pd.DataFrame([\n    {\"X\": \"Minimax\", \"O\": \"Aléatoire\", \"Games\": 1000, **result}\n]).to_string(index=False))\n\n\n      X         O  Games  X_wins  O_wins  draws\nMinimax Aléatoire   1000     998       0      2\n\n\n\n\nQue prévoyez-vous si nous inversons les rôles : aléatoire (X) contre Minimax (O) ? Chaque partie se terminera-t-elle par une partie nulle ?\n\nMinimax joue X contre un adversaire aléatoire sur 1 000 parties avec le germe 7. À partir du plateau vide, minimax peut gagner ou faire partie nulle, mais ne peut pas perdre. Un germe rend une exécution reproductible; il n’établit pas un taux de victoire universel. L’impossibilité des défaites découle de l’analyse exacte du jeu, plutôt que de l’absence de défaite dans un échantillon fini."
   },
   {
     "objectID": "lectures/22/slides.html#quavons-nous-garanti",
@@ -19531,7 +19531,7 @@
     "href": "lectures/22/slides.html#chronométrer-une-position-fixe",
     "title": "Recherche adversariale",
     "section": "Chronométrer une position fixe",
-    "text": "Chronométrer une position fixe\n\n\nComparer les appels sans cache, avec cache vide et avec cache rempli\nimport time\n\ntiming_game = TicTacToe()\ntiming_state = np.array([\n    [\"X\", \"O\", \"X\"],\n    [\" \", \"O\", \" \"],\n    [\" \", \"X\", \" \"],\n])\ncached_solver = MinimaxSolver()\ntiming_rows = []\nfor label, solver in [\n    (\"Sans cache\", MinimaxSolverV1()),\n    (\"Avec cache : premier appel\", cached_solver),\n    (\"Avec cache : appel répété\", cached_solver),\n]:\n    start = time.perf_counter()\n    move = solver.select_move(timing_game, timing_state, \"O\")\n    timing_rows.append({\n        \"Recherche\": label, \"Coup\": move,\n        \"Secondes\": time.perf_counter() - start,\n    })\nprint(pd.DataFrame(timing_rows).to_string(index=False))\n\n\n                 Recherche   Coup  Secondes\n                Sans cache (1, 0)  0.001857\nAvec cache : premier appel (1, 0)  0.003308\n Avec cache : appel répété (1, 0)  0.000003\n\n\n\nChaque appel utilise la même position non terminale, le même joueur, la même évaluation et le même ordre des coups légaux. Le premier appel avec cache effectue l’analyse ; l’appel répété peut la réutiliser. Ces mesures uniques illustrent la réutilisation du cache ; elles ne constituent pas un classement fiable des durées selon les machines ou la taille des problèmes. La position ne contient que quatre cases vides afin que cet exemple d’étude autonome reste peu coûteux à exécuter."
+    "text": "Chronométrer une position fixe\n\n\nComparer les appels sans cache, avec cache vide et avec cache rempli\nimport time\n\ntiming_game = TicTacToe()\ntiming_state = np.array([\n    [\"X\", \"O\", \"X\"],\n    [\" \", \"O\", \" \"],\n    [\" \", \"X\", \" \"],\n])\ncached_solver = MinimaxSolver()\ntiming_rows = []\nfor label, solver in [\n    (\"Sans cache\", MinimaxSolverV1()),\n    (\"Avec cache : premier appel\", cached_solver),\n    (\"Avec cache : appel répété\", cached_solver),\n]:\n    start = time.perf_counter()\n    move = solver.select_move(timing_game, timing_state, \"O\")\n    timing_rows.append({\n        \"Recherche\": label, \"Coup\": move,\n        \"Secondes\": time.perf_counter() - start,\n    })\nprint(pd.DataFrame(timing_rows).to_string(index=False))\n\n\n                 Recherche   Coup  Secondes\n                Sans cache (1, 0)  0.001849\nAvec cache : premier appel (1, 0)  0.003023\n Avec cache : appel répété (1, 0)  0.000003\n\n\n\nChaque appel utilise la même position non terminale, le même joueur, la même évaluation et le même ordre des coups légaux. Le premier appel avec cache effectue l’analyse ; l’appel répété peut la réutiliser. Ces mesures uniques illustrent la réutilisation du cache ; elles ne constituent pas un classement fiable des durées selon les machines ou la taille des problèmes. La position ne contient que quatre cases vides afin que cet exemple d’étude autonome reste peu coûteux à exécuter."
   },
   {
     "objectID": "lectures/22/slides.html#changer-lordre-des-coups-légaux",
@@ -20792,5 +20792,33 @@
     "title": "Architectures des réseaux de neurones artificiels",
     "section": "Pratiquer",
     "text": "Pratiquer\n\nDe la prédiction du prochain caractère à la génération de prénoms (facultatif)  - Explorer l’apprentissage autosupervisé et la génération autorégressive de prénoms avec des réseaux à propagation avant et Conv1D.\nApprendre à générer du texte, un caractère à la fois (facultatif)  - Appliquer la même démarche à Tiny Shakespeare et comparer les passages générés.\nPrédiction de la charge ribosomique moyenne avec un réseau neuronal convolutif 1D \nConvNetJS: Deep Learning in your browser"
+  },
+  {
+    "objectID": "lectures/22/slides.html#exercice",
+    "href": "lectures/22/slides.html#exercice",
+    "title": "Recherche adversariale",
+    "section": "Exercice",
+    "text": "Exercice"
+  },
+  {
+    "objectID": "lectures/22/slides.html#aléatoire-x-contre-minimax-o",
+    "href": "lectures/22/slides.html#aléatoire-x-contre-minimax-o",
+    "title": "Recherche adversariale",
+    "section": "Aléatoire (X) contre Minimax (O)",
+    "text": "Aléatoire (X) contre Minimax (O)\nUne fois les rôles inversés, quelles issues prévoyez-vous sur 1 000 parties ?\n\n\n\nExécuter le joueur aléatoire en X contre Minimax en O\ngame = TicTacToe()\nresult = evaluate_solvers(game, RandomSolver(7), MinimaxSolver(), num_games=1000)\nprint(pd.DataFrame([\n    {\"X\": \"Aléatoire\", \"O\": \"Minimax\", \"Games\": 1000, **result}\n]).to_string(index=False))\n\n\n        X       O  Games  X_wins  O_wins  draws\nAléatoire Minimax   1000       0     793    207\n\n\n\nLes rôles sont inversés : minimax joue O sur 1 000 parties, avec un nouvel adversaire aléatoire initialisé au germe 7. Minimax peut gagner ou faire partie nulle, mais ne peut pas perdre à partir du plateau vide, même en jouant en second. Les nombres empiriques de victoires et de parties nulles peuvent différer de ceux de la comparaison précédente. La garantie concerne l’absence de défaite, et non un taux de victoire particulier."
+  },
+  {
+    "objectID": "lectures/22/slides.html#minimax-x-contre-minimax-o",
+    "href": "lectures/22/slides.html#minimax-x-contre-minimax-o",
+    "title": "Recherche adversariale",
+    "section": "Minimax (X) contre Minimax (O)",
+    "text": "Minimax (X) contre Minimax (O)\nQue prévoyez-vous sur 1 000 parties ? Se termineront-elles toutes par une partie nulle ?\n\n\n\nExécuter Minimax contre Minimax\ngame = TicTacToe()\nresult = evaluate_solvers(game, MinimaxSolver(), MinimaxSolver(), num_games=1000)\nprint(pd.DataFrame([\n    {\"X\": \"Minimax\", \"O\": \"Minimax\", \"Games\": 1000, **result}\n]).to_string(index=False))\n\n\n      X       O  Games  X_wins  O_wins  draws\nMinimax Minimax   1000       0       0   1000\n\n\n\nLes deux solveurs jouent de façon optimale : les 1 000 parties commencées sur le plateau vide se terminent donc par une partie nulle.\nNotre implémentation est déterministe. Lorsque plusieurs coups ont la même valeur optimale, la comparaison stricte dans _minimax conserve le premier dans l’ordre des coups légaux. À partir du même plateau vide, les deux solveurs répètent donc exactement la même partie 1 000 fois. Ces répétitions illustrent le résultat sans renseigner sur la variabilité.\nUn joueur plus réaliste choisirait aléatoirement parmi les coups également optimaux. Ce départage peut produire différentes suites de coups tout en préservant la garantie de minimax. Si les deux joueurs restent optimaux, chaque partie commencée sur le plateau vide se termine encore par une partie nulle. La garantie découle de l’analyse exacte du jeu."
+  },
+  {
+    "objectID": "lectures/22/slides.html#exercice-1",
+    "href": "lectures/22/slides.html#exercice-1",
+    "title": "Recherche adversariale",
+    "section": "Exercice",
+    "text": "Exercice"
   }
 ]
