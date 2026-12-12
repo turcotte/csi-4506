@@ -6,7 +6,7 @@ Marcel Turcotte
 
 Date de publication
 
-7 novembre 2026
+11 décembre 2026
 
 # Comment obtenir de l’aide ?
 
@@ -82,61 +82,48 @@ Si mes heures de bureau coïncident avec vos cours, veuillez m’envoyer vos dis
 - **Carte d’étudiant** : Veuillez apporter votre carte d’étudiant.
 - **Processus** : Les assistants d’enseignement aideront à la surveillance, et nous aurons plusieurs feuilles de présence pour garantir l’efficacité (j’apprends).
 
-# Quel sera le format de l’examen final ?
+# Quel sera le format de l’examen final ?
 
-- **Quand** : Horaire des examens affiché dans uoZone à partir du 15 octobre 2026: jeudi 17 décembre 2026 de 19 h à 22 h.
-  - L’horaire dans uoZone (sous Applications, sélectionnez Mon horaire d’examens) est le document officiel (et non cette page web).
-  - Vérifiez régulièrement votre horaire d’examens, car les horaires et les lieux peuvent changer après leur publication initiale.
-- **Format** : Livre fermé. Questions à choix multiples et questions de type vrai/faux.
-- **Portée** : Toutes les présentations en classe (1-24) et les devoirs (1-4).
-- **Contenu** : Accent sur les questions conceptuelles plutôt que sur les détails techniques complexes (par exemple, réorganisation d’un tableau numpy).
-- **Types de questions** : Inclut des extraits de code ou des diagrammes nécessitant l’identification des affirmations correctes.
-- **Nombre de questions** : Environ 75 questions.
-- **Crayon** : Veuillez apporter des crayons, car nous utiliserons des feuilles Scantron pour faciliter le processus de notation.
-- **Carte d’identité étudiante** : Apportez votre carte d’identité étudiante.
+- **Quand** : Jeudi 17 décembre 2026, de 19 h à 22 h (selon l’horaire des examens affiché dans uoZone).
+  - L’horaire dans uoZone (sous **Applications**, sélectionnez **Mon horaire d’examens**) est le document officiel, et non cette page Web.
+  - Vérifiez régulièrement votre horaire d’examens, car les heures et les lieux peuvent changer.
+- **Répartition des salles** : CSI 4506 est réparti dans **deux salles** selon les plages alphabétiques des noms de famille. Consultez la page [Horaire des examens](https://www.uottawa.ca/faculte-genie/carrefour-etudiant/horaire-examens) de la Faculté de génie à l’avance afin de confirmer la salle qui vous a été attribuée.
+- **Durée** : 180 minutes (3 heures). Veuillez arriver à l’avance ; une arrivée tardive ne prolongera pas le temps qui vous est accordé.
+- **Format** : Évaluation à livre fermé. Les notes, les aide-mémoire, les calculatrices, les appareils électroniques et toute autre forme d’aide sont interdits.
+- **Matière** : Cumulative sur l’ensemble des présentations (1 à 24) et des devoirs 1 à 4. La numérotation correspond à celle utilisée dans les URL du site Web du cours.
+- **Questions et pondération** :
+  - 40 questions vrai ou faux valant 1 point chacune ;
+  - 30 questions à choix multiples valant 2 points chacune ;
+  - 70 questions et 100 points au total.
+- **Documents à remplir** : Vous recevrez un questionnaire sur papier et une feuille Scantron, et vous devez inscrire vos réponses sur les deux. La feuille Scantron constitue la source principale pour la correction. Pour les questions vrai ou faux, utilisez **A pour vrai** et **B pour faux** ; pour les questions à choix multiples, sélectionnez **A–D**.
+- **Ce que l’examen évalue** : L’accent est mis sur la compréhension conceptuelle et la capacité d’appliquer les notions vues tout au long de la session, plutôt que sur la mémorisation de détails accessoires liés à la mise en œuvre. Les questions peuvent vous demander :
+  - de distinguer des concepts ou des méthodes étroitement liés ;
+  - de raisonner sur le comportement, les hypothèses ou les compromis d’un modèle ou d’un algorithme ;
+  - d’interpréter de courts extraits de code, des tableaux ou des résultats expérimentaux ;
+  - de repérer des erreurs méthodologiques ou d’implémentation ; ou
+  - d’effectuer un calcul simple ne nécessitant pas de calculatrice.
+- **Comment vous préparer efficacement** :
+  - Révisez les présentations ainsi que les carnets (*Jupyter notebooks* ) qui les accompagnent, de même que les concepts et pratiques abordés dans les devoirs 1 à 4.
+  - Assurez-vous de pouvoir expliquer les idées clés dans vos propres mots, tracer les principaux algorithmes sur de petits exemples et reconnaître quand leurs hypothèses s’appliquent.
+  - Entraînez-vous à justifier pourquoi une réponse est correcte et pourquoi les autres choix plausibles sont incorrects ; reconnaître la terminologie ne suffit pas.
+  - Lisez chaque énoncé au complet et portez une attention particulière aux mots tels que *toujours*, *nécessairement*, *peut* et *ne peut pas*.
+- **Ce qui n’est pas prioritaire** : Vous n’avez pas à mémoriser des détails mineurs de syntaxe propres aux bibliothèques ni des détails accessoires de programmation. Vous devez toutefois comprendre le rôle et le comportement des principales opérations, des modèles et des algorithmes présentés en classe.
+- **Examen de pratique** : Un [Examen de pratique (PDF)](assets/pdf/csi4506-a26_practice_student.pdf) est disponible à titre d’outil d’étude facultatif. Il reflète la structure de 70 questions et 100 points, mais il ne doit **pas** être interprété comme un guide précis du contenu exact, de la pondération des thèmes ou du niveau de difficulté de l’examen final. Les solutions ne sont pas distribuées ; vérifiez votre raisonnement à l’aide des notes de cours et du code, avec vos collègues ou pendant les heures de bureau.
+- **Matériel à apporter** : Apportez votre carte étudiante et au moins deux crayons à mine convenant à une feuille Scantron.
 
 # Avez-vous des exemples de quiz et d’examens à partager ?
 
-Étant donné que j’enseigne ce cours depuis peu de temps, je n’ai pas encore accumulé d’exemples précédents à partager.
+Un [Examen de pratique (PDF)](assets/pdf/csi4506-a26_practice_student.pdf) facultatif est disponible pour l’examen final (voir la section ci-dessus pour les détails et les limites). Aucun ancien quiz n’est publié ; les solutions des quiz 1 et 2 ont été révisées en classe.
 
 # Comment se préparer efficacement aux quiz et examens ?
 
-- **Revoir en profondeur les supports de cours** :
-  - Passez en revue à la fois les présentations et leurs Jupyter Notebooks associés, car ils contiennent des informations complémentaires.
-- **Maîtriser les concepts clés** :
-  - Étudiez attentivement les notes de cours pour acquérir une compréhension approfondie des concepts essentiels. Cela inclut les définitions et principes de l’intelligence artificielle et de l’apprentissage automatique, l’entraînement de modèles linéaires tels que la régression logistique, et les techniques d’ajustement et d’évaluation des modèles. Explorez les méthodes de validation croisée, le réglage des hyperparamètres et les bases de l’ingénierie de l’apprentissage automatique. En outre, étudiez les éléments constitutifs des réseaux de neurones, divers algorithmes de recherche (y compris la régression logistique, les réseaux de neurones, BFS, DFS, et A\*), et les fonctions heuristiques. Examinez les stratégies de recherche locale comme la montée de colline et le recuit simulé, ainsi que les métaheuristiques basées sur la population. Enfin, familiarisez-vous avec les algorithmes adversariaux, l’algorithme minimax, l’élagage Alpha-Beta, la recherche d’arbres de Monte Carlo, et l’apprentissage par renforcement.
-- **Synthétiser et résumer l’information** :
-  - Créez vos propres résumés ou cartes conceptuelles pour chaque cours afin de renforcer la compréhension et la mémorisation.
-- **Approfondir l’engagement avec le code** :
-  - Analyser les exemples de code : Examinez tous les extraits de code des cours ligne par ligne pour comprendre leur contribution à la fonctionnalité globale.
-  - Expérimenter avec le code : Modifiez les paramètres et les fonctions dans le code pour observer les effets de ces changements, ce qui enrichit votre compréhension.
-  - Réimplémenter les algorithmes : Essayez de mettre en œuvre des algorithmes clés comme la recherche A\* ou le recuit simulé à partir de zéro sans consulter vos notes.
-- **Développer des questions originales** :
-  - Formulez vos propres questions basées sur le contenu des cours et échangez-les avec vos pairs pour un entraînement supplémentaire.
-- **Interpréter les graphiques et visuels** :
-  - Analysez les graphiques présentés dans les cours, tels que ceux illustrant la performance des algorithmes ou le comportement des fonctions heuristiques.
-- **Appliquer et analyser les concepts** :
-  - Appliquez les algorithmes appris à de nouveaux scénarios, comme l’adaptation de solutions pour le puzzle 8 à un puzzle 15.
-  - Analysez la performance des algorithmes, en tenant compte de facteurs tels que la complexité temporelle et l’optimalité, pour comprendre pourquoi certains algorithmes excellent dans certains contextes.
-- **Explorer le réglage des hyperparamètres** :
-  - Comprenez des techniques comme la recherche en grille et la validation croisée en les appliquant à de nouveaux ensembles de données.
-  - Interprétez les résultats de la validation croisée, en vous concentrant sur des métriques telles que la précision moyenne et l’écart type.
-- **Participer à un apprentissage collaboratif** :
-  - Formez des groupes d’étude pour discuter de concepts complexes, résoudre des problèmes en collaboration, et enseigner des sujets les uns aux autres, ce qui aide à solidifier votre compréhension.
-- **Pratiquer avec des ensembles de données du monde réel** :
-  - Utilisez des ensembles de données d’OpenML, tels que ‘diabetes’ et ‘adult’, pour pratiquer des tâches comme la division des données, l’entraînement de modèles, et l’évaluation.
-  - Expérimentez avec différentes étapes de prétraitement des données pour observer leur impact sur la performance des modèles.
-- **Se préparer aux questions d’analyse de code** :
-  - Anticipez les questions nécessitant de prédire les sorties de code ou d’identifier des erreurs.
-- **Gérer votre temps d’étude** :
-  - Créez un emploi du temps structuré qui alloue plus de temps aux sujets complexes.
-- **Chercher des éclaircissements** :
-  - Posez des questions de manière proactive ou cherchez des éclaircissements sur toute incertitude bien avant l’examen.
-  - Utilisez les heures de bureau ou les forums de discussion pour un soutien supplémentaire.
-- **Maintenir un mode de vie équilibré** :
-  - Assurez-vous de bénéficier d’un repos adéquat, d’une bonne nutrition et d’exercice pour garder votre esprit aiguisé.
-- **Utiliser les ressources de gestion du stress** :
-  - Explorez les ressources de bien-être disponibles sur [bien-être](https://www.uottawa.ca/campus-life/health-wellness) et des ressources supplémentaires pour la préparation aux examens [ici](https://www.uottawa.ca/current-students/exams).
+- **Révisez les présentations et les carnets** : Étudiez les présentations conjointement avec les carnets Jupyter () et les devoirs 1 à 4, qui offrent des explications et des exemples complémentaires.
+- **Concentrez-vous sur le « pourquoi »** : Cherchez à comprendre *pourquoi* une méthode fonctionne, quand ses hypothèses tiennent ou échouent et comment les approches voisines se comparent, plutôt que de mémoriser des définitions ou de la syntaxe.
+- **Tracez modèles et algorithmes à la main** : Exercez-vous sur de petits exemples couvrant les grands thèmes du cours — apprentissage supervisé, régressions linéaire et logistique, évaluation et validation croisée, réseaux de neurones et rétropropagation, recherche non informée et informée, recherche locale, algorithmes génétiques, élagage alpha–bêta et recherche arborescente de Monte-Carlo — ainsi qu’à interpréter de courts extraits de code et des graphiques.
+- **Expérimentez avec le code** : Exécutez les carnets du cours, modifiez des paramètres ou des étapes et prédisez l’effet sur le comportement, les sorties ou la performance avant de vérifier le résultat.
+- **Testez-vous et discutez avec vos collègues** : Rédigez vos propres questions, expliquez les concepts dans vos propres mots et justifiez pourquoi les autres choix sont incorrects ; posez vos questions tôt pendant les heures de bureau ou sur les forums Brightspace.
+- **Utilisez les assistants d’IA avec discernement** : Vous pouvez utiliser des modèles d’IA pour générer des questions d’entraînement ou vous interroger, mais utilisez-les pour mettre votre compréhension à l’épreuve et répondre aux questions « pourquoi » plutôt que pour obtenir des réponses directes — et vérifiez toujours leurs affirmations à l’aide des notes de cours.
+- **Ressources sur le campus** : Consultez les ressources de l’Université d’Ottawa en matière de [santé et bien-être](https://www.uottawa.ca/campus-life/health-wellness) ainsi que les [ressources de préparation aux examens](https://www.uottawa.ca/current-students/exams).
 
 # Comment accéder aux présentations en tant que Jupyter Notebooks ?
 

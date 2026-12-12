@@ -296,7 +296,7 @@ Marcel Turcotte
 <section id="référence-du-cadre-de-jeu" class="slide level2 hide-code-toggle">
 <h2>Référence du cadre de jeu</h2>
 <p>Les <strong>règles du jeu, les solveurs et le gestionnaire de parties</strong> sont les mêmes que dans la présentation 22.</p>
-<div id="required-libraries" class="cell" data-execution_count="1">
+<div id="required-libraries" class="cell" data-execution_count="2">
 <details class="code-fold">
 <summary>Importations utilisées dans ce carnet autonome</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode numberSource python number-lines code-with-copy"><code class="sourceCode python"><span id="cb1-1"><a aria-label="1"></a><span class="im">import</span> math</span>
@@ -312,7 +312,7 @@ Marcel Turcotte
 <span id="cb1-11"><a aria-label="11"></a><span class="im">from</span> IPython.display <span class="im">import</span> HTML, display</span></code></pre></div><button title="Copier vers le presse-papier" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
 </div>
-<div id="game-framework" class="cell" data-execution_count="2">
+<div id="game-framework" class="cell" data-execution_count="3">
 <details class="code-fold">
 <summary>Game, TicTacToe, solveurs, GameRunner et minimax exact</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb2"><pre class="sourceCode numberSource python number-lines code-with-copy"><code class="sourceCode python"><span id="cb2-1"><a aria-label="1"></a><span class="kw">class</span> Game:</span>
@@ -879,7 +879,7 @@ Marcel Turcotte
 </section>
 <section id="classic-mcts" class="slide level2 scrollable">
 <h2>MCTSClassicSolver</h2>
-<div id="classic-mcts-code" class="cell" data-execution_count="3">
+<div id="classic-mcts-code" class="cell" data-execution_count="4">
 <details class="code-fold">
 <summary>Le solveur MCTS complet à base de nœuds</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb3"><pre class="sourceCode numberSource python number-lines code-with-copy"><code class="sourceCode python"><span id="cb3-1"><a aria-label="1"></a><span class="kw">class</span> MCTSClassicSolver(Solver):</span>
@@ -1553,7 +1553,7 @@ os.environ["PATH"] += os.pathsep + os.path.join(os.environ["CONDA_PREFIX"], "bin
 ```
 
 -->
-<div id="1411bfe4" class="cell" data-execution_count="4">
+<div id="1411bfe4" class="cell" data-execution_count="5">
 <details class="code-fold">
 <summary>Code</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb12"><pre class="sourceCode numberSource python number-lines code-with-copy"><code class="sourceCode python"><span id="cb12-1"><a aria-label="1"></a><span class="im">from</span> graphviz <span class="im">import</span> Digraph</span>
@@ -1649,7 +1649,7 @@ os.environ["PATH"] += os.pathsep + os.path.join(os.environ["CONDA_PREFIX"], "bin
 </section>
 <section id="arbre-de-recherche-num_simulations10" class="slide level2">
 <h2>Arbre de recherche (<code>num_simulations=10</code>)</h2>
-<div id="71f01334" class="cell" data-execution_count="5">
+<div id="71f01334" class="cell" data-execution_count="6">
 <details class="code-fold">
 <summary>Code</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb13"><pre class="sourceCode numberSource python number-lines code-with-copy"><code class="sourceCode python"><span id="cb13-1"><a aria-label="1"></a>game <span class="op">=</span> TicTacToe()</span>
@@ -1674,7 +1674,7 @@ os.environ["PATH"] += os.pathsep + os.path.join(os.environ["CONDA_PREFIX"], "bin
 </section>
 <section id="arbre-de-recherche-num_simulations500" class="slide level2">
 <h2>Arbre de recherche (<code>num_simulations=500</code>)</h2>
-<div id="c275b354" class="cell" data-execution_count="6">
+<div id="c275b354" class="cell" data-execution_count="7">
 <details class="code-fold">
 <summary>Code</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb15"><pre class="sourceCode numberSource python number-lines code-with-copy"><code class="sourceCode python"><span id="cb15-1"><a aria-label="1"></a>game <span class="op">=</span> TicTacToe()</span>
@@ -1699,7 +1699,7 @@ os.environ["PATH"] += os.pathsep + os.path.join(os.environ["CONDA_PREFIX"], "bin
 </section>
 <section id="arbre-de-recherche-exploration_cmath.sqrt22" class="slide level2 smaller">
 <h2>Arbre de recherche (<code>exploration_c=math.sqrt(2)/2</code>)</h2>
-<div id="e1f47f62" class="cell" data-execution_count="7">
+<div id="e1f47f62" class="cell" data-execution_count="8">
 <details class="code-fold">
 <summary>Code</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb17"><pre class="sourceCode numberSource python number-lines code-with-copy"><code class="sourceCode python"><span id="cb17-1"><a aria-label="1"></a>game <span class="op">=</span> TicTacToe()</span>
@@ -1738,7 +1738,7 @@ os.environ["PATH"] += os.pathsep + os.path.join(os.environ["CONDA_PREFIX"], "bin
 </section>
 <section id="arbre-de-recherche-exploration_c1e-09" class="slide level2">
 <h2>Arbre de recherche (<code>exploration_c=1e-09</code>)</h2>
-<div id="09d4f678" class="cell" data-execution_count="8">
+<div id="09d4f678" class="cell" data-execution_count="9">
 <details class="code-fold">
 <summary>Code</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb19"><pre class="sourceCode numberSource python number-lines code-with-copy"><code class="sourceCode python"><span id="cb19-1"><a aria-label="1"></a>game <span class="op">=</span> TicTacToe()</span>
@@ -1776,7 +1776,7 @@ os.environ["PATH"] += os.pathsep + os.path.join(os.environ["CONDA_PREFIX"], "bin
 </section>
 <section id="arbre-de-recherche-exploration_c1000" class="slide level2">
 <h2>Arbre de recherche (<code>exploration_c=1000</code>)</h2>
-<div id="7d7d20f0" class="cell" data-execution_count="9">
+<div id="7d7d20f0" class="cell" data-execution_count="10">
 <details class="code-fold">
 <summary>Code</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb21"><pre class="sourceCode numberSource python number-lines code-with-copy"><code class="sourceCode python"><span id="cb21-1"><a aria-label="1"></a>game <span class="op">=</span> TicTacToe()</span>
@@ -1815,7 +1815,7 @@ os.environ["PATH"] += os.pathsep + os.path.join(os.environ["CONDA_PREFIX"], "bin
 </section>
 <section id="arbre-de-recherche-num_simulations500-1" class="slide level2">
 <h2>Arbre de recherche (<code>num_simulations=500</code>)</h2>
-<div id="cbf1dc29" class="cell" data-execution_count="10">
+<div id="cbf1dc29" class="cell" data-execution_count="11">
 <details class="code-fold">
 <summary>Code</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb23"><pre class="sourceCode numberSource python number-lines code-with-copy"><code class="sourceCode python"><span id="cb23-1"><a aria-label="1"></a>game <span class="op">=</span> TicTacToe()</span>
@@ -1843,7 +1843,7 @@ os.environ["PATH"] += os.pathsep + os.path.join(os.environ["CONDA_PREFIX"], "bin
 </div></aside></section>
 <section id="arbre-de-recherche-num_simulations10-1" class="slide level2">
 <h2>Arbre de recherche (<code>num_simulations=10</code>)</h2>
-<div id="aaebb3fc" class="cell" data-execution_count="11">
+<div id="aaebb3fc" class="cell" data-execution_count="12">
 <details class="code-fold">
 <summary>Code</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb25"><pre class="sourceCode numberSource python number-lines code-with-copy"><code class="sourceCode python"><span id="cb25-1"><a aria-label="1"></a>game <span class="op">=</span> TicTacToe()</span>
@@ -1885,7 +1885,7 @@ os.environ["PATH"] += os.pathsep + os.path.join(os.environ["CONDA_PREFIX"], "bin
 </div></aside></section>
 <section id="arbre-de-recherche-num_simulations50" class="slide level2">
 <h2>Arbre de recherche (<code>num_simulations=50</code>)</h2>
-<div id="62788450" class="cell" data-execution_count="12">
+<div id="62788450" class="cell" data-execution_count="13">
 <details class="code-fold">
 <summary>Code</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb27"><pre class="sourceCode numberSource python number-lines code-with-copy"><code class="sourceCode python"><span id="cb27-1"><a aria-label="1"></a>game <span class="op">=</span> TicTacToe()</span>
@@ -1908,7 +1908,7 @@ os.environ["PATH"] += os.pathsep + os.path.join(os.environ["CONDA_PREFIX"], "bin
 </section>
 <section id="arbre-de-recherche-num_simulations250" class="slide level2">
 <h2>Arbre de recherche (<code>num_simulations=250</code>)</h2>
-<div id="7a592ea1" class="cell" data-execution_count="13">
+<div id="7a592ea1" class="cell" data-execution_count="14">
 <details class="code-fold">
 <summary>Code</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb29"><pre class="sourceCode numberSource python number-lines code-with-copy"><code class="sourceCode python"><span id="cb29-1"><a aria-label="1"></a>game <span class="op">=</span> TicTacToe()</span>
@@ -1931,7 +1931,7 @@ os.environ["PATH"] += os.pathsep + os.path.join(os.environ["CONDA_PREFIX"], "bin
 </section>
 <section id="arbre-de-recherche-num_simulations500-2" class="slide level2">
 <h2>Arbre de recherche (<code>num_simulations=500</code>)</h2>
-<div id="6e040f25" class="cell" data-execution_count="14">
+<div id="6e040f25" class="cell" data-execution_count="15">
 <details class="code-fold">
 <summary>Code</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb31"><pre class="sourceCode numberSource python number-lines code-with-copy"><code class="sourceCode python"><span id="cb31-1"><a aria-label="1"></a>game <span class="op">=</span> TicTacToe()</span>
@@ -1954,7 +1954,7 @@ os.environ["PATH"] += os.pathsep + os.path.join(os.environ["CONDA_PREFIX"], "bin
 </section>
 <section id="arbre-de-recherche-num_sims1000" class="slide level2">
 <h2>Arbre de recherche (<code>num_sims=1000</code>)</h2>
-<div id="a5fdcfa6" class="cell" data-execution_count="15">
+<div id="a5fdcfa6" class="cell" data-execution_count="16">
 <details class="code-fold">
 <summary>Code</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb33"><pre class="sourceCode numberSource python number-lines code-with-copy"><code class="sourceCode python"><span id="cb33-1"><a aria-label="1"></a>game <span class="op">=</span> TicTacToe()</span>
@@ -1977,7 +1977,7 @@ os.environ["PATH"] += os.pathsep + os.path.join(os.environ["CONDA_PREFIX"], "bin
 </section>
 <section id="préférence-des-coups-selon-num_simulations" class="slide level2 hide-code-toggle">
 <h2>Préférence des coups selon <code>num_simulations</code></h2>
-<div id="34b1f921" class="cell" data-execution_count="16">
+<div id="34b1f921" class="cell" data-execution_count="17">
 <details class="code-fold">
 <summary>Code</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb35"><pre class="sourceCode numberSource python number-lines code-with-copy"><code class="sourceCode python"><span id="cb35-1"><a aria-label="1"></a><span class="kw">def</span> mcts_heatmaps(game, solver_class, simulations_list, player<span class="op">=</span><span class="st">"X"</span>, seed<span class="op">=</span><span class="dv">0</span>):</span>
@@ -2047,7 +2047,7 @@ os.environ["PATH"] += os.pathsep + os.path.join(os.environ["CONDA_PREFIX"], "bin
 <span id="cb35-65"><a aria-label="65"></a>    plt.close(fig)</span></code></pre></div><button title="Copier vers le presse-papier" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
 </div>
-<div id="1d01d06a" class="cell" data-execution_count="17">
+<div id="1d01d06a" class="cell" data-execution_count="18">
 <details class="code-fold">
 <summary>Code</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb36"><pre class="sourceCode numberSource python number-lines code-with-copy"><code class="sourceCode python"><span id="cb36-1"><a aria-label="1"></a>game <span class="op">=</span> TicTacToe()</span>
@@ -2090,7 +2090,7 @@ os.environ["PATH"] += os.pathsep + os.path.join(os.environ["CONDA_PREFIX"], "bin
 <h2>Valeurs minimax des premiers coups</h2>
 <p><strong>Quelle est la valeur minimax pour X après chacun de ses premiers coups possibles ?</strong></p>
 <p>Supposons que les deux joueurs jouent ensuite de façon optimale.</p>
-<div id="minimax-first-move-values" class="cell" data-execution_count="18">
+<div id="minimax-first-move-values" class="cell" data-execution_count="19">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb37"><pre class="sourceCode numberSource python number-lines code-with-copy"><code class="sourceCode python"><span id="cb37-1"><a aria-label="1"></a>game <span class="op">=</span> TicTacToe()</span>
 <span id="cb37-2"><a aria-label="2"></a>initial <span class="op">=</span> game.initial_state()</span>
 <span id="cb37-3"><a aria-label="3"></a></span>
@@ -2127,7 +2127,7 @@ os.environ["PATH"] += os.pathsep + os.path.join(os.environ["CONDA_PREFIX"], "bin
 </div></aside></section>
 <section id="minimax-first-move-results" class="slide level2 hide-code-toggle">
 <h2>Valeurs minimax : résultats</h2>
-<div id="show-minimax-first-move-values" class="cell" data-execution_count="19">
+<div id="show-minimax-first-move-values" class="cell" data-execution_count="20">
 <details class="code-fold">
 <summary>Afficher la grille minimax calculée</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb38"><pre class="sourceCode numberSource python number-lines code-with-copy"><code class="sourceCode python"><span id="cb38-1"><a aria-label="1"></a><span class="bu">print</span>(minimax_values)</span></code></pre></div><button title="Copier vers le presse-papier" class="code-copy-button"><i class="bi"></i></button></div>
@@ -2156,7 +2156,7 @@ os.environ["PATH"] += os.pathsep + os.path.join(os.environ["CONDA_PREFIX"], "bin
 <section id="uniform-random-play" class="slide level2 smaller hide-code-toggle">
 <h2>Jeu uniformément aléatoire</h2>
 <p>Les deux joueurs choisissent <strong>uniformément parmi les coups légaux à chaque tour</strong>. Comparons le premier coup de X <strong>au centre, dans un coin ou sur un bord (hors coin)</strong>.</p>
-<div id="uniform-random-outcomes" class="cell" data-execution_count="20">
+<div id="uniform-random-outcomes" class="cell" data-execution_count="21">
 <details class="code-fold">
 <summary>Calculer les probabilités des issues sous jeu aléatoire uniforme</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb40"><pre class="sourceCode numberSource python number-lines code-with-copy"><code class="sourceCode python"><span id="cb40-1"><a aria-label="1"></a>random_game <span class="op">=</span> TicTacToe()</span>
@@ -2175,7 +2175,7 @@ os.environ["PATH"] += os.pathsep + os.path.join(os.environ["CONDA_PREFIX"], "bin
 <span id="cb40-14"><a aria-label="14"></a>    <span class="cf">return</span> np.mean(probabilities, axis<span class="op">=</span><span class="dv">0</span>)</span></code></pre></div><button title="Copier vers le presse-papier" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
 </div>
-<div id="uniform-random-overall" class="cell" data-execution_count="21">
+<div id="uniform-random-overall" class="cell" data-execution_count="22">
 <details class="code-fold">
 <summary>Calculer les parts des issues pour des cases d’ouverture représentatives</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb41"><pre class="sourceCode numberSource python number-lines code-with-copy"><code class="sourceCode python"><span id="cb41-1"><a aria-label="1"></a>first_moves <span class="op">=</span> {<span class="st">"Centre"</span>: (<span class="dv">1</span>, <span class="dv">1</span>), <span class="st">"Coin"</span>: (<span class="dv">0</span>, <span class="dv">0</span>), <span class="st">"Bord"</span>: (<span class="dv">0</span>, <span class="dv">1</span>)}</span>
@@ -2220,7 +2220,7 @@ os.environ["PATH"] += os.pathsep + os.path.join(os.environ["CONDA_PREFIX"], "bin
 <section id="random-play-first-moves" class="slide level2 smaller hide-code-toggle">
 <h2>Jeu aléatoire après le premier coup</h2>
 <p>Fixons le premier coup de X. Les <strong>deux joueurs choisissent ensuite uniformément parmi les coups légaux</strong>. La symétrie ramène les neuf ouvertures à trois cas.</p>
-<div id="random-first-move-outcomes" class="cell" data-execution_count="22">
+<div id="random-first-move-outcomes" class="cell" data-execution_count="23">
 <details class="code-fold">
 <summary>Comparer les ouvertures au centre, dans un coin et sur un bord</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb43"><pre class="sourceCode numberSource python number-lines code-with-copy"><code class="sourceCode python"><span id="cb43-1"><a aria-label="1"></a>rows <span class="op">=</span> []</span>
@@ -2265,7 +2265,7 @@ os.environ["PATH"] += os.pathsep + os.path.join(os.environ["CONDA_PREFIX"], "bin
 <section id="tallies-by-xs-first-move" class="slide level2 smaller hide-code-toggle">
 <h2>Décomptes selon le premier coup de X</h2>
 <p>Comptons chaque <strong>séquence complète de coups légaux une seule fois</strong>. Chaque ligne représente <strong>une case au centre, dans un coin ou sur un bord</strong>. Chaque entrée donne le <strong>décompte (part des 255 168 séquences)</strong>.</p>
-<div id="raw-first-move-tallies" class="cell" data-execution_count="23">
+<div id="raw-first-move-tallies" class="cell" data-execution_count="24">
 <details class="code-fold">
 <summary>Énumérer les parties complètes et reproduire le résumé</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb45"><pre class="sourceCode numberSource python number-lines code-with-copy"><code class="sourceCode python"><span id="cb45-1"><a aria-label="1"></a><span class="kw">def</span> tally_scores(game):</span>
@@ -2441,7 +2441,7 @@ os.environ["PATH"] += os.pathsep + os.path.join(os.environ["CONDA_PREFIX"], "bin
 </section>
 <section id="evaluate_solvers_with_plot" class="slide level2">
 <h2><code>evaluate_solvers_with_plot</code></h2>
-<div id="bfea865d" class="cell" data-execution_count="24">
+<div id="bfea865d" class="cell" data-execution_count="25">
 <details class="code-fold">
 <summary>Code</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb46"><pre class="sourceCode numberSource python number-lines code-with-copy"><code class="sourceCode python"><span id="cb46-1"><a aria-label="1"></a><span class="kw">def</span> evaluate_solvers_with_plot(game, solver_X, solver_O, num_games):</span>
@@ -2524,7 +2524,7 @@ os.environ["PATH"] += os.pathsep + os.path.join(os.environ["CONDA_PREFIX"], "bin
 </section>
 <section id="aléatoire-contre-mcts" class="slide level2">
 <h2>Aléatoire contre MCTS</h2>
-<div id="a19b33bb" class="cell" data-execution_count="25">
+<div id="a19b33bb" class="cell" data-execution_count="26">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb47"><pre class="sourceCode numberSource python number-lines code-with-copy"><code class="sourceCode python"><span id="cb47-1"><a aria-label="1"></a>rand <span class="op">=</span> RandomSolver(seed<span class="op">=</span><span class="dv">0</span>)</span>
 <span id="cb47-2"><a aria-label="2"></a>mcts <span class="op">=</span> MCTSClassicSolver(num_simulations<span class="op">=</span><span class="dv">10</span>, seed<span class="op">=</span><span class="dv">1</span>)</span>
 <span id="cb47-3"><a aria-label="3"></a></span>
@@ -2549,7 +2549,7 @@ os.environ["PATH"] += os.pathsep + os.path.join(os.environ["CONDA_PREFIX"], "bin
 <aside><div>
 <p><code>num_simulations=10</code></p>
 </div></aside></section>
-<section id="aléatoire-contre-mcts-output" class="slide level2 output-location-slide"><h2>Aléatoire contre MCTS</h2><div class="cell output-location-slide" data-execution_count="25">
+<section id="aléatoire-contre-mcts-output" class="slide level2 output-location-slide"><h2>Aléatoire contre MCTS</h2><div class="cell output-location-slide" data-execution_count="26">
 <div class="cell-output cell-output-display">
 <div class="quarto-figure quarto-figure-center">
 <figure>
@@ -2562,7 +2562,7 @@ os.environ["PATH"] += os.pathsep + os.path.join(os.environ["CONDA_PREFIX"], "bin
 </div>
 </div></section><section id="aléatoire-contre-mcts-1" class="slide level2">
 <h2>Aléatoire contre MCTS</h2>
-<div id="4c1a1226" class="cell" data-execution_count="26">
+<div id="4c1a1226" class="cell" data-execution_count="27">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb49"><pre class="sourceCode numberSource python number-lines code-with-copy"><code class="sourceCode python"><span id="cb49-1"><a aria-label="1"></a>rand <span class="op">=</span> RandomSolver(seed<span class="op">=</span><span class="dv">0</span>)</span>
 <span id="cb49-2"><a aria-label="2"></a>mcts <span class="op">=</span> MCTSClassicSolver(num_simulations<span class="op">=</span><span class="dv">100</span>, seed<span class="op">=</span><span class="dv">1</span>)</span>
 <span id="cb49-3"><a aria-label="3"></a></span>
@@ -2587,7 +2587,7 @@ os.environ["PATH"] += os.pathsep + os.path.join(os.environ["CONDA_PREFIX"], "bin
 <aside><div>
 <p><code>num_simulations=100</code></p>
 </div></aside></section>
-<section id="aléatoire-contre-mcts-1-output" class="slide level2 output-location-slide"><h2>Aléatoire contre MCTS</h2><div class="cell output-location-slide" data-execution_count="26">
+<section id="aléatoire-contre-mcts-1-output" class="slide level2 output-location-slide"><h2>Aléatoire contre MCTS</h2><div class="cell output-location-slide" data-execution_count="27">
 <div class="cell-output cell-output-display">
 <div class="quarto-figure quarto-figure-center">
 <figure>
@@ -2600,7 +2600,7 @@ os.environ["PATH"] += os.pathsep + os.path.join(os.environ["CONDA_PREFIX"], "bin
 </div>
 </div></section><section id="mcts-contre-aléatoire" class="slide level2">
 <h2>MCTS contre aléatoire</h2>
-<div id="0a61a5d3" class="cell" data-execution_count="27">
+<div id="0a61a5d3" class="cell" data-execution_count="28">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb51"><pre class="sourceCode numberSource python number-lines code-with-copy"><code class="sourceCode python"><span id="cb51-1"><a aria-label="1"></a>mcts <span class="op">=</span> MCTSClassicSolver(num_simulations<span class="op">=</span><span class="dv">10</span>, seed<span class="op">=</span><span class="dv">0</span>)</span>
 <span id="cb51-2"><a aria-label="2"></a>rand <span class="op">=</span> RandomSolver(seed<span class="op">=</span><span class="dv">0</span>)</span>
 <span id="cb51-3"><a aria-label="3"></a></span>
@@ -2625,7 +2625,7 @@ os.environ["PATH"] += os.pathsep + os.path.join(os.environ["CONDA_PREFIX"], "bin
 <aside><div>
 <p><code>num_simulations=10</code></p>
 </div></aside></section>
-<section id="mcts-contre-aléatoire-output" class="slide level2 output-location-slide"><h2>MCTS contre aléatoire</h2><div class="cell output-location-slide" data-execution_count="27">
+<section id="mcts-contre-aléatoire-output" class="slide level2 output-location-slide"><h2>MCTS contre aléatoire</h2><div class="cell output-location-slide" data-execution_count="28">
 <div class="cell-output cell-output-display">
 <div class="quarto-figure quarto-figure-center">
 <figure>
@@ -2638,7 +2638,7 @@ os.environ["PATH"] += os.pathsep + os.path.join(os.environ["CONDA_PREFIX"], "bin
 </div>
 </div></section><section id="mcts-contre-aléatoire-1" class="slide level2">
 <h2>MCTS contre aléatoire</h2>
-<div id="128b3a45" class="cell" data-execution_count="28">
+<div id="128b3a45" class="cell" data-execution_count="29">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb53"><pre class="sourceCode numberSource python number-lines code-with-copy"><code class="sourceCode python"><span id="cb53-1"><a aria-label="1"></a>mcts <span class="op">=</span> MCTSClassicSolver(num_simulations<span class="op">=</span><span class="dv">100</span>, seed<span class="op">=</span><span class="dv">0</span>)</span>
 <span id="cb53-2"><a aria-label="2"></a>rand <span class="op">=</span> RandomSolver(seed<span class="op">=</span><span class="dv">0</span>)</span>
 <span id="cb53-3"><a aria-label="3"></a></span>
@@ -2664,7 +2664,7 @@ os.environ["PATH"] += os.pathsep + os.path.join(os.environ["CONDA_PREFIX"], "bin
 <aside><div>
 <p><code>num_simulations=100</code></p>
 </div></aside></section>
-<section id="mcts-contre-aléatoire-1-output" class="slide level2 output-location-slide"><h2>MCTS contre aléatoire</h2><div class="cell output-location-slide" data-execution_count="28">
+<section id="mcts-contre-aléatoire-1-output" class="slide level2 output-location-slide"><h2>MCTS contre aléatoire</h2><div class="cell output-location-slide" data-execution_count="29">
 <div class="cell-output cell-output-display">
 <div class="quarto-figure quarto-figure-center">
 <figure>
@@ -2677,7 +2677,7 @@ os.environ["PATH"] += os.pathsep + os.path.join(os.environ["CONDA_PREFIX"], "bin
 </div>
 </div></section><section id="minimax-contre-mcts" class="slide level2">
 <h2>Minimax contre MCTS</h2>
-<div id="d8401ef7" class="cell" data-execution_count="29">
+<div id="d8401ef7" class="cell" data-execution_count="30">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb55"><pre class="sourceCode numberSource python number-lines code-with-copy"><code class="sourceCode python"><span id="cb55-1"><a aria-label="1"></a>minimax <span class="op">=</span> MinimaxSolver()</span>
 <span id="cb55-2"><a aria-label="2"></a>mcts <span class="op">=</span> MCTSClassicSolver(num_simulations<span class="op">=</span><span class="dv">10</span>, seed<span class="op">=</span><span class="dv">2</span>)</span>
 <span id="cb55-3"><a aria-label="3"></a></span>
@@ -2702,7 +2702,7 @@ os.environ["PATH"] += os.pathsep + os.path.join(os.environ["CONDA_PREFIX"], "bin
 <aside><div>
 <p><code>num_simulations=10</code></p>
 </div></aside></section>
-<section id="minimax-contre-mcts-output" class="slide level2 output-location-slide"><h2>Minimax contre MCTS</h2><div class="cell output-location-slide" data-execution_count="29">
+<section id="minimax-contre-mcts-output" class="slide level2 output-location-slide"><h2>Minimax contre MCTS</h2><div class="cell output-location-slide" data-execution_count="30">
 <div class="cell-output cell-output-display">
 <div class="quarto-figure quarto-figure-center">
 <figure>
@@ -2715,7 +2715,7 @@ os.environ["PATH"] += os.pathsep + os.path.join(os.environ["CONDA_PREFIX"], "bin
 </div>
 </div></section><section id="minimax-contre-mcts-1" class="slide level2">
 <h2>Minimax contre MCTS</h2>
-<div id="0acad78f" class="cell" data-execution_count="30">
+<div id="0acad78f" class="cell" data-execution_count="31">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb57"><pre class="sourceCode numberSource python number-lines code-with-copy"><code class="sourceCode python"><span id="cb57-1"><a aria-label="1"></a>minimax <span class="op">=</span> MinimaxSolver()</span>
 <span id="cb57-2"><a aria-label="2"></a>mcts <span class="op">=</span> MCTSClassicSolver(num_simulations<span class="op">=</span><span class="dv">100</span>, seed<span class="op">=</span><span class="dv">2</span>)</span>
 <span id="cb57-3"><a aria-label="3"></a></span>
@@ -2740,7 +2740,7 @@ os.environ["PATH"] += os.pathsep + os.path.join(os.environ["CONDA_PREFIX"], "bin
 <aside><div>
 <p><code>num_simulations=100</code></p>
 </div></aside></section>
-<section id="minimax-contre-mcts-1-output" class="slide level2 output-location-slide"><h2>Minimax contre MCTS</h2><div class="cell output-location-slide" data-execution_count="30">
+<section id="minimax-contre-mcts-1-output" class="slide level2 output-location-slide"><h2>Minimax contre MCTS</h2><div class="cell output-location-slide" data-execution_count="31">
 <div class="cell-output cell-output-display">
 <div class="quarto-figure quarto-figure-center">
 <figure>
@@ -2753,7 +2753,7 @@ os.environ["PATH"] += os.pathsep + os.path.join(os.environ["CONDA_PREFIX"], "bin
 </div>
 </div></section><section id="minimax-contre-mcts-2" class="slide level2">
 <h2>Minimax contre MCTS</h2>
-<div id="c5d08787" class="cell" data-execution_count="31">
+<div id="c5d08787" class="cell" data-execution_count="32">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb59"><pre class="sourceCode numberSource python number-lines code-with-copy"><code class="sourceCode python"><span id="cb59-1"><a aria-label="1"></a>minimax <span class="op">=</span> MinimaxSolver()</span>
 <span id="cb59-2"><a aria-label="2"></a>mcts <span class="op">=</span> MCTSClassicSolver(num_simulations<span class="op">=</span><span class="dv">500</span>, seed<span class="op">=</span><span class="dv">2</span>)</span>
 <span id="cb59-3"><a aria-label="3"></a></span>
@@ -2778,7 +2778,7 @@ os.environ["PATH"] += os.pathsep + os.path.join(os.environ["CONDA_PREFIX"], "bin
 <aside><div>
 <p><code>num_simulations=500</code></p>
 </div></aside></section>
-<section id="minimax-contre-mcts-2-output" class="slide level2 output-location-slide"><h2>Minimax contre MCTS</h2><div class="cell output-location-slide" data-execution_count="31">
+<section id="minimax-contre-mcts-2-output" class="slide level2 output-location-slide"><h2>Minimax contre MCTS</h2><div class="cell output-location-slide" data-execution_count="32">
 <div class="cell-output cell-output-display">
 <div class="quarto-figure quarto-figure-center">
 <figure>
@@ -2791,7 +2791,7 @@ os.environ["PATH"] += os.pathsep + os.path.join(os.environ["CONDA_PREFIX"], "bin
 </div>
 </div></section><section id="mcts-contre-minimax" class="slide level2">
 <h2>MCTS contre Minimax</h2>
-<div id="084e6a13" class="cell" data-execution_count="32">
+<div id="084e6a13" class="cell" data-execution_count="33">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb61"><pre class="sourceCode numberSource python number-lines code-with-copy"><code class="sourceCode python"><span id="cb61-1"><a aria-label="1"></a>mcts <span class="op">=</span> MCTSClassicSolver(num_simulations<span class="op">=</span><span class="dv">10</span>, seed<span class="op">=</span><span class="dv">2</span>)</span>
 <span id="cb61-2"><a aria-label="2"></a>minimax <span class="op">=</span> MinimaxSolver()</span>
 <span id="cb61-3"><a aria-label="3"></a></span>
@@ -2816,7 +2816,7 @@ os.environ["PATH"] += os.pathsep + os.path.join(os.environ["CONDA_PREFIX"], "bin
 <aside><div>
 <p><code>num_simulations=10</code></p>
 </div></aside></section>
-<section id="mcts-contre-minimax-output" class="slide level2 output-location-slide"><h2>MCTS contre Minimax</h2><div class="cell output-location-slide" data-execution_count="32">
+<section id="mcts-contre-minimax-output" class="slide level2 output-location-slide"><h2>MCTS contre Minimax</h2><div class="cell output-location-slide" data-execution_count="33">
 <div class="cell-output cell-output-display">
 <div class="quarto-figure quarto-figure-center">
 <figure>
@@ -2829,7 +2829,7 @@ os.environ["PATH"] += os.pathsep + os.path.join(os.environ["CONDA_PREFIX"], "bin
 </div>
 </div></section><section id="mcts-contre-minimax-1" class="slide level2">
 <h2>MCTS contre Minimax</h2>
-<div id="14c69872" class="cell" data-execution_count="33">
+<div id="14c69872" class="cell" data-execution_count="34">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb63"><pre class="sourceCode numberSource python number-lines code-with-copy"><code class="sourceCode python"><span id="cb63-1"><a aria-label="1"></a>mcts <span class="op">=</span> MCTSClassicSolver(num_simulations<span class="op">=</span><span class="dv">100</span>, seed<span class="op">=</span><span class="dv">2</span>)</span>
 <span id="cb63-2"><a aria-label="2"></a>minimax <span class="op">=</span> MinimaxSolver()</span>
 <span id="cb63-3"><a aria-label="3"></a></span>
@@ -2854,7 +2854,7 @@ os.environ["PATH"] += os.pathsep + os.path.join(os.environ["CONDA_PREFIX"], "bin
 <aside><div>
 <p><code>num_simulations=100</code></p>
 </div></aside></section>
-<section id="mcts-contre-minimax-1-output" class="slide level2 output-location-slide"><h2>MCTS contre Minimax</h2><div class="cell output-location-slide" data-execution_count="33">
+<section id="mcts-contre-minimax-1-output" class="slide level2 output-location-slide"><h2>MCTS contre Minimax</h2><div class="cell output-location-slide" data-execution_count="34">
 <div class="cell-output cell-output-display">
 <div class="quarto-figure quarto-figure-center">
 <figure>
@@ -2867,7 +2867,7 @@ os.environ["PATH"] += os.pathsep + os.path.join(os.environ["CONDA_PREFIX"], "bin
 </div>
 </div></section><section id="mcts-contre-minimax-2" class="slide level2">
 <h2>MCTS contre Minimax</h2>
-<div id="2c07accb" class="cell" data-execution_count="34">
+<div id="2c07accb" class="cell" data-execution_count="35">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb65"><pre class="sourceCode numberSource python number-lines code-with-copy"><code class="sourceCode python"><span id="cb65-1"><a aria-label="1"></a>mcts <span class="op">=</span> MCTSClassicSolver(num_simulations<span class="op">=</span><span class="dv">500</span>, seed<span class="op">=</span><span class="dv">2</span>)</span>
 <span id="cb65-2"><a aria-label="2"></a>minimax <span class="op">=</span> MinimaxSolver()</span>
 <span id="cb65-3"><a aria-label="3"></a></span>
@@ -2892,7 +2892,7 @@ os.environ["PATH"] += os.pathsep + os.path.join(os.environ["CONDA_PREFIX"], "bin
 <aside><div>
 <p><code>num_simulations=500</code></p>
 </div></aside></section>
-<section id="mcts-contre-minimax-2-output" class="slide level2 output-location-slide"><h2>MCTS contre Minimax</h2><div class="cell output-location-slide" data-execution_count="34">
+<section id="mcts-contre-minimax-2-output" class="slide level2 output-location-slide"><h2>MCTS contre Minimax</h2><div class="cell output-location-slide" data-execution_count="35">
 <div class="cell-output cell-output-display">
 <div class="quarto-figure quarto-figure-center">
 <figure>
@@ -2905,7 +2905,7 @@ os.environ["PATH"] += os.pathsep + os.path.join(os.environ["CONDA_PREFIX"], "bin
 </div>
 </div></section><section id="mcts-peu-de-simulations-contre-mcts-peu-de-simulations" class="slide level2">
 <h2>MCTS (peu de simulations) contre MCTS (peu de simulations)</h2>
-<div id="4b6a783d" class="cell" data-execution_count="35">
+<div id="4b6a783d" class="cell" data-execution_count="36">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb67"><pre class="sourceCode numberSource python number-lines code-with-copy"><code class="sourceCode python"><span id="cb67-1"><a aria-label="1"></a>mcts_a <span class="op">=</span> MCTSClassicSolver(num_simulations<span class="op">=</span><span class="dv">10</span>, seed<span class="op">=</span><span class="dv">3</span>)</span>
 <span id="cb67-2"><a aria-label="2"></a>mcts_b <span class="op">=</span> MCTSClassicSolver(num_simulations<span class="op">=</span><span class="dv">10</span>, seed<span class="op">=</span><span class="dv">4</span>)</span>
 <span id="cb67-3"><a aria-label="3"></a></span>
@@ -2927,7 +2927,7 @@ os.environ["PATH"] += os.pathsep + os.path.join(os.environ["CONDA_PREFIX"], "bin
           display:block!important;
       }</style></aside>
 </section>
-<section id="mcts-peu-de-simulations-contre-mcts-peu-de-simulations-output" class="slide level2 output-location-slide"><h2>MCTS (peu de simulations) contre MCTS (peu de simulations)</h2><div class="cell output-location-slide" data-execution_count="35">
+<section id="mcts-peu-de-simulations-contre-mcts-peu-de-simulations-output" class="slide level2 output-location-slide"><h2>MCTS (peu de simulations) contre MCTS (peu de simulations)</h2><div class="cell output-location-slide" data-execution_count="36">
 <div class="cell-output cell-output-display">
 <div class="quarto-figure quarto-figure-center">
 <figure>
@@ -2940,7 +2940,7 @@ os.environ["PATH"] += os.pathsep + os.path.join(os.environ["CONDA_PREFIX"], "bin
 </div>
 </div></section><section id="mcts-peu-de-simulations-contre-mcts-beaucoup-de-simulations" class="slide level2">
 <h2>MCTS (peu de simulations) contre MCTS (beaucoup de simulations)</h2>
-<div id="36a633c7" class="cell" data-execution_count="36">
+<div id="36a633c7" class="cell" data-execution_count="37">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb69"><pre class="sourceCode numberSource python number-lines code-with-copy"><code class="sourceCode python"><span id="cb69-1"><a aria-label="1"></a>mcts_a <span class="op">=</span> MCTSClassicSolver(num_simulations<span class="op">=</span><span class="dv">10</span>, seed<span class="op">=</span><span class="dv">3</span>)</span>
 <span id="cb69-2"><a aria-label="2"></a>mcts_b <span class="op">=</span> MCTSClassicSolver(num_simulations<span class="op">=</span><span class="dv">500</span>, seed<span class="op">=</span><span class="dv">4</span>)</span>
 <span id="cb69-3"><a aria-label="3"></a></span>
@@ -2962,7 +2962,7 @@ os.environ["PATH"] += os.pathsep + os.path.join(os.environ["CONDA_PREFIX"], "bin
           display:block!important;
       }</style></aside>
 </section>
-<section id="mcts-peu-de-simulations-contre-mcts-beaucoup-de-simulations-output" class="slide level2 output-location-slide"><h2>MCTS (peu de simulations) contre MCTS (beaucoup de simulations)</h2><div class="cell output-location-slide" data-execution_count="36">
+<section id="mcts-peu-de-simulations-contre-mcts-beaucoup-de-simulations-output" class="slide level2 output-location-slide"><h2>MCTS (peu de simulations) contre MCTS (beaucoup de simulations)</h2><div class="cell output-location-slide" data-execution_count="37">
 <div class="cell-output cell-output-display">
 <div class="quarto-figure quarto-figure-center">
 <figure>
@@ -2975,7 +2975,7 @@ os.environ["PATH"] += os.pathsep + os.path.join(os.environ["CONDA_PREFIX"], "bin
 </div>
 </div></section><section id="persistent-search" class="slide level2 scrollable">
 <h2>Apprentissage entre les coups et les parties</h2>
-<div id="persistent-mcts-code" class="cell" data-execution_count="37">
+<div id="persistent-mcts-code" class="cell" data-execution_count="38">
 <details class="code-fold">
 <summary>MCTS persistant corrigé avec statistiques parent-action</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb71"><pre class="sourceCode numberSource python number-lines code-with-copy"><code class="sourceCode python"><span id="cb71-1"><a aria-label="1"></a><span class="kw">class</span> MCTSSolver(MCTSClassicSolver):</span>
@@ -3135,7 +3135,7 @@ os.environ["PATH"] += os.pathsep + os.path.join(os.environ["CONDA_PREFIX"], "bin
 <section id="même-budget-de-calcul" class="slide level2">
 <h2>Même budget de calcul</h2>
 <p><strong>10 nouvelles simulations par décision pour chaque joueur.</strong></p>
-<div id="persistence-experiment" class="cell" data-execution_count="38">
+<div id="persistence-experiment" class="cell" data-execution_count="39">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb72"><pre class="sourceCode numberSource python number-lines code-with-copy"><code class="sourceCode python"><span id="cb72-1"><a aria-label="1"></a>mcts_a <span class="op">=</span> MCTSSolver(num_simulations<span class="op">=</span><span class="dv">10</span>, seed<span class="op">=</span><span class="dv">3</span>)</span>
 <span id="cb72-2"><a aria-label="2"></a>mcts_c <span class="op">=</span> MCTSClassicSolver(num_simulations<span class="op">=</span><span class="dv">10</span>, seed<span class="op">=</span><span class="dv">4</span>)</span>
 <span id="cb72-3"><a aria-label="3"></a>results, _, _ <span class="op">=</span> evaluate_solvers_with_plot(game, mcts_a, mcts_c, num_games<span class="op">=</span><span class="dv">100</span>)</span>
@@ -3157,7 +3157,7 @@ os.environ["PATH"] += os.pathsep + os.path.join(os.environ["CONDA_PREFIX"], "bin
           display:block!important;
       }</style></aside>
 </section>
-<section id="même-budget-de-calcul-output" class="slide level2 output-location-slide"><h2>Même budget de calcul</h2><div class="cell output-location-slide" data-execution_count="38">
+<section id="même-budget-de-calcul-output" class="slide level2 output-location-slide"><h2>Même budget de calcul</h2><div class="cell output-location-slide" data-execution_count="39">
 <div class="cell-output cell-output-display">
 <div class="quarto-figure quarto-figure-center">
 <figure>
@@ -3170,7 +3170,7 @@ os.environ["PATH"] += os.pathsep + os.path.join(os.environ["CONDA_PREFIX"], "bin
 </div>
 </div></section><section id="apprenant-contre-penseur" class="slide level2">
 <h2>Apprenant contre penseur</h2>
-<div id="95a8cb7c" class="cell" data-execution_count="39">
+<div id="95a8cb7c" class="cell" data-execution_count="40">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb74"><pre class="sourceCode numberSource python number-lines code-with-copy"><code class="sourceCode python"><span id="cb74-1"><a aria-label="1"></a>a <span class="op">=</span> MCTSSolver(num_simulations<span class="op">=</span><span class="dv">10</span>, seed<span class="op">=</span><span class="dv">3</span>)</span>
 <span id="cb74-2"><a aria-label="2"></a>b <span class="op">=</span> MCTSClassicSolver(num_simulations<span class="op">=</span><span class="dv">40</span>, seed<span class="op">=</span><span class="dv">4</span>)</span>
 <span id="cb74-3"><a aria-label="3"></a></span>
@@ -3193,7 +3193,7 @@ os.environ["PATH"] += os.pathsep + os.path.join(os.environ["CONDA_PREFIX"], "bin
           display:block!important;
       }</style></aside>
 </section>
-<section id="apprenant-contre-penseur-output" class="slide level2 output-location-slide"><h2>Apprenant contre penseur</h2><div class="cell output-location-slide" data-execution_count="39">
+<section id="apprenant-contre-penseur-output" class="slide level2 output-location-slide"><h2>Apprenant contre penseur</h2><div class="cell output-location-slide" data-execution_count="40">
 <div class="cell-output cell-output-display">
 <div class="quarto-figure quarto-figure-center">
 <figure>
@@ -3206,7 +3206,7 @@ os.environ["PATH"] += os.pathsep + os.path.join(os.environ["CONDA_PREFIX"], "bin
 </div>
 </div></section><section id="apprenant-contre-minimax" class="slide level2">
 <h2>Apprenant contre Minimax</h2>
-<div id="e163aca9" class="cell" data-execution_count="40">
+<div id="e163aca9" class="cell" data-execution_count="41">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb76"><pre class="sourceCode numberSource python number-lines code-with-copy"><code class="sourceCode python"><span id="cb76-1"><a aria-label="1"></a>a <span class="op">=</span> MCTSSolver(num_simulations<span class="op">=</span><span class="dv">10</span>, seed<span class="op">=</span><span class="dv">3</span>)</span>
 <span id="cb76-2"><a aria-label="2"></a>b <span class="op">=</span> MinimaxSolver()</span>
 <span id="cb76-3"><a aria-label="3"></a></span>
@@ -3229,7 +3229,7 @@ os.environ["PATH"] += os.pathsep + os.path.join(os.environ["CONDA_PREFIX"], "bin
           display:block!important;
       }</style></aside>
 </section>
-<section id="apprenant-contre-minimax-output" class="slide level2 output-location-slide"><h2>Apprenant contre Minimax</h2><div class="cell output-location-slide" data-execution_count="40">
+<section id="apprenant-contre-minimax-output" class="slide level2 output-location-slide"><h2>Apprenant contre Minimax</h2><div class="cell output-location-slide" data-execution_count="41">
 <div class="cell-output cell-output-display">
 <div class="quarto-figure quarto-figure-center">
 <figure>
@@ -3242,7 +3242,7 @@ os.environ["PATH"] += os.pathsep + os.path.join(os.environ["CONDA_PREFIX"], "bin
 </div>
 </div></section><section id="apprenant-contre-minimax-1" class="slide level2">
 <h2>Apprenant contre Minimax</h2>
-<div id="ce7a63fa" class="cell" data-execution_count="41">
+<div id="ce7a63fa" class="cell" data-execution_count="42">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb78"><pre class="sourceCode numberSource python number-lines code-with-copy"><code class="sourceCode python"><span id="cb78-1"><a aria-label="1"></a>a <span class="op">=</span> MCTSSolver(num_simulations<span class="op">=</span><span class="dv">20</span>, seed<span class="op">=</span><span class="dv">3</span>)</span>
 <span id="cb78-2"><a aria-label="2"></a>b <span class="op">=</span> MinimaxSolver()</span>
 <span id="cb78-3"><a aria-label="3"></a></span>
@@ -3264,7 +3264,7 @@ os.environ["PATH"] += os.pathsep + os.path.join(os.environ["CONDA_PREFIX"], "bin
           display:block!important;
       }</style></aside>
 </section>
-<section id="apprenant-contre-minimax-1-output" class="slide level2 output-location-slide"><h2>Apprenant contre Minimax</h2><div class="cell output-location-slide" data-execution_count="41">
+<section id="apprenant-contre-minimax-1-output" class="slide level2 output-location-slide"><h2>Apprenant contre Minimax</h2><div class="cell output-location-slide" data-execution_count="42">
 <div class="cell-output cell-output-display">
 <div class="quarto-figure quarto-figure-center">
 <figure>
@@ -3277,7 +3277,7 @@ os.environ["PATH"] += os.pathsep + os.path.join(os.environ["CONDA_PREFIX"], "bin
 </div>
 </div></section><section id="apprenant-contre-minimax-2" class="slide level2">
 <h2>Apprenant contre Minimax</h2>
-<div id="49465d78" class="cell" data-execution_count="42">
+<div id="49465d78" class="cell" data-execution_count="43">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb80"><pre class="sourceCode numberSource python number-lines code-with-copy"><code class="sourceCode python"><span id="cb80-1"><a aria-label="1"></a>a <span class="op">=</span> MCTSSolver(num_simulations<span class="op">=</span><span class="dv">50</span>, seed<span class="op">=</span><span class="dv">3</span>)</span>
 <span id="cb80-2"><a aria-label="2"></a>b <span class="op">=</span> MinimaxSolver()</span>
 <span id="cb80-3"><a aria-label="3"></a></span>
@@ -3299,7 +3299,7 @@ os.environ["PATH"] += os.pathsep + os.path.join(os.environ["CONDA_PREFIX"], "bin
           display:block!important;
       }</style></aside>
 </section>
-<section id="apprenant-contre-minimax-2-output" class="slide level2 output-location-slide"><h2>Apprenant contre Minimax</h2><div class="cell output-location-slide" data-execution_count="42">
+<section id="apprenant-contre-minimax-2-output" class="slide level2 output-location-slide"><h2>Apprenant contre Minimax</h2><div class="cell output-location-slide" data-execution_count="43">
 <div class="cell-output cell-output-display">
 <div class="quarto-figure quarto-figure-center">
 <figure>
